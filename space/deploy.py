@@ -1,7 +1,7 @@
 """Publish the Space.
 
     python space/deploy.py --mode live      # Gradio app on cpu-upgrade, sleeps after 15 min idle
-    python space/deploy.py --mode static    # free static replay page (run build_static.py first)
+    python space/deploy.py --mode static    # free static replay page (rebuilds it first)
 
 Needs HF_TOKEN in the environment.
 
@@ -74,9 +74,15 @@ def main() -> None:
         api.request_space_hardware(repo, LIVE_HARDWARE, sleep_time=SLEEP_SEC)
         api.set_space_sleep_time(repo, SLEEP_SEC)
     else:
+        # Always rebuild: static/audio/ is gitignored (copies of examples/ and replay/),
+        # so a fresh clone has the page but not its audio until the build runs.
+        import sys
+
+        sys.path.insert(0, str(HERE))
+        import build_static
+
+        build_static.main()
         static = HERE / "static"
-        if not (static / "index.html").exists():
-            raise SystemExit("static/index.html missing: run python space/build_static.py first")
         files = [p for p in sorted(static.rglob("*")) if p.is_file()]
         ops = [CommitOperationAdd(p.relative_to(static).as_posix(), str(p)) for p in files]
         keep = {op.path_in_repo for op in ops} | {".gitattributes"}
