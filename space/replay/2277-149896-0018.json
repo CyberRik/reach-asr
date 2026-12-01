@@ -1,0 +1,63 @@
+{
+ "id": "2277-149896-0018",
+ "reference": "HIS FIRST IMPULSE WAS TO WRITE BUT FOUR WORDS IN REPLY GO TO THE DEVIL",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "car_horn",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "The brief info should be right before words and reply. Go to the devil.",
+   "finetuned": "with brief insult to correct the four words in reply go to the devil",
+   "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 4.5 s of audio. WER on this clip: base 60.0%, fine-tuned 40.0%.",
+   "raw": {
+    "base": "The brief info should be right before words and reply. Go to the devil.",
+    "finetuned": "with brief insult to correct the four words in reply go to the devil",
+    "settings": {
+     "phone_line": true,
+     "noise": "car_horn",
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 4.545,
+    "wer_base": 0.6,
+    "wer_finetuned": 0.4,
+    "seconds_base": 0.49,
+    "seconds_finetuned": 0.47,
+    "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 4.5 s of audio. WER on this clip: base 60.0%, fine-tuned 40.0%."
+   },
+   "heard": "2277-149896-0018.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "car_horn",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "His first impulse was to write but four words in reply. Go to the devil.",
+   "finetuned": "his first impulse was to write about four words and reply go to the devil",
+   "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 4.5 s of audio. WER on this clip: base 0.0%, fine-tuned 13.3%.",
+   "raw": {
+    "base": "His first impulse was to write but four words in reply. Go to the devil.",
+    "finetuned": "his first impulse was to write about four words and reply go to the devil",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 4.545,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.13333333333333333,
+    "seconds_base": 0.51,
+    "seconds_finetuned": 0.49,
+    "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 4.5 s of audio. WER on this clip: base 0.0%, fine-tuned 13.3%."
+   }
+  }
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "id": "2035-147960-0004",
+ "reference": "IT WAS ON ONE OF THESE GRAVEL BEDS THAT I MET MY ADVENTURE",
+ "recorded_utc": "2026-12-01T19:20:27+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "rain",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 9.1,
+    "base_decode": 446.1,
+    "finetuned_decode": 445.1
+   },
+   "base_emissions": [
+    {
+     "ms": 201.1,
+     "text": "It"
+    },
+    {
+     "ms": 221.4,
+     "text": "It was"
+    },
+    {
+     "ms": 240.3,
+     "text": "It was one"
+    },
+    {
+     "ms": 259.3,
+     "text": "It was one of"
+    },
+    {
+     "ms": 279.3,
+     "text": "It was one of these"
+    },
+    {
+     "ms": 297.6,
+     "text": "It was one of these gravel"
+    },
+    {
+     "ms": 316.4,
+     "text": "It was one of these gravel beds"
+    },
+    {
+     "ms": 335.2,
+     "text": "It was one of these gravel beds that"
+    },
+    {
+     "ms": 353.3,
+     "text": "It was one of these gravel beds that I"
+    },
+    {
+     "ms": 372.2,
+     "text": "It was one of these gravel beds that I met"
+    },
+    {
+     "ms": 390.6,
+     "text": "It was one of these gravel beds that I met by"
+    },
+    {
+     "ms": 409.0,
+     "text": "It was one of these gravel beds that I met by adventure"
+    },
+    {
+     "ms": 427.0,
+     "text": "It was one of these gravel beds that I met by adventure."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 196.6,
+     "text": "it"
+    },
+    {
+     "ms": 217.1,
+     "text": "it was"
+    },
+    {
+     "ms": 237.8,
+     "text": "it was on"
+    },
+    {
+     "ms": 257.1,
+     "text": "it was on one"
+    },
+    {
+     "ms": 275.9,
+     "text": "it was on one of"
+    },
+    {
+     "ms": 294.9,
+     "text": "it was on one of these"
+    },
+    {
+     "ms": 313.6,
+     "text": "it was on one of these gravel"
+    },
+    {
+     "ms": 332.1,
+     "text": "it was on one of these gravel beds"
+    },
+    {
+     "ms": 352.5,
+     "text": "it was on one of these gravel beds that"
+    },
+    {
+     "ms": 371.2,
+     "text": "it was on one of these gravel beds that i"
+    },
+    {
+     "ms": 389.4,
+     "text": "it was on one of these gravel beds that i met"
+    },
+    {
+     "ms": 407.7,
+     "text": "it was on one of these gravel beds that i met my"
+    },
+    {
+     "ms": 426.2,
+     "text": "it was on one of these gravel beds that i met my adventure"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "It was one of these gravel beds that I met by adventure.",
+   "finetuned": "it was on one of these gravel beds that i met my adventure",
+   "wer_base": 0.15384615384615385,
+   "wer_finetuned": 0.0,
+   "duration_s": 4.17
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "rain",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 0.0,
+    "base_decode": 472.9,
+    "finetuned_decode": 456.8
+   },
+   "base_emissions": [
+    {
+     "ms": 198.6,
+     "text": "It"
+    },
+    {
+     "ms": 218.9,
+     "text": "It was"
+    },
+    {
+     "ms": 239.1,
+     "text": "It was on"
+    },
+    {
+     "ms": 258.6,
+     "text": "It was on one"
+    },
+    {
+     "ms": 278.5,
+     "text": "It was on one of"
+    },
+    {
+     "ms": 298.5,
+     "text": "It was on one of these"
+    },
+    {
+     "ms": 317.9,
+     "text": "It was on one of these gravel"
+    },
+    {
+     "ms": 337.3,
+     "text": "It was on one of these gravel beds"
+    },
+    {
+     "ms": 356.9,
+     "text": "It was on one of these gravel beds that"
+    },
+    {
+     "ms": 376.1,
+     "text": "It was on one of these gravel beds that I"
+    },
+    {
+     "ms": 395.4,
+     "text": "It was on one of these gravel beds that I met"
+    },
+    {
+     "ms": 414.7,
+     "text": "It was on one of these gravel beds that I met my"
+    },
+    {
+     "ms": 433.9,
+     "text": "It was on one of these gravel beds that I met my adventure"
+    },
+    {
+     "ms": 453.2,
+     "text": "It was on one of these gravel beds that I met my adventure."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 199.2,
+     "text": "it"
+    },
+    {
+     "ms": 219.4,
+     "text": "it was"
+    },
+    {
+     "ms": 239.4,
+     "text": "it was on"
+    },
+    {
+     "ms": 259.1,
+     "text": "it was on one"
+    },
+    {
+     "ms": 278.7,
+     "text": "it was on one of"
+    },
+    {
+     "ms": 298.4,
+     "text": "it was on one of these"
+    },
+    {
+     "ms": 317.9,
+     "text": "it was on one of these gravel"
+    },
+    {
+     "ms": 337.5,
+     "text": "it was on one of these gravel beds"
+    },
+    {
+     "ms": 357.3,
+     "text": "it was on one of these gravel beds that"
+    },
+    {
+     "ms": 376.7,
+     "text": "it was on one of these gravel beds that i"
+    },
+    {
+     "ms": 395.8,
+     "text": "it was on one of these gravel beds that i met"
+    },
+    {
+     "ms": 415.0,
+     "text": "it was on one of these gravel beds that i met my"
+    },
+    {
+     "ms": 437.0,
+     "text": "it was on one of these gravel beds that i met my adventure"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "It was on one of these gravel beds that I met my adventure.",
+   "finetuned": "it was on one of these gravel beds that i met my adventure",
+   "wer_base": 0.0,
+   "wer_finetuned": 0.0,
+   "duration_s": 4.17
+  }
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "id": "2277-149897-0024",
+ "reference": "IT SEEMED AS IF HIS FAMILY TROUBLES WERE JUST BEGINNING",
+ "recorded_utc": "2026-12-01T19:16:55+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "helicopter",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.6,
+    "degrade": 7.2,
+    "base_decode": 441.2,
+    "finetuned_decode": 423.4
+   },
+   "base_emissions": [
+    {
+     "ms": 234.1,
+     "text": "It"
+    },
+    {
+     "ms": 253.4,
+     "text": "It seems"
+    },
+    {
+     "ms": 272.3,
+     "text": "It seems that"
+    },
+    {
+     "ms": 291.2,
+     "text": "It seems that his"
+    },
+    {
+     "ms": 309.9,
+     "text": "It seems that his family"
+    },
+    {
+     "ms": 329.0,
+     "text": "It seems that his family troubles"
+    },
+    {
+     "ms": 347.6,
+     "text": "It seems that his family troubles will"
+    },
+    {
+     "ms": 366.3,
+     "text": "It seems that his family troubles will just"
+    },
+    {
+     "ms": 384.7,
+     "text": "It seems that his family troubles will just be"
+    },
+    {
+     "ms": 403.3,
+     "text": "It seems that his family troubles will just be getting"
+    },
+    {
+     "ms": 422.0,
+     "text": "It seems that his family troubles will just be getting."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 206.1,
+     "text": "if"
+    },
+    {
+     "ms": 226.1,
+     "text": "if thing"
+    },
+    {
+     "ms": 245.4,
+     "text": "if thing does"
+    },
+    {
+     "ms": 264.9,
+     "text": "if thing does that"
+    },
+    {
+     "ms": 284.0,
+     "text": "if thing does that has"
+    },
+    {
+     "ms": 303.3,
+     "text": "if thing does that has family"
+    },
+    {
+     "ms": 322.7,
+     "text": "if thing does that has family troubles"
+    },
+    {
+     "ms": 344.0,
+     "text": "if thing does that has family troubles we"
+    },
+    {
+     "ms": 364.9,
+     "text": "if thing does that has family troubles we are"
+    },
+    {
+     "ms": 384.2,
+     "text": "if thing does that has family troubles we are just"
+    },
+    {
+     "ms": 403.0,
+     "text": "if thing does that has family troubles we are just beginning"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "It seems that his family troubles will just be getting.",
+   "finetuned": "if thing does that has family troubles we are just beginning",
+   "wer_base": 0.6,
+   "wer_finetuned": 0.7,
+   "duration_s": 2.935
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "helicopter",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.6,
+    "degrade": 0.0,
+    "base_decode": 408.8,
+    "finetuned_decode": 392.0
+   },
+   "base_emissions": [
+    {
+     "ms": 200.7,
+     "text": "It"
+    },
+    {
+     "ms": 221.6,
+     "text": "It seemed"
+    },
+    {
+     "ms": 240.7,
+     "text": "It seemed as"
+    },
+    {
+     "ms": 259.8,
+     "text": "It seemed as if"
+    },
+    {
+     "ms": 278.4,
+     "text": "It seemed as if his"
+    },
+    {
+     "ms": 297.3,
+     "text": "It seemed as if his family"
+    },
+    {
+     "ms": 315.6,
+     "text": "It seemed as if his family troubles"
+    },
+    {
+     "ms": 334.1,
+     "text": "It seemed as if his family troubles were"
+    },
+    {
+     "ms": 352.7,
+     "text": "It seemed as if his family troubles were just"
+    },
+    {
+     "ms": 371.1,
+     "text": "It seemed as if his family troubles were just beginning"
+    },
+    {
+     "ms": 389.5,
+     "text": "It seemed as if his family troubles were just beginning."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 197.3,
+     "text": "it"
+    },
+    {
+     "ms": 218.8,
+     "text": "it seemed"
+    },
+    {
+     "ms": 238.3,
+     "text": "it seemed as"
+    },
+    {
+     "ms": 257.5,
+     "text": "it seemed as if"
+    },
+    {
+     "ms": 276.9,
+     "text": "it seemed as if his"
+    },
+    {
+     "ms": 296.1,
+     "text": "it seemed as if his family"
+    },
+    {
+     "ms": 315.3,
+     "text": "it seemed as if his family troubles"
+    },
+    {
+     "ms": 334.5,
+     "text": "it seemed as if his family troubles were"
+    },
+    {
+     "ms": 353.3,
+     "text": "it seemed as if his family troubles were just"
+    },
+    {
+     "ms": 372.3,
+     "text": "it seemed as if his family troubles were just beginning"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "It seemed as if his family troubles were just beginning.",
+   "finetuned": "it seemed as if his family troubles were just beginning",
+   "wer_base": 0.0,
+   "wer_finetuned": 0.0,
+   "duration_s": 2.935
+  }
+ }
+}

@@ -1,0 +1,337 @@
+{
+ "id": "2277-149897-0010",
+ "reference": "HE WAS BEATEN FOR TO NIGHT AND HE MIGHT JUST AS WELL MAKE THE BEST OF IT",
+ "recorded_utc": "2026-12-01T19:18:40+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "wind",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 8.1,
+    "base_decode": 560.2,
+    "finetuned_decode": 518.5
+   },
+   "base_emissions": [
+    {
+     "ms": 201.0,
+     "text": "He"
+    },
+    {
+     "ms": 220.5,
+     "text": "He will"
+    },
+    {
+     "ms": 240.2,
+     "text": "He will be"
+    },
+    {
+     "ms": 258.8,
+     "text": "He will be in"
+    },
+    {
+     "ms": 277.5,
+     "text": "He will be in 49"
+    },
+    {
+     "ms": 296.0,
+     "text": "He will be in 49 and"
+    },
+    {
+     "ms": 314.7,
+     "text": "He will be in 49 and he"
+    },
+    {
+     "ms": 334.1,
+     "text": "He will be in 49 and he might"
+    },
+    {
+     "ms": 352.9,
+     "text": "He will be in 49 and he might not"
+    },
+    {
+     "ms": 371.8,
+     "text": "He will be in 49 and he might not be"
+    },
+    {
+     "ms": 391.1,
+     "text": "He will be in 49 and he might not be able"
+    },
+    {
+     "ms": 409.7,
+     "text": "He will be in 49 and he might not be able to"
+    },
+    {
+     "ms": 428.2,
+     "text": "He will be in 49 and he might not be able to come"
+    },
+    {
+     "ms": 446.7,
+     "text": "He will be in 49 and he might not be able to come out"
+    },
+    {
+     "ms": 465.5,
+     "text": "He will be in 49 and he might not be able to come out back"
+    },
+    {
+     "ms": 484.5,
+     "text": "He will be in 49 and he might not be able to come out back to"
+    },
+    {
+     "ms": 503.2,
+     "text": "He will be in 49 and he might not be able to come out back to that"
+    },
+    {
+     "ms": 522.0,
+     "text": "He will be in 49 and he might not be able to come out back to that place"
+    },
+    {
+     "ms": 540.3,
+     "text": "He will be in 49 and he might not be able to come out back to that place."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 201.7,
+     "text": "he"
+    },
+    {
+     "ms": 221.5,
+     "text": "he will"
+    },
+    {
+     "ms": 240.1,
+     "text": "he will be"
+    },
+    {
+     "ms": 258.8,
+     "text": "he will be beaten"
+    },
+    {
+     "ms": 277.2,
+     "text": "he will be beaten for"
+    },
+    {
+     "ms": 296.2,
+     "text": "he will be beaten for tonight"
+    },
+    {
+     "ms": 316.1,
+     "text": "he will be beaten for tonight and"
+    },
+    {
+     "ms": 335.1,
+     "text": "he will be beaten for tonight and he"
+    },
+    {
+     "ms": 354.4,
+     "text": "he will be beaten for tonight and he might"
+    },
+    {
+     "ms": 372.9,
+     "text": "he will be beaten for tonight and he might not"
+    },
+    {
+     "ms": 391.2,
+     "text": "he will be beaten for tonight and he might not be"
+    },
+    {
+     "ms": 409.7,
+     "text": "he will be beaten for tonight and he might not be well"
+    },
+    {
+     "ms": 427.5,
+     "text": "he will be beaten for tonight and he might not be well like"
+    },
+    {
+     "ms": 445.2,
+     "text": "he will be beaten for tonight and he might not be well like the"
+    },
+    {
+     "ms": 463.5,
+     "text": "he will be beaten for tonight and he might not be well like the best"
+    },
+    {
+     "ms": 481.7,
+     "text": "he will be beaten for tonight and he might not be well like the best of"
+    },
+    {
+     "ms": 500.0,
+     "text": "he will be beaten for tonight and he might not be well like the best of all"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "He will be in 49 and he might not be able to come out back to that place.",
+   "finetuned": "he will be beaten for tonight and he might not be well like the best of all",
+   "wer_base": 0.8823529411764706,
+   "wer_finetuned": 0.47058823529411764,
+   "duration_s": 3.625
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "wind",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.6,
+    "degrade": 0.0,
+    "base_decode": 523.9,
+    "finetuned_decode": 510.7
+   },
+   "base_emissions": [
+    {
+     "ms": 201.2,
+     "text": "He"
+    },
+    {
+     "ms": 221.9,
+     "text": "He was"
+    },
+    {
+     "ms": 240.4,
+     "text": "He was beaten"
+    },
+    {
+     "ms": 258.7,
+     "text": "He was beaten for"
+    },
+    {
+     "ms": 277.2,
+     "text": "He was beaten for tonight"
+    },
+    {
+     "ms": 296.1,
+     "text": "He was beaten for tonight and"
+    },
+    {
+     "ms": 314.8,
+     "text": "He was beaten for tonight and he"
+    },
+    {
+     "ms": 333.8,
+     "text": "He was beaten for tonight and he might"
+    },
+    {
+     "ms": 352.4,
+     "text": "He was beaten for tonight and he might just"
+    },
+    {
+     "ms": 371.2,
+     "text": "He was beaten for tonight and he might just as"
+    },
+    {
+     "ms": 389.8,
+     "text": "He was beaten for tonight and he might just as well"
+    },
+    {
+     "ms": 408.3,
+     "text": "He was beaten for tonight and he might just as well make"
+    },
+    {
+     "ms": 427.5,
+     "text": "He was beaten for tonight and he might just as well make the"
+    },
+    {
+     "ms": 446.2,
+     "text": "He was beaten for tonight and he might just as well make the best"
+    },
+    {
+     "ms": 465.9,
+     "text": "He was beaten for tonight and he might just as well make the best of"
+    },
+    {
+     "ms": 485.1,
+     "text": "He was beaten for tonight and he might just as well make the best of it"
+    },
+    {
+     "ms": 504.1,
+     "text": "He was beaten for tonight and he might just as well make the best of it."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 198.5,
+     "text": "he"
+    },
+    {
+     "ms": 218.7,
+     "text": "he was"
+    },
+    {
+     "ms": 238.7,
+     "text": "he was beaten"
+    },
+    {
+     "ms": 258.0,
+     "text": "he was beaten for"
+    },
+    {
+     "ms": 277.0,
+     "text": "he was beaten for tonight"
+    },
+    {
+     "ms": 296.2,
+     "text": "he was beaten for tonight and"
+    },
+    {
+     "ms": 315.3,
+     "text": "he was beaten for tonight and he"
+    },
+    {
+     "ms": 334.8,
+     "text": "he was beaten for tonight and he might"
+    },
+    {
+     "ms": 354.5,
+     "text": "he was beaten for tonight and he might just"
+    },
+    {
+     "ms": 374.4,
+     "text": "he was beaten for tonight and he might just as"
+    },
+    {
+     "ms": 394.6,
+     "text": "he was beaten for tonight and he might just as well"
+    },
+    {
+     "ms": 413.8,
+     "text": "he was beaten for tonight and he might just as well make"
+    },
+    {
+     "ms": 432.6,
+     "text": "he was beaten for tonight and he might just as well make the"
+    },
+    {
+     "ms": 451.6,
+     "text": "he was beaten for tonight and he might just as well make the best"
+    },
+    {
+     "ms": 471.0,
+     "text": "he was beaten for tonight and he might just as well make the best of"
+    },
+    {
+     "ms": 490.3,
+     "text": "he was beaten for tonight and he might just as well make the best of it"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "He was beaten for tonight and he might just as well make the best of it.",
+   "finetuned": "he was beaten for tonight and he might just as well make the best of it",
+   "wer_base": 0.11764705882352941,
+   "wer_finetuned": 0.11764705882352941,
+   "duration_s": 3.625
+  }
+ }
+}

@@ -1,0 +1,481 @@
+{
+ "id": "2035-147961-0002",
+ "reference": "SHE ASKED PETER TO WAIT A MOMENT AND WHEN SHE CAME BACK FROM THE KITCHEN SHE BROUGHT A BAG OF SANDWICHES AND DOUGHNUTS FOR US",
+ "recorded_utc": "2026-12-01T19:19:13+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "coughing",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.8,
+    "degrade": 11.5,
+    "base_decode": 676.5,
+    "finetuned_decode": 671.3
+   },
+   "base_emissions": [
+    {
+     "ms": 197.1,
+     "text": "She"
+    },
+    {
+     "ms": 216.2,
+     "text": "She asked"
+    },
+    {
+     "ms": 234.8,
+     "text": "She asked Peter"
+    },
+    {
+     "ms": 253.9,
+     "text": "She asked Peter to"
+    },
+    {
+     "ms": 272.6,
+     "text": "She asked Peter to wait"
+    },
+    {
+     "ms": 290.7,
+     "text": "She asked Peter to wait a"
+    },
+    {
+     "ms": 308.7,
+     "text": "She asked Peter to wait a moment"
+    },
+    {
+     "ms": 327.0,
+     "text": "She asked Peter to wait a moment and"
+    },
+    {
+     "ms": 345.5,
+     "text": "She asked Peter to wait a moment and when"
+    },
+    {
+     "ms": 364.1,
+     "text": "She asked Peter to wait a moment and when she"
+    },
+    {
+     "ms": 382.9,
+     "text": "She asked Peter to wait a moment and when she came"
+    },
+    {
+     "ms": 400.8,
+     "text": "She asked Peter to wait a moment and when she came back"
+    },
+    {
+     "ms": 419.5,
+     "text": "She asked Peter to wait a moment and when she came back from"
+    },
+    {
+     "ms": 437.9,
+     "text": "She asked Peter to wait a moment and when she came back from the"
+    },
+    {
+     "ms": 456.1,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen"
+    },
+    {
+     "ms": 474.8,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen she"
+    },
+    {
+     "ms": 493.3,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen she bought"
+    },
+    {
+     "ms": 511.4,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen she bought a"
+    },
+    {
+     "ms": 529.5,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen she bought a package"
+    },
+    {
+     "ms": 547.9,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen she bought a package of"
+    },
+    {
+     "ms": 566.5,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches"
+    },
+    {
+     "ms": 584.7,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and"
+    },
+    {
+     "ms": 603.0,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts"
+    },
+    {
+     "ms": 621.3,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts for"
+    },
+    {
+     "ms": 639.3,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts for us"
+    },
+    {
+     "ms": 657.8,
+     "text": "She asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts for us."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 200.6,
+     "text": "she"
+    },
+    {
+     "ms": 222.3,
+     "text": "she asked"
+    },
+    {
+     "ms": 241.6,
+     "text": "she asked Peter"
+    },
+    {
+     "ms": 260.2,
+     "text": "she asked Peter to"
+    },
+    {
+     "ms": 278.9,
+     "text": "she asked Peter to wait"
+    },
+    {
+     "ms": 297.3,
+     "text": "she asked Peter to wait a"
+    },
+    {
+     "ms": 316.3,
+     "text": "she asked Peter to wait a moment"
+    },
+    {
+     "ms": 334.7,
+     "text": "she asked Peter to wait a moment and"
+    },
+    {
+     "ms": 353.2,
+     "text": "she asked Peter to wait a moment and when"
+    },
+    {
+     "ms": 371.8,
+     "text": "she asked Peter to wait a moment and when she"
+    },
+    {
+     "ms": 390.5,
+     "text": "she asked Peter to wait a moment and when she came"
+    },
+    {
+     "ms": 409.3,
+     "text": "she asked Peter to wait a moment and when she came back"
+    },
+    {
+     "ms": 428.1,
+     "text": "she asked Peter to wait a moment and when she came back from"
+    },
+    {
+     "ms": 446.7,
+     "text": "she asked Peter to wait a moment and when she came back from the"
+    },
+    {
+     "ms": 465.3,
+     "text": "she asked Peter to wait a moment and when she came back from the kitchen"
+    },
+    {
+     "ms": 483.7,
+     "text": "she asked Peter to wait a moment and when she came back from the kitchen she"
+    },
+    {
+     "ms": 502.3,
+     "text": "she asked Peter to wait a moment and when she came back from the kitchen she bought"
+    },
+    {
+     "ms": 521.4,
+     "text": "she asked Peter to wait a moment and when she came back from the kitchen she bought a"
+    },
+    {
+     "ms": 540.1,
+     "text": "she asked Peter to wait a moment and when she came back from the kitchen she bought a package"
+    },
+    {
+     "ms": 558.2,
+     "text": "she asked Peter to wait a moment and when she came back from the kitchen she bought a package of"
+    },
+    {
+     "ms": 576.9,
+     "text": "she asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches"
+    },
+    {
+     "ms": 595.3,
+     "text": "she asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and"
+    },
+    {
+     "ms": 614.2,
+     "text": "she asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts"
+    },
+    {
+     "ms": 633.0,
+     "text": "she asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts for"
+    },
+    {
+     "ms": 652.0,
+     "text": "she asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts for us"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "She asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts for us.",
+   "finetuned": "she asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts for us",
+   "wer_base": 0.12,
+   "wer_finetuned": 0.12,
+   "duration_s": 6.995
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "coughing",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.8,
+    "degrade": 0.0,
+    "base_decode": 735.1,
+    "finetuned_decode": 708.8
+   },
+   "base_emissions": [
+    {
+     "ms": 208.0,
+     "text": "She"
+    },
+    {
+     "ms": 227.8,
+     "text": "She asked"
+    },
+    {
+     "ms": 247.6,
+     "text": "She asked Peter"
+    },
+    {
+     "ms": 266.9,
+     "text": "She asked Peter to"
+    },
+    {
+     "ms": 286.1,
+     "text": "She asked Peter to wait"
+    },
+    {
+     "ms": 305.2,
+     "text": "She asked Peter to wait a"
+    },
+    {
+     "ms": 324.1,
+     "text": "She asked Peter to wait a moment"
+    },
+    {
+     "ms": 342.9,
+     "text": "She asked Peter to wait a moment,"
+    },
+    {
+     "ms": 361.5,
+     "text": "She asked Peter to wait a moment, and"
+    },
+    {
+     "ms": 380.5,
+     "text": "She asked Peter to wait a moment, and when"
+    },
+    {
+     "ms": 399.3,
+     "text": "She asked Peter to wait a moment, and when she"
+    },
+    {
+     "ms": 417.8,
+     "text": "She asked Peter to wait a moment, and when she came"
+    },
+    {
+     "ms": 436.7,
+     "text": "She asked Peter to wait a moment, and when she came back"
+    },
+    {
+     "ms": 455.1,
+     "text": "She asked Peter to wait a moment, and when she came back from"
+    },
+    {
+     "ms": 473.9,
+     "text": "She asked Peter to wait a moment, and when she came back from the"
+    },
+    {
+     "ms": 492.2,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen"
+    },
+    {
+     "ms": 511.0,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen,"
+    },
+    {
+     "ms": 529.4,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen, she"
+    },
+    {
+     "ms": 548.0,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought"
+    },
+    {
+     "ms": 566.7,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a"
+    },
+    {
+     "ms": 585.4,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a bag"
+    },
+    {
+     "ms": 604.0,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a bag of"
+    },
+    {
+     "ms": 622.8,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a bag of sandwiches"
+    },
+    {
+     "ms": 641.3,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a bag of sandwiches and"
+    },
+    {
+     "ms": 660.1,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a bag of sandwiches and donuts"
+    },
+    {
+     "ms": 678.9,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a bag of sandwiches and donuts for"
+    },
+    {
+     "ms": 697.4,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a bag of sandwiches and donuts for us"
+    },
+    {
+     "ms": 715.9,
+     "text": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a bag of sandwiches and donuts for us."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 202.2,
+     "text": "she"
+    },
+    {
+     "ms": 222.3,
+     "text": "she asked"
+    },
+    {
+     "ms": 242.4,
+     "text": "she asked p"
+    },
+    {
+     "ms": 262.1,
+     "text": "she asked peter"
+    },
+    {
+     "ms": 281.8,
+     "text": "she asked peter to"
+    },
+    {
+     "ms": 301.5,
+     "text": "she asked peter to wait"
+    },
+    {
+     "ms": 321.0,
+     "text": "she asked peter to wait a"
+    },
+    {
+     "ms": 340.5,
+     "text": "she asked peter to wait a moment"
+    },
+    {
+     "ms": 359.7,
+     "text": "she asked peter to wait a moment and"
+    },
+    {
+     "ms": 379.4,
+     "text": "she asked peter to wait a moment and when"
+    },
+    {
+     "ms": 399.0,
+     "text": "she asked peter to wait a moment and when she"
+    },
+    {
+     "ms": 418.3,
+     "text": "she asked peter to wait a moment and when she came"
+    },
+    {
+     "ms": 437.5,
+     "text": "she asked peter to wait a moment and when she came back"
+    },
+    {
+     "ms": 456.6,
+     "text": "she asked peter to wait a moment and when she came back from"
+    },
+    {
+     "ms": 475.9,
+     "text": "she asked peter to wait a moment and when she came back from the"
+    },
+    {
+     "ms": 495.7,
+     "text": "she asked peter to wait a moment and when she came back from the kitchen"
+    },
+    {
+     "ms": 515.0,
+     "text": "she asked peter to wait a moment and when she came back from the kitchen she"
+    },
+    {
+     "ms": 534.9,
+     "text": "she asked peter to wait a moment and when she came back from the kitchen she brought"
+    },
+    {
+     "ms": 554.2,
+     "text": "she asked peter to wait a moment and when she came back from the kitchen she brought a"
+    },
+    {
+     "ms": 573.8,
+     "text": "she asked peter to wait a moment and when she came back from the kitchen she brought a bag"
+    },
+    {
+     "ms": 593.1,
+     "text": "she asked peter to wait a moment and when she came back from the kitchen she brought a bag of"
+    },
+    {
+     "ms": 612.5,
+     "text": "she asked peter to wait a moment and when she came back from the kitchen she brought a bag of sandwiches"
+    },
+    {
+     "ms": 631.7,
+     "text": "she asked peter to wait a moment and when she came back from the kitchen she brought a bag of sandwiches and"
+    },
+    {
+     "ms": 650.7,
+     "text": "she asked peter to wait a moment and when she came back from the kitchen she brought a bag of sandwiches and donuts"
+    },
+    {
+     "ms": 670.0,
+     "text": "she asked peter to wait a moment and when she came back from the kitchen she brought a bag of sandwiches and donuts for"
+    },
+    {
+     "ms": 689.3,
+     "text": "she asked peter to wait a moment and when she came back from the kitchen she brought a bag of sandwiches and donuts for us"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a bag of sandwiches and donuts for us.",
+   "finetuned": "she asked peter to wait a moment and when she came back from the kitchen she brought a bag of sandwiches and donuts for us",
+   "wer_base": 0.04,
+   "wer_finetuned": 0.04,
+   "duration_s": 6.995
+  }
+ }
+}

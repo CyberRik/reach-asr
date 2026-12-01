@@ -1,0 +1,381 @@
+{
+ "id": "2277-149896-0010",
+ "reference": "SO LITTLE DID HE CONSIDER DROUET THAT IT NEVER ONCE OCCURRED TO HIM TO WORRY ABOUT HIS FINDING OUT",
+ "recorded_utc": "2026-12-01T19:19:25+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "wind",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 10.2,
+    "base_decode": 571.2,
+    "finetuned_decode": 562.9
+   },
+   "base_emissions": [
+    {
+     "ms": 196.8,
+     "text": "so"
+    },
+    {
+     "ms": 216.3,
+     "text": "so little"
+    },
+    {
+     "ms": 235.7,
+     "text": "so little that"
+    },
+    {
+     "ms": 254.5,
+     "text": "so little that he"
+    },
+    {
+     "ms": 273.2,
+     "text": "so little that he considered"
+    },
+    {
+     "ms": 292.0,
+     "text": "so little that he considered drew"
+    },
+    {
+     "ms": 310.9,
+     "text": "so little that he considered drew that"
+    },
+    {
+     "ms": 329.6,
+     "text": "so little that he considered drew that it"
+    },
+    {
+     "ms": 348.7,
+     "text": "so little that he considered drew that it never"
+    },
+    {
+     "ms": 367.2,
+     "text": "so little that he considered drew that it never once"
+    },
+    {
+     "ms": 385.7,
+     "text": "so little that he considered drew that it never once occurred"
+    },
+    {
+     "ms": 404.2,
+     "text": "so little that he considered drew that it never once occurred to"
+    },
+    {
+     "ms": 423.3,
+     "text": "so little that he considered drew that it never once occurred to him"
+    },
+    {
+     "ms": 442.0,
+     "text": "so little that he considered drew that it never once occurred to him to"
+    },
+    {
+     "ms": 460.1,
+     "text": "so little that he considered drew that it never once occurred to him to worry"
+    },
+    {
+     "ms": 478.5,
+     "text": "so little that he considered drew that it never once occurred to him to worry about"
+    },
+    {
+     "ms": 496.8,
+     "text": "so little that he considered drew that it never once occurred to him to worry about his"
+    },
+    {
+     "ms": 515.3,
+     "text": "so little that he considered drew that it never once occurred to him to worry about his finding"
+    },
+    {
+     "ms": 534.1,
+     "text": "so little that he considered drew that it never once occurred to him to worry about his finding out"
+    },
+    {
+     "ms": 552.4,
+     "text": "so little that he considered drew that it never once occurred to him to worry about his finding out."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 195.5,
+     "text": "so"
+    },
+    {
+     "ms": 215.4,
+     "text": "so little"
+    },
+    {
+     "ms": 235.0,
+     "text": "so little that"
+    },
+    {
+     "ms": 254.2,
+     "text": "so little that he"
+    },
+    {
+     "ms": 273.9,
+     "text": "so little that he considered"
+    },
+    {
+     "ms": 293.3,
+     "text": "so little that he considered drew"
+    },
+    {
+     "ms": 313.4,
+     "text": "so little that he considered drew that"
+    },
+    {
+     "ms": 333.1,
+     "text": "so little that he considered drew that it"
+    },
+    {
+     "ms": 352.6,
+     "text": "so little that he considered drew that it never"
+    },
+    {
+     "ms": 372.1,
+     "text": "so little that he considered drew that it never once"
+    },
+    {
+     "ms": 391.2,
+     "text": "so little that he considered drew that it never once occurred"
+    },
+    {
+     "ms": 410.5,
+     "text": "so little that he considered drew that it never once occurred to"
+    },
+    {
+     "ms": 429.9,
+     "text": "so little that he considered drew that it never once occurred to him"
+    },
+    {
+     "ms": 448.7,
+     "text": "so little that he considered drew that it never once occurred to him to"
+    },
+    {
+     "ms": 467.8,
+     "text": "so little that he considered drew that it never once occurred to him to worry"
+    },
+    {
+     "ms": 486.5,
+     "text": "so little that he considered drew that it never once occurred to him to worry about"
+    },
+    {
+     "ms": 505.5,
+     "text": "so little that he considered drew that it never once occurred to him to worry about his"
+    },
+    {
+     "ms": 524.4,
+     "text": "so little that he considered drew that it never once occurred to him to worry about his finding"
+    },
+    {
+     "ms": 543.5,
+     "text": "so little that he considered drew that it never once occurred to him to worry about his finding out"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "so little that he considered drew that it never once occurred to him to worry about his finding out.",
+   "finetuned": "so little that he considered drew that it never once occurred to him to worry about his finding out",
+   "wer_base": 0.15789473684210525,
+   "wer_finetuned": 0.15789473684210525,
+   "duration_s": 5.275
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "wind",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 0.0,
+    "base_decode": 637.1,
+    "finetuned_decode": 579.5
+   },
+   "base_emissions": [
+    {
+     "ms": 208.4,
+     "text": "So"
+    },
+    {
+     "ms": 229.6,
+     "text": "So little"
+    },
+    {
+     "ms": 249.5,
+     "text": "So little did"
+    },
+    {
+     "ms": 268.9,
+     "text": "So little did he"
+    },
+    {
+     "ms": 288.7,
+     "text": "So little did he consider"
+    },
+    {
+     "ms": 308.4,
+     "text": "So little did he consider D"
+    },
+    {
+     "ms": 327.5,
+     "text": "So little did he consider Dru"
+    },
+    {
+     "ms": 346.7,
+     "text": "So little did he consider Drua"
+    },
+    {
+     "ms": 365.9,
+     "text": "So little did he consider Drua that"
+    },
+    {
+     "ms": 385.0,
+     "text": "So little did he consider Drua that it"
+    },
+    {
+     "ms": 404.2,
+     "text": "So little did he consider Drua that it never"
+    },
+    {
+     "ms": 423.4,
+     "text": "So little did he consider Drua that it never once"
+    },
+    {
+     "ms": 442.5,
+     "text": "So little did he consider Drua that it never once occurred"
+    },
+    {
+     "ms": 461.9,
+     "text": "So little did he consider Drua that it never once occurred to"
+    },
+    {
+     "ms": 481.7,
+     "text": "So little did he consider Drua that it never once occurred to him"
+    },
+    {
+     "ms": 500.5,
+     "text": "So little did he consider Drua that it never once occurred to him to"
+    },
+    {
+     "ms": 520.1,
+     "text": "So little did he consider Drua that it never once occurred to him to worry"
+    },
+    {
+     "ms": 539.5,
+     "text": "So little did he consider Drua that it never once occurred to him to worry about"
+    },
+    {
+     "ms": 559.0,
+     "text": "So little did he consider Drua that it never once occurred to him to worry about his"
+    },
+    {
+     "ms": 578.8,
+     "text": "So little did he consider Drua that it never once occurred to him to worry about his finding"
+    },
+    {
+     "ms": 598.1,
+     "text": "So little did he consider Drua that it never once occurred to him to worry about his finding out"
+    },
+    {
+     "ms": 617.4,
+     "text": "So little did he consider Drua that it never once occurred to him to worry about his finding out."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 210.0,
+     "text": "so"
+    },
+    {
+     "ms": 231.5,
+     "text": "so little"
+    },
+    {
+     "ms": 252.6,
+     "text": "so little did"
+    },
+    {
+     "ms": 273.2,
+     "text": "so little did he"
+    },
+    {
+     "ms": 294.0,
+     "text": "so little did he consider"
+    },
+    {
+     "ms": 313.8,
+     "text": "so little did he consider drew"
+    },
+    {
+     "ms": 333.8,
+     "text": "so little did he consider drew that"
+    },
+    {
+     "ms": 352.8,
+     "text": "so little did he consider drew that it"
+    },
+    {
+     "ms": 371.4,
+     "text": "so little did he consider drew that it never"
+    },
+    {
+     "ms": 390.2,
+     "text": "so little did he consider drew that it never once"
+    },
+    {
+     "ms": 409.4,
+     "text": "so little did he consider drew that it never once occurred"
+    },
+    {
+     "ms": 428.0,
+     "text": "so little did he consider drew that it never once occurred to"
+    },
+    {
+     "ms": 447.0,
+     "text": "so little did he consider drew that it never once occurred to him"
+    },
+    {
+     "ms": 466.2,
+     "text": "so little did he consider drew that it never once occurred to him to"
+    },
+    {
+     "ms": 484.8,
+     "text": "so little did he consider drew that it never once occurred to him to worry"
+    },
+    {
+     "ms": 503.6,
+     "text": "so little did he consider drew that it never once occurred to him to worry about"
+    },
+    {
+     "ms": 522.3,
+     "text": "so little did he consider drew that it never once occurred to him to worry about his"
+    },
+    {
+     "ms": 540.8,
+     "text": "so little did he consider drew that it never once occurred to him to worry about his finding"
+    },
+    {
+     "ms": 559.4,
+     "text": "so little did he consider drew that it never once occurred to him to worry about his finding out"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "So little did he consider Drua that it never once occurred to him to worry about his finding out.",
+   "finetuned": "so little did he consider drew that it never once occurred to him to worry about his finding out",
+   "wer_base": 0.05263157894736842,
+   "wer_finetuned": 0.05263157894736842,
+   "duration_s": 5.275
+  }
+ }
+}

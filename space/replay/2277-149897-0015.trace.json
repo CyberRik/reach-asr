@@ -1,0 +1,237 @@
+{
+ "id": "2277-149897-0015",
+ "reference": "IN ABOUT AN HOUR AND THREE QUARTERS THE BOY RETURNED",
+ "recorded_utc": "2026-12-01T19:18:20+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "rain",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 7.9,
+    "base_decode": 461.2,
+    "finetuned_decode": 403.2
+   },
+   "base_emissions": [
+    {
+     "ms": 227.8,
+     "text": "and"
+    },
+    {
+     "ms": 248.2,
+     "text": "and about"
+    },
+    {
+     "ms": 268.6,
+     "text": "and about an"
+    },
+    {
+     "ms": 288.1,
+     "text": "and about an hour"
+    },
+    {
+     "ms": 307.3,
+     "text": "and about an hour and"
+    },
+    {
+     "ms": 326.7,
+     "text": "and about an hour and three"
+    },
+    {
+     "ms": 345.8,
+     "text": "and about an hour and three quarters"
+    },
+    {
+     "ms": 365.0,
+     "text": "and about an hour and three quarters to"
+    },
+    {
+     "ms": 384.1,
+     "text": "and about an hour and three quarters to boy"
+    },
+    {
+     "ms": 403.1,
+     "text": "and about an hour and three quarters to boy with"
+    },
+    {
+     "ms": 422.1,
+     "text": "and about an hour and three quarters to boy with her"
+    },
+    {
+     "ms": 441.2,
+     "text": "and about an hour and three quarters to boy with her."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 203.5,
+     "text": "in"
+    },
+    {
+     "ms": 225.9,
+     "text": "in about"
+    },
+    {
+     "ms": 246.8,
+     "text": "in about an"
+    },
+    {
+     "ms": 266.8,
+     "text": "in about an hour"
+    },
+    {
+     "ms": 285.6,
+     "text": "in about an hour and"
+    },
+    {
+     "ms": 304.5,
+     "text": "in about an hour and three"
+    },
+    {
+     "ms": 323.8,
+     "text": "in about an hour and three quarters"
+    },
+    {
+     "ms": 342.6,
+     "text": "in about an hour and three quarters the"
+    },
+    {
+     "ms": 362.0,
+     "text": "in about an hour and three quarters the boy"
+    },
+    {
+     "ms": 380.6,
+     "text": "in about an hour and three quarters the boy returned"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "and about an hour and three quarters to boy with her.",
+   "finetuned": "in about an hour and three quarters the boy returned",
+   "wer_base": 0.4,
+   "wer_finetuned": 0.0,
+   "duration_s": 3.04
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "rain",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.6,
+    "degrade": 0.0,
+    "base_decode": 429.0,
+    "finetuned_decode": 394.2
+   },
+   "base_emissions": [
+    {
+     "ms": 203.4,
+     "text": "In"
+    },
+    {
+     "ms": 223.7,
+     "text": "In about"
+    },
+    {
+     "ms": 242.7,
+     "text": "In about an"
+    },
+    {
+     "ms": 261.6,
+     "text": "In about an hour"
+    },
+    {
+     "ms": 280.7,
+     "text": "In about an hour and"
+    },
+    {
+     "ms": 299.9,
+     "text": "In about an hour and three"
+    },
+    {
+     "ms": 318.3,
+     "text": "In about an hour and three quarters"
+    },
+    {
+     "ms": 336.8,
+     "text": "In about an hour and three quarters,"
+    },
+    {
+     "ms": 355.2,
+     "text": "In about an hour and three quarters, the"
+    },
+    {
+     "ms": 373.4,
+     "text": "In about an hour and three quarters, the boy"
+    },
+    {
+     "ms": 391.7,
+     "text": "In about an hour and three quarters, the boy returned"
+    },
+    {
+     "ms": 409.8,
+     "text": "In about an hour and three quarters, the boy returned."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 197.4,
+     "text": "in"
+    },
+    {
+     "ms": 217.5,
+     "text": "in about"
+    },
+    {
+     "ms": 238.1,
+     "text": "in about an"
+    },
+    {
+     "ms": 257.8,
+     "text": "in about an hour"
+    },
+    {
+     "ms": 276.6,
+     "text": "in about an hour and"
+    },
+    {
+     "ms": 295.8,
+     "text": "in about an hour and three"
+    },
+    {
+     "ms": 315.1,
+     "text": "in about an hour and three quarters"
+    },
+    {
+     "ms": 334.7,
+     "text": "in about an hour and three quarters the"
+    },
+    {
+     "ms": 353.8,
+     "text": "in about an hour and three quarters the boy"
+    },
+    {
+     "ms": 373.8,
+     "text": "in about an hour and three quarters the boy returned"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "In about an hour and three quarters, the boy returned.",
+   "finetuned": "in about an hour and three quarters the boy returned",
+   "wer_base": 0.0,
+   "wer_finetuned": 0.0,
+   "duration_s": 3.04
+  }
+ }
+}

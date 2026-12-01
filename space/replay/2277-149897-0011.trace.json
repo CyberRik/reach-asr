@@ -1,0 +1,261 @@
+{
+ "id": "2277-149897-0011",
+ "reference": "SHE WOULD TAKE THE ENVELOPE AND KNOW THAT SHE HAD TRIUMPHED",
+ "recorded_utc": "2026-12-01T19:17:14+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "footsteps",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 7.9,
+    "base_decode": 438.8,
+    "finetuned_decode": 428.9
+   },
+   "base_emissions": [
+    {
+     "ms": 198.8,
+     "text": "She"
+    },
+    {
+     "ms": 218.3,
+     "text": "She would"
+    },
+    {
+     "ms": 237.2,
+     "text": "She would take"
+    },
+    {
+     "ms": 255.9,
+     "text": "She would take the"
+    },
+    {
+     "ms": 273.8,
+     "text": "She would take the envelope"
+    },
+    {
+     "ms": 292.0,
+     "text": "She would take the envelope and"
+    },
+    {
+     "ms": 310.0,
+     "text": "She would take the envelope and know"
+    },
+    {
+     "ms": 328.3,
+     "text": "She would take the envelope and know that"
+    },
+    {
+     "ms": 346.6,
+     "text": "She would take the envelope and know that she"
+    },
+    {
+     "ms": 364.6,
+     "text": "She would take the envelope and know that she had"
+    },
+    {
+     "ms": 383.0,
+     "text": "She would take the envelope and know that she had triumph"
+    },
+    {
+     "ms": 401.5,
+     "text": "She would take the envelope and know that she had triumphed"
+    },
+    {
+     "ms": 419.9,
+     "text": "She would take the envelope and know that she had triumphed."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 196.2,
+     "text": "she"
+    },
+    {
+     "ms": 216.3,
+     "text": "she would"
+    },
+    {
+     "ms": 235.6,
+     "text": "she would take"
+    },
+    {
+     "ms": 255.0,
+     "text": "she would take the"
+    },
+    {
+     "ms": 274.3,
+     "text": "she would take the envelope"
+    },
+    {
+     "ms": 293.4,
+     "text": "she would take the envelope and"
+    },
+    {
+     "ms": 312.5,
+     "text": "she would take the envelope and know"
+    },
+    {
+     "ms": 331.6,
+     "text": "she would take the envelope and know that"
+    },
+    {
+     "ms": 350.7,
+     "text": "she would take the envelope and know that she"
+    },
+    {
+     "ms": 370.2,
+     "text": "she would take the envelope and know that she had"
+    },
+    {
+     "ms": 389.5,
+     "text": "she would take the envelope and know that she had triumph"
+    },
+    {
+     "ms": 408.8,
+     "text": "she would take the envelope and know that she had triumphed"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "She would take the envelope and know that she had triumphed.",
+   "finetuned": "she would take the envelope and know that she had triumphed",
+   "wer_base": 0.0,
+   "wer_finetuned": 0.0,
+   "duration_s": 3.3
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "footsteps",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.6,
+    "degrade": 0.0,
+    "base_decode": 450.4,
+    "finetuned_decode": 427.4
+   },
+   "base_emissions": [
+    {
+     "ms": 201.9,
+     "text": "She"
+    },
+    {
+     "ms": 222.5,
+     "text": "She would"
+    },
+    {
+     "ms": 242.8,
+     "text": "She would take"
+    },
+    {
+     "ms": 262.5,
+     "text": "She would take the"
+    },
+    {
+     "ms": 282.0,
+     "text": "She would take the envelope"
+    },
+    {
+     "ms": 300.7,
+     "text": "She would take the envelope and"
+    },
+    {
+     "ms": 319.6,
+     "text": "She would take the envelope and know"
+    },
+    {
+     "ms": 338.1,
+     "text": "She would take the envelope and know that"
+    },
+    {
+     "ms": 356.9,
+     "text": "She would take the envelope and know that she"
+    },
+    {
+     "ms": 375.1,
+     "text": "She would take the envelope and know that she had"
+    },
+    {
+     "ms": 393.6,
+     "text": "She would take the envelope and know that she had triumph"
+    },
+    {
+     "ms": 411.8,
+     "text": "She would take the envelope and know that she had triumphed"
+    },
+    {
+     "ms": 430.7,
+     "text": "She would take the envelope and know that she had triumphed."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 198.7,
+     "text": "she"
+    },
+    {
+     "ms": 219.0,
+     "text": "she would"
+    },
+    {
+     "ms": 238.7,
+     "text": "she would take"
+    },
+    {
+     "ms": 258.2,
+     "text": "she would take the"
+    },
+    {
+     "ms": 277.2,
+     "text": "she would take the envelope"
+    },
+    {
+     "ms": 296.1,
+     "text": "she would take the envelope and"
+    },
+    {
+     "ms": 314.7,
+     "text": "she would take the envelope and know"
+    },
+    {
+     "ms": 332.8,
+     "text": "she would take the envelope and know that"
+    },
+    {
+     "ms": 351.1,
+     "text": "she would take the envelope and know that she"
+    },
+    {
+     "ms": 370.0,
+     "text": "she would take the envelope and know that she had"
+    },
+    {
+     "ms": 389.0,
+     "text": "she would take the envelope and know that she had triumph"
+    },
+    {
+     "ms": 407.9,
+     "text": "she would take the envelope and know that she had triumphed"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "She would take the envelope and know that she had triumphed.",
+   "finetuned": "she would take the envelope and know that she had triumphed",
+   "wer_base": 0.0,
+   "wer_finetuned": 0.0,
+   "duration_s": 3.3
+  }
+ }
+}

@@ -1,0 +1,673 @@
+{
+ "id": "2086-149220-0048",
+ "reference": "WHILE THUS DISMISSING HER THE MAIDEN LADY STEPT FORWARD KISSED PHOEBE AND PRESSED HER TO HER HEART WHICH BEAT AGAINST THE GIRL'S BOSOM WITH A STRONG HIGH AND TUMULTUOUS SWELL",
+ "recorded_utc": "2026-12-01T19:16:35+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "car_horn",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 3.0,
+    "degrade": 26.7,
+    "base_decode": 1040.3,
+    "finetuned_decode": 861.6
+   },
+   "base_emissions": [
+    {
+     "ms": 258.2,
+     "text": "While"
+    },
+    {
+     "ms": 277.7,
+     "text": "While thus"
+    },
+    {
+     "ms": 297.1,
+     "text": "While thus dismiss"
+    },
+    {
+     "ms": 316.5,
+     "text": "While thus dismissing"
+    },
+    {
+     "ms": 335.7,
+     "text": "While thus dismissing her"
+    },
+    {
+     "ms": 354.4,
+     "text": "While thus dismissing her,"
+    },
+    {
+     "ms": 372.9,
+     "text": "While thus dismissing her, the"
+    },
+    {
+     "ms": 391.1,
+     "text": "While thus dismissing her, the maiden"
+    },
+    {
+     "ms": 409.7,
+     "text": "While thus dismissing her, the maiden lady"
+    },
+    {
+     "ms": 428.6,
+     "text": "While thus dismissing her, the maiden lady stepped"
+    },
+    {
+     "ms": 447.1,
+     "text": "While thus dismissing her, the maiden lady stepped forward"
+    },
+    {
+     "ms": 466.0,
+     "text": "While thus dismissing her, the maiden lady stepped forward,"
+    },
+    {
+     "ms": 485.3,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked"
+    },
+    {
+     "ms": 505.3,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Pho"
+    },
+    {
+     "ms": 525.2,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe"
+    },
+    {
+     "ms": 543.8,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and"
+    },
+    {
+     "ms": 563.2,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed"
+    },
+    {
+     "ms": 582.3,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her"
+    },
+    {
+     "ms": 601.2,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to"
+    },
+    {
+     "ms": 620.1,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her"
+    },
+    {
+     "ms": 640.2,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart"
+    },
+    {
+     "ms": 659.2,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart,"
+    },
+    {
+     "ms": 678.9,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which"
+    },
+    {
+     "ms": 698.0,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat"
+    },
+    {
+     "ms": 716.4,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against"
+    },
+    {
+     "ms": 735.0,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the"
+    },
+    {
+     "ms": 753.3,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl"
+    },
+    {
+     "ms": 771.7,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's"
+    },
+    {
+     "ms": 790.2,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bos"
+    },
+    {
+     "ms": 808.8,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom"
+    },
+    {
+     "ms": 827.3,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to"
+    },
+    {
+     "ms": 846.1,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the"
+    },
+    {
+     "ms": 868.3,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong"
+    },
+    {
+     "ms": 887.1,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong pie"
+    },
+    {
+     "ms": 905.3,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong pie and"
+    },
+    {
+     "ms": 924.1,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong pie and to"
+    },
+    {
+     "ms": 941.8,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong pie and to molt"
+    },
+    {
+     "ms": 960.0,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong pie and to molt you"
+    },
+    {
+     "ms": 978.4,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong pie and to molt you as"
+    },
+    {
+     "ms": 996.7,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong pie and to molt you as well"
+    },
+    {
+     "ms": 1018.2,
+     "text": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong pie and to molt you as well."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 201.8,
+     "text": "while"
+    },
+    {
+     "ms": 221.3,
+     "text": "while thus"
+    },
+    {
+     "ms": 240.4,
+     "text": "while thus dismiss"
+    },
+    {
+     "ms": 259.5,
+     "text": "while thus dismissing"
+    },
+    {
+     "ms": 278.5,
+     "text": "while thus dismissing her"
+    },
+    {
+     "ms": 297.3,
+     "text": "while thus dismissing her the"
+    },
+    {
+     "ms": 316.3,
+     "text": "while thus dismissing her the maiden"
+    },
+    {
+     "ms": 334.9,
+     "text": "while thus dismissing her the maiden lady"
+    },
+    {
+     "ms": 353.4,
+     "text": "while thus dismissing her the maiden lady stepped"
+    },
+    {
+     "ms": 372.2,
+     "text": "while thus dismissing her the maiden lady stepped forward"
+    },
+    {
+     "ms": 391.3,
+     "text": "while thus dismissing her the maiden lady stepped forward picked"
+    },
+    {
+     "ms": 409.8,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Pho"
+    },
+    {
+     "ms": 428.6,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe"
+    },
+    {
+     "ms": 447.4,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and"
+    },
+    {
+     "ms": 466.2,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed"
+    },
+    {
+     "ms": 485.1,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her"
+    },
+    {
+     "ms": 504.0,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to"
+    },
+    {
+     "ms": 523.3,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her"
+    },
+    {
+     "ms": 542.3,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart"
+    },
+    {
+     "ms": 561.5,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which"
+    },
+    {
+     "ms": 580.3,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat"
+    },
+    {
+     "ms": 600.2,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against"
+    },
+    {
+     "ms": 618.9,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the"
+    },
+    {
+     "ms": 637.4,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl"
+    },
+    {
+     "ms": 655.8,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bos"
+    },
+    {
+     "ms": 674.3,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom"
+    },
+    {
+     "ms": 693.0,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with"
+    },
+    {
+     "ms": 711.9,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with a"
+    },
+    {
+     "ms": 730.9,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with a strong"
+    },
+    {
+     "ms": 749.8,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with a strong tie"
+    },
+    {
+     "ms": 768.5,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with a strong tie and"
+    },
+    {
+     "ms": 786.8,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with a strong tie and tum"
+    },
+    {
+     "ms": 805.4,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with a strong tie and tumult"
+    },
+    {
+     "ms": 823.8,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with a strong tie and tumultuous"
+    },
+    {
+     "ms": 842.4,
+     "text": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with a strong tie and tumultuous swell"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong pie and to molt you as well.",
+   "finetuned": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with a strong tie and tumultuous swell",
+   "wer_base": 0.3225806451612903,
+   "wer_finetuned": 0.12903225806451613,
+   "duration_s": 11.31
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "car_horn",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.9,
+    "degrade": 0.0,
+    "base_decode": 957.7,
+    "finetuned_decode": 891.8
+   },
+   "base_emissions": [
+    {
+     "ms": 202.7,
+     "text": "While"
+    },
+    {
+     "ms": 221.9,
+     "text": "While thus"
+    },
+    {
+     "ms": 240.8,
+     "text": "While thus dismiss"
+    },
+    {
+     "ms": 259.5,
+     "text": "While thus dismissing"
+    },
+    {
+     "ms": 278.0,
+     "text": "While thus dismissing her"
+    },
+    {
+     "ms": 296.9,
+     "text": "While thus dismissing her,"
+    },
+    {
+     "ms": 315.0,
+     "text": "While thus dismissing her, the"
+    },
+    {
+     "ms": 333.6,
+     "text": "While thus dismissing her, the maiden"
+    },
+    {
+     "ms": 351.7,
+     "text": "While thus dismissing her, the maiden lady"
+    },
+    {
+     "ms": 369.9,
+     "text": "While thus dismissing her, the maiden lady stepped"
+    },
+    {
+     "ms": 388.1,
+     "text": "While thus dismissing her, the maiden lady stepped forward"
+    },
+    {
+     "ms": 406.2,
+     "text": "While thus dismissing her, the maiden lady stepped forward,"
+    },
+    {
+     "ms": 424.7,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed"
+    },
+    {
+     "ms": 442.6,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Pho"
+    },
+    {
+     "ms": 461.0,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe"
+    },
+    {
+     "ms": 478.8,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and"
+    },
+    {
+     "ms": 496.7,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed"
+    },
+    {
+     "ms": 514.4,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her"
+    },
+    {
+     "ms": 532.6,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to"
+    },
+    {
+     "ms": 550.6,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her"
+    },
+    {
+     "ms": 568.7,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart"
+    },
+    {
+     "ms": 586.8,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart,"
+    },
+    {
+     "ms": 605.0,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which"
+    },
+    {
+     "ms": 623.2,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat"
+    },
+    {
+     "ms": 641.2,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against"
+    },
+    {
+     "ms": 659.4,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the"
+    },
+    {
+     "ms": 677.6,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl"
+    },
+    {
+     "ms": 695.6,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's"
+    },
+    {
+     "ms": 713.7,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bos"
+    },
+    {
+     "ms": 731.7,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom"
+    },
+    {
+     "ms": 749.6,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with"
+    },
+    {
+     "ms": 767.8,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a"
+    },
+    {
+     "ms": 786.2,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong"
+    },
+    {
+     "ms": 804.4,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong,"
+    },
+    {
+     "ms": 826.3,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high"
+    },
+    {
+     "ms": 845.0,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high and"
+    },
+    {
+     "ms": 863.8,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high and tum"
+    },
+    {
+     "ms": 882.9,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high and tumult"
+    },
+    {
+     "ms": 901.7,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high and tumultuous"
+    },
+    {
+     "ms": 920.1,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high and tumultuous swell"
+    },
+    {
+     "ms": 938.6,
+     "text": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high and tumultuous swell."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 227.1,
+     "text": "while"
+    },
+    {
+     "ms": 247.0,
+     "text": "while thus"
+    },
+    {
+     "ms": 266.0,
+     "text": "while thus dismiss"
+    },
+    {
+     "ms": 285.0,
+     "text": "while thus dismissing"
+    },
+    {
+     "ms": 303.9,
+     "text": "while thus dismissing her"
+    },
+    {
+     "ms": 322.7,
+     "text": "while thus dismissing her the"
+    },
+    {
+     "ms": 341.3,
+     "text": "while thus dismissing her the maiden"
+    },
+    {
+     "ms": 359.5,
+     "text": "while thus dismissing her the maiden lady"
+    },
+    {
+     "ms": 377.8,
+     "text": "while thus dismissing her the maiden lady stepped"
+    },
+    {
+     "ms": 396.6,
+     "text": "while thus dismissing her the maiden lady stepped forward"
+    },
+    {
+     "ms": 414.9,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed"
+    },
+    {
+     "ms": 433.1,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Pho"
+    },
+    {
+     "ms": 451.0,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe"
+    },
+    {
+     "ms": 469.1,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and"
+    },
+    {
+     "ms": 487.0,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed"
+    },
+    {
+     "ms": 505.3,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her"
+    },
+    {
+     "ms": 523.3,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to"
+    },
+    {
+     "ms": 541.2,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her"
+    },
+    {
+     "ms": 559.2,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart"
+    },
+    {
+     "ms": 577.1,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which"
+    },
+    {
+     "ms": 595.3,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat"
+    },
+    {
+     "ms": 613.2,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against"
+    },
+    {
+     "ms": 631.5,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the"
+    },
+    {
+     "ms": 649.4,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl"
+    },
+    {
+     "ms": 668.0,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's"
+    },
+    {
+     "ms": 686.0,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bos"
+    },
+    {
+     "ms": 704.0,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom"
+    },
+    {
+     "ms": 722.1,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with"
+    },
+    {
+     "ms": 740.2,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with a"
+    },
+    {
+     "ms": 758.5,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with a strong"
+    },
+    {
+     "ms": 777.2,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with a strong high"
+    },
+    {
+     "ms": 795.9,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with a strong high and"
+    },
+    {
+     "ms": 814.3,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with a strong high and tum"
+    },
+    {
+     "ms": 833.3,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with a strong high and tumult"
+    },
+    {
+     "ms": 852.3,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with a strong high and tumultuous"
+    },
+    {
+     "ms": 871.3,
+     "text": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with a strong high and tumultuous swell"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high and tumultuous swell.",
+   "finetuned": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with a strong high and tumultuous swell",
+   "wer_base": 0.03225806451612903,
+   "wer_finetuned": 0.03225806451612903,
+   "duration_s": 11.31
+  }
+ }
+}

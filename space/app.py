@@ -138,8 +138,37 @@ def wer(reference: str, hypothesis: str) -> float | None:
     return jiwer.wer(ref, _normalizer(hypothesis) or "<empty>")
 
 
+class EmissionTrace:
+    """generate() streamer that timestamps every decoded token.
+
+    Pure observation: it does not change decoding (greedy, same tokens). The
+    static replay page plays these timestamps back so words appear at the speed
+    they were really produced on the Space's CPU.
+    """
+
+    def __init__(self, tokenizer, started: float):
+        self.tokenizer, self.started = tokenizer, started
+        self.ids: list[int] = []
+        self.events: list[dict] = []
+        self.first = True
+
+    def put(self, value) -> None:
+        if self.first:  # the decoder prompt, not generated text
+            self.first = False
+            return
+        self.ids.extend(int(t) for t in value.reshape(-1).tolist())
+        text = self.tokenizer.decode(self.ids, skip_special_tokens=True).strip()
+        if not self.events or text != self.events[-1]["text"]:
+            self.events.append({"ms": round((time.perf_counter() - self.started) * 1000, 1),
+                                "text": text})
+
+    def end(self) -> None:
+        pass
+
+
 @torch.no_grad()
-def run_model(wave: torch.Tensor, adapter: str | None) -> tuple[str, float]:
+def run_model(wave: torch.Tensor, adapter: str | None) -> tuple[str, float, list[dict]]:
+    """(text, seconds, emission trace). Seconds cover features + generation."""
     from reach_asr.transcribe import load_pipeline
 
     torch.set_num_threads(THREADS)  # per calling thread for OpenMP; Gradio runs us in a worker
@@ -148,9 +177,10 @@ def run_model(wave: torch.Tensor, adapter: str | None) -> tuple[str, float]:
     features = processor.feature_extractor(
         wave.numpy(), sampling_rate=WHISPER_SR, return_tensors="pt"
     ).input_features.to(device)
-    ids = model.generate(features, max_new_tokens=200)
+    trace = EmissionTrace(processor.tokenizer, started)
+    ids = model.generate(features, max_new_tokens=200, streamer=trace)
     text = processor.batch_decode(ids, skip_special_tokens=True)[0].strip()
-    return text, time.perf_counter() - started
+    return text, time.perf_counter() - started, trace.events
 
 
 def load_noise(name: str) -> torch.Tensor | None:
@@ -167,12 +197,15 @@ def transcribe(audio_path, phone_line, noise_name, snr_db, packet_loss, referenc
         raise gr.Error("Upload or record a clip first (English, up to 30 s).")
     if not READY.wait(timeout=180):
         raise gr.Error(f"Models are not ready: {STATE['detail']}")
+    t_decode = time.perf_counter()
     try:
         audio = decode(Path(audio_path).read_bytes(), Path(audio_path).name)
     except ValueError as exc:
         raise gr.Error(str(exc)) from exc
     wave = audio.waveform
+    decode_s = time.perf_counter() - t_decode
 
+    degrade_s = 0.0
     settings = {"phone_line": bool(phone_line), "noise": None, "snr_db": float(snr_db),
                 "packet_loss": float(packet_loss)}
     if phone_line:
@@ -184,11 +217,13 @@ def transcribe(audio_path, phone_line, noise_name, snr_db, packet_loss, referenc
             packet_loss_rate=float(packet_loss),
             apply_noise=noise is not None,
         )
+        t_degrade = time.perf_counter()
         wave, _ = degrade(wave, WHISPER_SR, config, noise, seed=SEED)
         wave = wave.to(torch.float32)
+        degrade_s = time.perf_counter() - t_degrade
 
-    base_text, base_s = run_model(wave, None)
-    ft_text, ft_s = run_model(wave, ADAPTER)
+    base_text, base_s, base_events = run_model(wave, None)
+    ft_text, ft_s, ft_events = run_model(wave, ADAPTER)
 
     ref = (reference or "").strip()
     wb = wer(ref, base_text) if ref else None
@@ -210,7 +245,16 @@ def transcribe(audio_path, phone_line, noise_name, snr_db, packet_loss, referenc
         info += f" WER on this clip: base {wb:.1%}, fine-tuned {wf:.1%}."
     raw = {"base": base_text, "finetuned": ft_text, "settings": settings, "duration_s": audio.duration_s,
            "wer_base": wb, "wer_finetuned": wf, "seconds_base": round(base_s, 2),
-           "seconds_finetuned": round(ft_s, 2), "info": info}
+           "seconds_finetuned": round(ft_s, 2), "info": info,
+           "trace": {"stages_ms": {"decode_audio": round(decode_s * 1000, 1),
+                                   "degrade": round(degrade_s * 1000, 1),
+                                   "base_decode": round(base_s * 1000, 1),
+                                   "finetuned_decode": round(ft_s * 1000, 1)},
+                     "base_emissions": base_events, "finetuned_emissions": ft_events,
+                     "cpu_threads": THREADS,
+                     "space": os.environ.get("SPACE_ID", "local"),
+                     "note": "emission ms are wall-clock from the start of that model's "
+                             "feature extraction, on the Space's CPU"}}
     return card, str(heard_path), raw
 
 
@@ -240,8 +284,9 @@ with gr.Blocks(title="reach-asr: Whisper for noisy phone audio") as demo:
         with gr.Column(scale=1, min_width=260):
             phone = gr.Checkbox(value=True, label="Simulate phone line",
                                 info="Off: the clean original. On: passband, G.711, noise, packet loss.")
-            sample = gr.Radio(list(SAMPLES), value=FIRST, label="Recorded samples (instant)",
-                              info="Random LibriSpeech eval clips. One is a loss for the fine-tune.")
+            sample = gr.Dropdown(list(SAMPLES), value=FIRST, label="Recorded samples (instant)",
+                                 info="Random LibriSpeech eval clips, varied noise and SNR. "
+                                      "Some are losses for the fine-tune.")
         with gr.Column(scale=3):
             first_audio, first_card = sample_card(FIRST, True)
             sample_audio = gr.Audio(first_audio, label="What the models heard", interactive=False,

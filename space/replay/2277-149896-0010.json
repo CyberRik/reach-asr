@@ -1,0 +1,63 @@
+{
+ "id": "2277-149896-0010",
+ "reference": "SO LITTLE DID HE CONSIDER DROUET THAT IT NEVER ONCE OCCURRED TO HIM TO WORRY ABOUT HIS FINDING OUT",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "wind",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "base": "so little that he considered drew that it never once occurred to him to worry about his finding out.",
+   "finetuned": "so little that he considered drew that it never once occurred to him to worry about his finding out",
+   "info": "CPU time: base 0.6 s, fine-tuned 0.6 s, for 5.3 s of audio. WER on this clip: base 15.8%, fine-tuned 15.8%.",
+   "raw": {
+    "base": "so little that he considered drew that it never once occurred to him to worry about his finding out.",
+    "finetuned": "so little that he considered drew that it never once occurred to him to worry about his finding out",
+    "settings": {
+     "phone_line": true,
+     "noise": "wind",
+     "snr_db": 10.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 5.275,
+    "wer_base": 0.15789473684210525,
+    "wer_finetuned": 0.15789473684210525,
+    "seconds_base": 0.57,
+    "seconds_finetuned": 0.56,
+    "info": "CPU time: base 0.6 s, fine-tuned 0.6 s, for 5.3 s of audio. WER on this clip: base 15.8%, fine-tuned 15.8%."
+   },
+   "heard": "2277-149896-0010.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "wind",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "base": "So little did he consider Drua that it never once occurred to him to worry about his finding out.",
+   "finetuned": "so little did he consider drew that it never once occurred to him to worry about his finding out",
+   "info": "CPU time: base 0.6 s, fine-tuned 0.6 s, for 5.3 s of audio. WER on this clip: base 5.3%, fine-tuned 5.3%.",
+   "raw": {
+    "base": "So little did he consider Drua that it never once occurred to him to worry about his finding out.",
+    "finetuned": "so little did he consider drew that it never once occurred to him to worry about his finding out",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 10.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 5.275,
+    "wer_base": 0.05263157894736842,
+    "wer_finetuned": 0.05263157894736842,
+    "seconds_base": 0.64,
+    "seconds_finetuned": 0.58,
+    "info": "CPU time: base 0.6 s, fine-tuned 0.6 s, for 5.3 s of audio. WER on this clip: base 5.3%, fine-tuned 5.3%."
+   }
+  }
+ }
+}

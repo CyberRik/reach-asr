@@ -1,0 +1,433 @@
+{
+ "id": "2277-149896-0009",
+ "reference": "WHILE THE DANGER HAD NOT LESSENED IT HAD NOT AS YET MATERIALISED AND WITH HIM NO NEWS WAS GOOD NEWS",
+ "recorded_utc": "2026-12-01T19:20:47+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "clock_alarm",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.8,
+    "degrade": 11.1,
+    "base_decode": 663.7,
+    "finetuned_decode": 640.8
+   },
+   "base_emissions": [
+    {
+     "ms": 197.3,
+     "text": "While"
+    },
+    {
+     "ms": 217.2,
+     "text": "While the"
+    },
+    {
+     "ms": 236.5,
+     "text": "While the danger"
+    },
+    {
+     "ms": 256.3,
+     "text": "While the danger had"
+    },
+    {
+     "ms": 275.9,
+     "text": "While the danger had not"
+    },
+    {
+     "ms": 295.9,
+     "text": "While the danger had not wors"
+    },
+    {
+     "ms": 315.3,
+     "text": "While the danger had not worsened"
+    },
+    {
+     "ms": 334.5,
+     "text": "While the danger had not worsened,"
+    },
+    {
+     "ms": 354.5,
+     "text": "While the danger had not worsened, it"
+    },
+    {
+     "ms": 374.3,
+     "text": "While the danger had not worsened, it had"
+    },
+    {
+     "ms": 393.6,
+     "text": "While the danger had not worsened, it had not"
+    },
+    {
+     "ms": 413.1,
+     "text": "While the danger had not worsened, it had not as"
+    },
+    {
+     "ms": 433.3,
+     "text": "While the danger had not worsened, it had not as yet"
+    },
+    {
+     "ms": 453.4,
+     "text": "While the danger had not worsened, it had not as yet material"
+    },
+    {
+     "ms": 472.4,
+     "text": "While the danger had not worsened, it had not as yet materialized"
+    },
+    {
+     "ms": 491.7,
+     "text": "While the danger had not worsened, it had not as yet materialized,"
+    },
+    {
+     "ms": 510.9,
+     "text": "While the danger had not worsened, it had not as yet materialized, and"
+    },
+    {
+     "ms": 530.4,
+     "text": "While the danger had not worsened, it had not as yet materialized, and within"
+    },
+    {
+     "ms": 549.2,
+     "text": "While the danger had not worsened, it had not as yet materialized, and within no"
+    },
+    {
+     "ms": 568.4,
+     "text": "While the danger had not worsened, it had not as yet materialized, and within no news"
+    },
+    {
+     "ms": 587.3,
+     "text": "While the danger had not worsened, it had not as yet materialized, and within no news was"
+    },
+    {
+     "ms": 606.2,
+     "text": "While the danger had not worsened, it had not as yet materialized, and within no news was good"
+    },
+    {
+     "ms": 625.1,
+     "text": "While the danger had not worsened, it had not as yet materialized, and within no news was good news"
+    },
+    {
+     "ms": 644.3,
+     "text": "While the danger had not worsened, it had not as yet materialized, and within no news was good news."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 203.2,
+     "text": "while"
+    },
+    {
+     "ms": 224.3,
+     "text": "while the"
+    },
+    {
+     "ms": 245.2,
+     "text": "while the danger"
+    },
+    {
+     "ms": 265.4,
+     "text": "while the danger had"
+    },
+    {
+     "ms": 284.9,
+     "text": "while the danger had not"
+    },
+    {
+     "ms": 305.2,
+     "text": "while the danger had not less"
+    },
+    {
+     "ms": 325.8,
+     "text": "while the danger had not lessened"
+    },
+    {
+     "ms": 346.1,
+     "text": "while the danger had not lessened it"
+    },
+    {
+     "ms": 366.0,
+     "text": "while the danger had not lessened it had"
+    },
+    {
+     "ms": 385.6,
+     "text": "while the danger had not lessened it had not"
+    },
+    {
+     "ms": 405.4,
+     "text": "while the danger had not lessened it had not as"
+    },
+    {
+     "ms": 425.4,
+     "text": "while the danger had not lessened it had not as yet"
+    },
+    {
+     "ms": 445.0,
+     "text": "while the danger had not lessened it had not as yet material"
+    },
+    {
+     "ms": 465.6,
+     "text": "while the danger had not lessened it had not as yet materialized"
+    },
+    {
+     "ms": 484.9,
+     "text": "while the danger had not lessened it had not as yet materialized and"
+    },
+    {
+     "ms": 504.7,
+     "text": "while the danger had not lessened it had not as yet materialized and with"
+    },
+    {
+     "ms": 524.1,
+     "text": "while the danger had not lessened it had not as yet materialized and with him"
+    },
+    {
+     "ms": 543.2,
+     "text": "while the danger had not lessened it had not as yet materialized and with him no"
+    },
+    {
+     "ms": 562.3,
+     "text": "while the danger had not lessened it had not as yet materialized and with him no news"
+    },
+    {
+     "ms": 582.1,
+     "text": "while the danger had not lessened it had not as yet materialized and with him no news was"
+    },
+    {
+     "ms": 601.0,
+     "text": "while the danger had not lessened it had not as yet materialized and with him no news was good"
+    },
+    {
+     "ms": 620.5,
+     "text": "while the danger had not lessened it had not as yet materialized and with him no news was good news"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "While the danger had not worsened, it had not as yet materialized, and within no news was good news.",
+   "finetuned": "while the danger had not lessened it had not as yet materialized and with him no news was good news",
+   "wer_base": 0.15,
+   "wer_finetuned": 0.0,
+   "duration_s": 5.815
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "clock_alarm",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 0.0,
+    "base_decode": 675.1,
+    "finetuned_decode": 625.7
+   },
+   "base_emissions": [
+    {
+     "ms": 196.3,
+     "text": "While"
+    },
+    {
+     "ms": 216.7,
+     "text": "While the"
+    },
+    {
+     "ms": 236.4,
+     "text": "While the danger"
+    },
+    {
+     "ms": 256.4,
+     "text": "While the danger had"
+    },
+    {
+     "ms": 276.5,
+     "text": "While the danger had not"
+    },
+    {
+     "ms": 296.5,
+     "text": "While the danger had not less"
+    },
+    {
+     "ms": 316.1,
+     "text": "While the danger had not lessened"
+    },
+    {
+     "ms": 335.3,
+     "text": "While the danger had not lessened,"
+    },
+    {
+     "ms": 354.3,
+     "text": "While the danger had not lessened, it"
+    },
+    {
+     "ms": 373.2,
+     "text": "While the danger had not lessened, it had"
+    },
+    {
+     "ms": 392.3,
+     "text": "While the danger had not lessened, it had not"
+    },
+    {
+     "ms": 411.4,
+     "text": "While the danger had not lessened, it had not as"
+    },
+    {
+     "ms": 429.9,
+     "text": "While the danger had not lessened, it had not as yet"
+    },
+    {
+     "ms": 448.7,
+     "text": "While the danger had not lessened, it had not as yet material"
+    },
+    {
+     "ms": 467.5,
+     "text": "While the danger had not lessened, it had not as yet materialized"
+    },
+    {
+     "ms": 486.1,
+     "text": "While the danger had not lessened, it had not as yet materialized,"
+    },
+    {
+     "ms": 505.3,
+     "text": "While the danger had not lessened, it had not as yet materialized, and"
+    },
+    {
+     "ms": 524.3,
+     "text": "While the danger had not lessened, it had not as yet materialized, and with"
+    },
+    {
+     "ms": 543.1,
+     "text": "While the danger had not lessened, it had not as yet materialized, and with him"
+    },
+    {
+     "ms": 561.4,
+     "text": "While the danger had not lessened, it had not as yet materialized, and with him no"
+    },
+    {
+     "ms": 580.4,
+     "text": "While the danger had not lessened, it had not as yet materialized, and with him no news"
+    },
+    {
+     "ms": 598.9,
+     "text": "While the danger had not lessened, it had not as yet materialized, and with him no news was"
+    },
+    {
+     "ms": 617.3,
+     "text": "While the danger had not lessened, it had not as yet materialized, and with him no news was good"
+    },
+    {
+     "ms": 636.2,
+     "text": "While the danger had not lessened, it had not as yet materialized, and with him no news was good news"
+    },
+    {
+     "ms": 655.5,
+     "text": "While the danger had not lessened, it had not as yet materialized, and with him no news was good news."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 200.2,
+     "text": "while"
+    },
+    {
+     "ms": 220.1,
+     "text": "while the"
+    },
+    {
+     "ms": 240.2,
+     "text": "while the danger"
+    },
+    {
+     "ms": 259.6,
+     "text": "while the danger had"
+    },
+    {
+     "ms": 279.5,
+     "text": "while the danger had not"
+    },
+    {
+     "ms": 299.4,
+     "text": "while the danger had not less"
+    },
+    {
+     "ms": 318.9,
+     "text": "while the danger had not lessened"
+    },
+    {
+     "ms": 338.3,
+     "text": "while the danger had not lessened it"
+    },
+    {
+     "ms": 357.4,
+     "text": "while the danger had not lessened it had"
+    },
+    {
+     "ms": 376.6,
+     "text": "while the danger had not lessened it had not"
+    },
+    {
+     "ms": 395.5,
+     "text": "while the danger had not lessened it had not as"
+    },
+    {
+     "ms": 414.4,
+     "text": "while the danger had not lessened it had not as yet"
+    },
+    {
+     "ms": 433.6,
+     "text": "while the danger had not lessened it had not as yet material"
+    },
+    {
+     "ms": 452.9,
+     "text": "while the danger had not lessened it had not as yet materialized"
+    },
+    {
+     "ms": 471.9,
+     "text": "while the danger had not lessened it had not as yet materialized and"
+    },
+    {
+     "ms": 490.8,
+     "text": "while the danger had not lessened it had not as yet materialized and with"
+    },
+    {
+     "ms": 509.9,
+     "text": "while the danger had not lessened it had not as yet materialized and with him"
+    },
+    {
+     "ms": 529.3,
+     "text": "while the danger had not lessened it had not as yet materialized and with him no"
+    },
+    {
+     "ms": 548.7,
+     "text": "while the danger had not lessened it had not as yet materialized and with him no news"
+    },
+    {
+     "ms": 568.1,
+     "text": "while the danger had not lessened it had not as yet materialized and with him no news was"
+    },
+    {
+     "ms": 587.3,
+     "text": "while the danger had not lessened it had not as yet materialized and with him no news was good"
+    },
+    {
+     "ms": 606.3,
+     "text": "while the danger had not lessened it had not as yet materialized and with him no news was good news"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "While the danger had not lessened, it had not as yet materialized, and with him no news was good news.",
+   "finetuned": "while the danger had not lessened it had not as yet materialized and with him no news was good news",
+   "wer_base": 0.0,
+   "wer_finetuned": 0.0,
+   "duration_s": 5.815
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "2277-149874-0009",
+ "reference": "ONE COULD SEE THAT HE WAS VERY MUCH WRAPPED UP IN HIS OFFSPRING",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "clock_alarm",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "base": "one could see that he was very much wrapped up in his offspring.",
+   "finetuned": "one could see that he was very much wrapped up in his offspring",
+   "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 3.4 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "one could see that he was very much wrapped up in his offspring.",
+    "finetuned": "one could see that he was very much wrapped up in his offspring",
+    "settings": {
+     "phone_line": true,
+     "noise": "clock_alarm",
+     "snr_db": 5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 3.35,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.46,
+    "seconds_finetuned": 0.45,
+    "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 3.4 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+   },
+   "heard": "2277-149874-0009.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "clock_alarm",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "base": "One could see that he was very much wrapped up in his offspring.",
+   "finetuned": "one could see that he was very much wrapped up in his offspring",
+   "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 3.4 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "One could see that he was very much wrapped up in his offspring.",
+    "finetuned": "one could see that he was very much wrapped up in his offspring",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 3.35,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.48,
+    "seconds_finetuned": 0.45,
+    "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 3.4 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+   }
+  }
+ }
+}

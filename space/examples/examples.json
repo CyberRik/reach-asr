@@ -46,5 +46,149 @@
   "duration_s": 4.985,
   "noise": "glass_breaking",
   "snr_db": 5
+ },
+ {
+  "file": "7976-110124-0021.wav",
+  "id": "7976-110124-0021",
+  "reference": "PASS THE CHARM OUT TO ME THEN SAID THE ROBBER",
+  "duration_s": 3.365,
+  "noise": "footsteps",
+  "snr_db": 0
+ },
+ {
+  "file": "2277-149897-0029.wav",
+  "id": "2277-149897-0029",
+  "reference": "HE DID MANAGE TO BRING HIMSELF INTO THE MOOD TO GO OUT TO CARRIE BUT WHEN HE GOT IN OGDEN PLACE HE THOUGHT HE SAW A MAN WATCHING HIM AND WENT AWAY",
+  "duration_s": 7.645,
+  "noise": "door_wood_knock",
+  "snr_db": 10
+ },
+ {
+  "file": "2277-149896-0005.wav",
+  "id": "2277-149896-0005",
+  "reference": "MANY LITTLE WRINKLES GATHERED BETWEEN HIS EYES AS HE CONTEMPLATED THIS AND HIS BROW MOISTENED",
+  "duration_s": 5.6,
+  "noise": "helicopter",
+  "snr_db": 5
+ },
+ {
+  "file": "2277-149897-0015.wav",
+  "id": "2277-149897-0015",
+  "reference": "IN ABOUT AN HOUR AND THREE QUARTERS THE BOY RETURNED",
+  "duration_s": 3.04,
+  "noise": "rain",
+  "snr_db": 5
+ },
+ {
+  "file": "2277-149896-0020.wav",
+  "id": "2277-149896-0020",
+  "reference": "THEN HE SAT DOWN IN HIS CHAIR AND GAZED WITHOUT SEEING CONTEMPLATING THE RESULT OF HIS WORK",
+  "duration_s": 5.285,
+  "noise": "footsteps",
+  "snr_db": -5
+ },
+ {
+  "file": "2277-149897-0010.wav",
+  "id": "2277-149897-0010",
+  "reference": "HE WAS BEATEN FOR TO NIGHT AND HE MIGHT JUST AS WELL MAKE THE BEST OF IT",
+  "duration_s": 3.625,
+  "noise": "wind",
+  "snr_db": -5
+ },
+ {
+  "file": "2277-149897-0019.wav",
+  "id": "2277-149897-0019",
+  "reference": "THREE O'CLOCK CAME FOUR FIVE SIX AND NO LETTER",
+  "duration_s": 4.85,
+  "noise": "crying_baby",
+  "snr_db": 0
+ },
+ {
+  "file": "2086-149220-0025.wav",
+  "id": "2086-149220-0025",
+  "reference": "WHILE WE GIVE IT CREDIT ONLY FOR DEPICTING THE MEREST SURFACE IT ACTUALLY BRINGS OUT THE SECRET CHARACTER WITH A TRUTH THAT NO PAINTER WOULD EVER VENTURE UPON EVEN COULD HE DETECT IT",
+  "duration_s": 10.255,
+  "noise": "glass_breaking",
+  "snr_db": 10
+ },
+ {
+  "file": "2035-147961-0002.wav",
+  "id": "2035-147961-0002",
+  "reference": "SHE ASKED PETER TO WAIT A MOMENT AND WHEN SHE CAME BACK FROM THE KITCHEN SHE BROUGHT A BAG OF SANDWICHES AND DOUGHNUTS FOR US",
+  "duration_s": 6.995,
+  "noise": "coughing",
+  "snr_db": 0
+ },
+ {
+  "file": "2277-149896-0010.wav",
+  "id": "2277-149896-0010",
+  "reference": "SO LITTLE DID HE CONSIDER DROUET THAT IT NEVER ONCE OCCURRED TO HIM TO WORRY ABOUT HIS FINDING OUT",
+  "duration_s": 5.275,
+  "noise": "wind",
+  "snr_db": 10
+ },
+ {
+  "file": "2277-149896-0018.wav",
+  "id": "2277-149896-0018",
+  "reference": "HIS FIRST IMPULSE WAS TO WRITE BUT FOUR WORDS IN REPLY GO TO THE DEVIL",
+  "duration_s": 4.545,
+  "noise": "car_horn",
+  "snr_db": 0
+ },
+ {
+  "file": "2086-149220-0021.wav",
+  "id": "2086-149220-0021",
+  "reference": "IT IS LIKE A BANDAGE OVER ONE'S EYES TO COME INTO IT",
+  "duration_s": 3.335,
+  "noise": "crackling_fire",
+  "snr_db": 0
+ },
+ {
+  "file": "7976-105575-0018.wav",
+  "id": "7976-105575-0018",
+  "reference": "GO BACK TO THE REGIMENT HE SAID SMILING ALL WILL BE NEEDED",
+  "duration_s": 4.29,
+  "noise": "crying_baby",
+  "snr_db": 5
+ },
+ {
+  "file": "7976-105575-0007.wav",
+  "id": "7976-105575-0007",
+  "reference": "THAT NIGHT THE ENEMY SLIPPED AWAY LEAVING HUNDREDS AND HUNDREDS OF HIS DEAD AND WOUNDED ON THE FIELD",
+  "duration_s": 6.48,
+  "noise": "door_wood_knock",
+  "snr_db": -5
+ },
+ {
+  "file": "2277-149874-0009.wav",
+  "id": "2277-149874-0009",
+  "reference": "ONE COULD SEE THAT HE WAS VERY MUCH WRAPPED UP IN HIS OFFSPRING",
+  "duration_s": 3.35,
+  "noise": "clock_alarm",
+  "snr_db": 5
+ },
+ {
+  "file": "2035-147960-0004.wav",
+  "id": "2035-147960-0004",
+  "reference": "IT WAS ON ONE OF THESE GRAVEL BEDS THAT I MET MY ADVENTURE",
+  "duration_s": 4.17,
+  "noise": "rain",
+  "snr_db": 5
+ },
+ {
+  "file": "2277-149897-0028.wav",
+  "id": "2277-149897-0028",
+  "reference": "HE WOULD EXPLAIN TO HER JUST WHERE HE STOOD AND HOW MUCH HE NEEDED HER",
+  "duration_s": 3.625,
+  "noise": "glass_breaking",
+  "snr_db": 10
+ },
+ {
+  "file": "2277-149896-0009.wav",
+  "id": "2277-149896-0009",
+  "reference": "WHILE THE DANGER HAD NOT LESSENED IT HAD NOT AS YET MATERIALISED AND WITH HIM NO NEWS WAS GOOD NEWS",
+  "duration_s": 5.815,
+  "noise": "clock_alarm",
+  "snr_db": 10
  }
 ]

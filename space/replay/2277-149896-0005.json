@@ -1,0 +1,63 @@
+{
+ "id": "2277-149896-0005",
+ "reference": "MANY LITTLE WRINKLES GATHERED BETWEEN HIS EYES AS HE CONTEMPLATED THIS AND HIS BROW MOISTENED",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "helicopter",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "base": "Many little wrinkles gathered between his eyes as he constantly did this and his brown eyes were covered.",
+   "finetuned": "many little wrinkles gathered between his eyes as he contemplated this and his brown voice was heard",
+   "info": "CPU time: base 0.6 s, fine-tuned 0.6 s, for 5.6 s of audio. WER on this clip: base 40.0%, fine-tuned 26.7%.",
+   "raw": {
+    "base": "Many little wrinkles gathered between his eyes as he constantly did this and his brown eyes were covered.",
+    "finetuned": "many little wrinkles gathered between his eyes as he contemplated this and his brown voice was heard",
+    "settings": {
+     "phone_line": true,
+     "noise": "helicopter",
+     "snr_db": 5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 5.6,
+    "wer_base": 0.4,
+    "wer_finetuned": 0.26666666666666666,
+    "seconds_base": 0.56,
+    "seconds_finetuned": 0.56,
+    "info": "CPU time: base 0.6 s, fine-tuned 0.6 s, for 5.6 s of audio. WER on this clip: base 40.0%, fine-tuned 26.7%."
+   },
+   "heard": "2277-149896-0005.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "helicopter",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "base": "Many little wrinkles gathered between his eyes as he contemplated this and his brown moistened.",
+   "finetuned": "many little wrinkles gathered between his eyes as he contemplated this and his brown moistened",
+   "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 5.6 s of audio. WER on this clip: base 6.7%, fine-tuned 6.7%.",
+   "raw": {
+    "base": "Many little wrinkles gathered between his eyes as he contemplated this and his brown moistened.",
+    "finetuned": "many little wrinkles gathered between his eyes as he contemplated this and his brown moistened",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 5.6,
+    "wer_base": 0.06666666666666667,
+    "wer_finetuned": 0.06666666666666667,
+    "seconds_base": 0.54,
+    "seconds_finetuned": 0.55,
+    "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 5.6 s of audio. WER on this clip: base 6.7%, fine-tuned 6.7%."
+   }
+  }
+ }
+}

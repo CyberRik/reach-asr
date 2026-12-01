@@ -1,0 +1,517 @@
+{
+ "id": "7976-110523-0015",
+ "reference": "GRETHEL SHE CRIED IN A PASSION GET SOME WATER QUICKLY BE HANSEL FAT OR LEAN THIS MORNING I WILL KILL AND COOK HIM",
+ "recorded_utc": "2026-12-01T19:17:24+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "wind",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.9,
+    "degrade": 12.5,
+    "base_decode": 780.6,
+    "finetuned_decode": 699.3
+   },
+   "base_emissions": [
+    {
+     "ms": 196.7,
+     "text": "Red"
+    },
+    {
+     "ms": 216.6,
+     "text": "Redhol"
+    },
+    {
+     "ms": 235.9,
+     "text": "Redholk"
+    },
+    {
+     "ms": 254.9,
+     "text": "Redholk you"
+    },
+    {
+     "ms": 273.5,
+     "text": "Redholk you pride"
+    },
+    {
+     "ms": 292.4,
+     "text": "Redholk you pride in"
+    },
+    {
+     "ms": 311.4,
+     "text": "Redholk you pride in that"
+    },
+    {
+     "ms": 330.1,
+     "text": "Redholk you pride in that action"
+    },
+    {
+     "ms": 348.8,
+     "text": "Redholk you pride in that action."
+    },
+    {
+     "ms": 368.0,
+     "text": "Redholk you pride in that action. Get"
+    },
+    {
+     "ms": 386.7,
+     "text": "Redholk you pride in that action. Get some"
+    },
+    {
+     "ms": 405.5,
+     "text": "Redholk you pride in that action. Get some water"
+    },
+    {
+     "ms": 424.0,
+     "text": "Redholk you pride in that action. Get some water quickly"
+    },
+    {
+     "ms": 442.6,
+     "text": "Redholk you pride in that action. Get some water quickly."
+    },
+    {
+     "ms": 460.8,
+     "text": "Redholk you pride in that action. Get some water quickly. They"
+    },
+    {
+     "ms": 479.3,
+     "text": "Redholk you pride in that action. Get some water quickly. They hand"
+    },
+    {
+     "ms": 497.8,
+     "text": "Redholk you pride in that action. Get some water quickly. They handp"
+    },
+    {
+     "ms": 516.4,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked"
+    },
+    {
+     "ms": 535.3,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back"
+    },
+    {
+     "ms": 554.1,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the"
+    },
+    {
+     "ms": 572.5,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain"
+    },
+    {
+     "ms": 590.7,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this"
+    },
+    {
+     "ms": 608.8,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning"
+    },
+    {
+     "ms": 627.7,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning I"
+    },
+    {
+     "ms": 646.0,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning I will"
+    },
+    {
+     "ms": 664.5,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning I will fill"
+    },
+    {
+     "ms": 683.0,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning I will fill in"
+    },
+    {
+     "ms": 701.6,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning I will fill in quick"
+    },
+    {
+     "ms": 720.7,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning I will fill in quicks"
+    },
+    {
+     "ms": 739.4,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning I will fill in quicksand"
+    },
+    {
+     "ms": 757.9,
+     "text": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning I will fill in quicksand."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 198.0,
+     "text": "w"
+    },
+    {
+     "ms": 218.5,
+     "text": "wet"
+    },
+    {
+     "ms": 238.3,
+     "text": "wet hole"
+    },
+    {
+     "ms": 257.8,
+     "text": "wet hole she"
+    },
+    {
+     "ms": 277.1,
+     "text": "wet hole she cried"
+    },
+    {
+     "ms": 296.2,
+     "text": "wet hole she cried in"
+    },
+    {
+     "ms": 315.2,
+     "text": "wet hole she cried in a"
+    },
+    {
+     "ms": 334.4,
+     "text": "wet hole she cried in a mansion"
+    },
+    {
+     "ms": 353.6,
+     "text": "wet hole she cried in a mansion get"
+    },
+    {
+     "ms": 372.9,
+     "text": "wet hole she cried in a mansion get some"
+    },
+    {
+     "ms": 392.0,
+     "text": "wet hole she cried in a mansion get some water"
+    },
+    {
+     "ms": 411.2,
+     "text": "wet hole she cried in a mansion get some water quickly"
+    },
+    {
+     "ms": 430.7,
+     "text": "wet hole she cried in a mansion get some water quickly they"
+    },
+    {
+     "ms": 450.0,
+     "text": "wet hole she cried in a mansion get some water quickly they ham"
+    },
+    {
+     "ms": 469.0,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered"
+    },
+    {
+     "ms": 488.4,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered that"
+    },
+    {
+     "ms": 507.5,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered that your"
+    },
+    {
+     "ms": 526.3,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered that your lean"
+    },
+    {
+     "ms": 545.6,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered that your lean this"
+    },
+    {
+     "ms": 564.5,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered that your lean this morning"
+    },
+    {
+     "ms": 583.8,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered that your lean this morning i"
+    },
+    {
+     "ms": 603.3,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered that your lean this morning i was"
+    },
+    {
+     "ms": 622.5,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered that your lean this morning i was killing"
+    },
+    {
+     "ms": 641.8,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered that your lean this morning i was killing c"
+    },
+    {
+     "ms": 660.8,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered that your lean this morning i was killing cout"
+    },
+    {
+     "ms": 679.6,
+     "text": "wet hole she cried in a mansion get some water quickly they hampered that your lean this morning i was killing coutain"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning I will fill in quicksand.",
+   "finetuned": "wet hole she cried in a mansion get some water quickly they hampered that your lean this morning i was killing coutain",
+   "wer_base": 0.6086956521739131,
+   "wer_finetuned": 0.5217391304347826,
+   "duration_s": 7.75
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "wind",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.9,
+    "degrade": 0.0,
+    "base_decode": 801.9,
+    "finetuned_decode": 675.1
+   },
+   "base_emissions": [
+    {
+     "ms": 198.3,
+     "text": "G"
+    },
+    {
+     "ms": 217.8,
+     "text": "Gret"
+    },
+    {
+     "ms": 237.1,
+     "text": "Gretel"
+    },
+    {
+     "ms": 256.7,
+     "text": "Gretel,"
+    },
+    {
+     "ms": 275.4,
+     "text": "Gretel, she"
+    },
+    {
+     "ms": 294.3,
+     "text": "Gretel, she cried"
+    },
+    {
+     "ms": 313.5,
+     "text": "Gretel, she cried in"
+    },
+    {
+     "ms": 332.8,
+     "text": "Gretel, she cried in a"
+    },
+    {
+     "ms": 351.9,
+     "text": "Gretel, she cried in a passion"
+    },
+    {
+     "ms": 370.6,
+     "text": "Gretel, she cried in a passion."
+    },
+    {
+     "ms": 389.8,
+     "text": "Gretel, she cried in a passion. Get"
+    },
+    {
+     "ms": 408.1,
+     "text": "Gretel, she cried in a passion. Get some"
+    },
+    {
+     "ms": 426.6,
+     "text": "Gretel, she cried in a passion. Get some water"
+    },
+    {
+     "ms": 444.7,
+     "text": "Gretel, she cried in a passion. Get some water quickly"
+    },
+    {
+     "ms": 463.8,
+     "text": "Gretel, she cried in a passion. Get some water quickly."
+    },
+    {
+     "ms": 482.6,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be"
+    },
+    {
+     "ms": 500.8,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be hands"
+    },
+    {
+     "ms": 519.6,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel"
+    },
+    {
+     "ms": 537.8,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel,"
+    },
+    {
+     "ms": 556.7,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat"
+    },
+    {
+     "ms": 575.2,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or"
+    },
+    {
+     "ms": 593.6,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean"
+    },
+    {
+     "ms": 612.2,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean,"
+    },
+    {
+     "ms": 631.0,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this"
+    },
+    {
+     "ms": 649.5,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this morning"
+    },
+    {
+     "ms": 668.4,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this morning I"
+    },
+    {
+     "ms": 686.9,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this morning I will"
+    },
+    {
+     "ms": 705.3,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this morning I will kill"
+    },
+    {
+     "ms": 724.3,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this morning I will kill and"
+    },
+    {
+     "ms": 743.2,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this morning I will kill and cook"
+    },
+    {
+     "ms": 761.8,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this morning I will kill and cook him"
+    },
+    {
+     "ms": 780.5,
+     "text": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this morning I will kill and cook him."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 195.1,
+     "text": "great"
+    },
+    {
+     "ms": 215.4,
+     "text": "great hole"
+    },
+    {
+     "ms": 234.7,
+     "text": "great hole she"
+    },
+    {
+     "ms": 253.9,
+     "text": "great hole she cried"
+    },
+    {
+     "ms": 272.7,
+     "text": "great hole she cried in"
+    },
+    {
+     "ms": 291.7,
+     "text": "great hole she cried in a"
+    },
+    {
+     "ms": 310.8,
+     "text": "great hole she cried in a passion"
+    },
+    {
+     "ms": 330.0,
+     "text": "great hole she cried in a passion get"
+    },
+    {
+     "ms": 349.0,
+     "text": "great hole she cried in a passion get some"
+    },
+    {
+     "ms": 368.5,
+     "text": "great hole she cried in a passion get some water"
+    },
+    {
+     "ms": 387.7,
+     "text": "great hole she cried in a passion get some water quickly"
+    },
+    {
+     "ms": 407.0,
+     "text": "great hole she cried in a passion get some water quickly be"
+    },
+    {
+     "ms": 426.1,
+     "text": "great hole she cried in a passion get some water quickly be hands"
+    },
+    {
+     "ms": 445.1,
+     "text": "great hole she cried in a passion get some water quickly be handsel"
+    },
+    {
+     "ms": 464.6,
+     "text": "great hole she cried in a passion get some water quickly be handsel fat"
+    },
+    {
+     "ms": 483.6,
+     "text": "great hole she cried in a passion get some water quickly be handsel fat or"
+    },
+    {
+     "ms": 502.8,
+     "text": "great hole she cried in a passion get some water quickly be handsel fat or lean"
+    },
+    {
+     "ms": 521.9,
+     "text": "great hole she cried in a passion get some water quickly be handsel fat or lean this"
+    },
+    {
+     "ms": 540.7,
+     "text": "great hole she cried in a passion get some water quickly be handsel fat or lean this morning"
+    },
+    {
+     "ms": 560.1,
+     "text": "great hole she cried in a passion get some water quickly be handsel fat or lean this morning i"
+    },
+    {
+     "ms": 579.4,
+     "text": "great hole she cried in a passion get some water quickly be handsel fat or lean this morning i will"
+    },
+    {
+     "ms": 598.3,
+     "text": "great hole she cried in a passion get some water quickly be handsel fat or lean this morning i will kill"
+    },
+    {
+     "ms": 617.4,
+     "text": "great hole she cried in a passion get some water quickly be handsel fat or lean this morning i will kill and"
+    },
+    {
+     "ms": 636.5,
+     "text": "great hole she cried in a passion get some water quickly be handsel fat or lean this morning i will kill and cook"
+    },
+    {
+     "ms": 655.4,
+     "text": "great hole she cried in a passion get some water quickly be handsel fat or lean this morning i will kill and cook him"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this morning I will kill and cook him.",
+   "finetuned": "great hole she cried in a passion get some water quickly be handsel fat or lean this morning i will kill and cook him",
+   "wer_base": 0.08695652173913043,
+   "wer_finetuned": 0.13043478260869565,
+   "duration_s": 7.75
+  }
+ }
+}

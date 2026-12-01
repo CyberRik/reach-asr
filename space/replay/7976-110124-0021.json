@@ -1,0 +1,63 @@
+{
+ "id": "7976-110124-0021",
+ "reference": "PASS THE CHARM OUT TO ME THEN SAID THE ROBBER",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "footsteps",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "I have to charge out for me then.",
+   "finetuned": "he has the charm out to me then for the robber",
+   "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 3.4 s of audio. WER on this clip: base 80.0%, fine-tuned 30.0%.",
+   "raw": {
+    "base": "I have to charge out for me then.",
+    "finetuned": "he has the charm out to me then for the robber",
+    "settings": {
+     "phone_line": true,
+     "noise": "footsteps",
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 3.365,
+    "wer_base": 0.8,
+    "wer_finetuned": 0.3,
+    "seconds_base": 0.37,
+    "seconds_finetuned": 0.43,
+    "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 3.4 s of audio. WER on this clip: base 80.0%, fine-tuned 30.0%."
+   },
+   "heard": "7976-110124-0021.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "footsteps",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "Pass the charm out to me then,\" said the robber.",
+   "finetuned": "pass the charm out to me then said the robber",
+   "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 3.4 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "Pass the charm out to me then,\" said the robber.",
+    "finetuned": "pass the charm out to me then said the robber",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 3.365,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.44,
+    "seconds_finetuned": 0.41,
+    "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 3.4 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+   }
+  }
+ }
+}

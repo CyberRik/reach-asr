@@ -1,0 +1,63 @@
+{
+ "id": "2277-149896-0020",
+ "reference": "THEN HE SAT DOWN IN HIS CHAIR AND GAZED WITHOUT SEEING CONTEMPLATING THE RESULT OF HIS WORK",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "footsteps",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "base": "Then he's got back in his chair.",
+   "finetuned": "then he set them in his chair which engaged without any interruption and was not considering a result of the work",
+   "info": "CPU time: base 0.4 s, fine-tuned 0.6 s, for 5.3 s of audio. WER on this clip: base 76.5%, fine-tuned 70.6%.",
+   "raw": {
+    "base": "Then he's got back in his chair.",
+    "finetuned": "then he set them in his chair which engaged without any interruption and was not considering a result of the work",
+    "settings": {
+     "phone_line": true,
+     "noise": "footsteps",
+     "snr_db": -5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 5.285,
+    "wer_base": 0.7647058823529411,
+    "wer_finetuned": 0.7058823529411765,
+    "seconds_base": 0.37,
+    "seconds_finetuned": 0.62,
+    "info": "CPU time: base 0.4 s, fine-tuned 0.6 s, for 5.3 s of audio. WER on this clip: base 76.5%, fine-tuned 70.6%."
+   },
+   "heard": "2277-149896-0020.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "footsteps",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "base": "Then he sat down in his chair and gazed without seeing, contemplating the result of his work.",
+   "finetuned": "then he sat down in his chair and gazed without seeing contemplating the result of his work",
+   "info": "CPU time: base 0.6 s, fine-tuned 0.6 s, for 5.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "Then he sat down in his chair and gazed without seeing, contemplating the result of his work.",
+    "finetuned": "then he sat down in his chair and gazed without seeing contemplating the result of his work",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": -5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 5.285,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.59,
+    "seconds_finetuned": 0.56,
+    "info": "CPU time: base 0.6 s, fine-tuned 0.6 s, for 5.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+   }
+  }
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "id": "2277-149897-0019",
+ "reference": "THREE O'CLOCK CAME FOUR FIVE SIX AND NO LETTER",
+ "recorded_utc": "2026-12-01T19:18:51+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "crying_baby",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.6,
+    "degrade": 9.9,
+    "base_decode": 506.7,
+    "finetuned_decode": 419.0
+   },
+   "base_emissions": [
+    {
+     "ms": 199.3,
+     "text": "3"
+    },
+    {
+     "ms": 219.0,
+     "text": "3 o"
+    },
+    {
+     "ms": 238.9,
+     "text": "3 o'"
+    },
+    {
+     "ms": 258.0,
+     "text": "3 o'clock"
+    },
+    {
+     "ms": 277.4,
+     "text": "3 o'clock hands"
+    },
+    {
+     "ms": 297.1,
+     "text": "3 o'clock hands,"
+    },
+    {
+     "ms": 315.6,
+     "text": "3 o'clock hands, 4"
+    },
+    {
+     "ms": 334.4,
+     "text": "3 o'clock hands, 4,"
+    },
+    {
+     "ms": 352.7,
+     "text": "3 o'clock hands, 4, 5"
+    },
+    {
+     "ms": 371.7,
+     "text": "3 o'clock hands, 4, 5,"
+    },
+    {
+     "ms": 392.1,
+     "text": "3 o'clock hands, 4, 5, 6"
+    },
+    {
+     "ms": 413.0,
+     "text": "3 o'clock hands, 4, 5, 6,"
+    },
+    {
+     "ms": 432.8,
+     "text": "3 o'clock hands, 4, 5, 6, and"
+    },
+    {
+     "ms": 451.3,
+     "text": "3 o'clock hands, 4, 5, 6, and no"
+    },
+    {
+     "ms": 469.7,
+     "text": "3 o'clock hands, 4, 5, 6, and no letters"
+    },
+    {
+     "ms": 487.9,
+     "text": "3 o'clock hands, 4, 5, 6, and no letters."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 199.3,
+     "text": "re"
+    },
+    {
+     "ms": 219.3,
+     "text": "rehe"
+    },
+    {
+     "ms": 239.7,
+     "text": "reheap"
+    },
+    {
+     "ms": 259.3,
+     "text": "reheapok"
+    },
+    {
+     "ms": 278.9,
+     "text": "reheapok came"
+    },
+    {
+     "ms": 298.1,
+     "text": "reheapok came 4"
+    },
+    {
+     "ms": 320.5,
+     "text": "reheapok came 4 5"
+    },
+    {
+     "ms": 339.8,
+     "text": "reheapok came 4 5 6"
+    },
+    {
+     "ms": 359.4,
+     "text": "reheapok came 4 5 6 and"
+    },
+    {
+     "ms": 378.8,
+     "text": "reheapok came 4 5 6 and no"
+    },
+    {
+     "ms": 398.5,
+     "text": "reheapok came 4 5 6 and no letters"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "3 o'clock hands, 4, 5, 6, and no letters.",
+   "finetuned": "reheapok came 4 5 6 and no letters",
+   "wer_base": 0.7142857142857143,
+   "wer_finetuned": 0.8571428571428571,
+   "duration_s": 4.85
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "crying_baby",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 0.0,
+    "base_decode": 478.1,
+    "finetuned_decode": 410.0
+   },
+   "base_emissions": [
+    {
+     "ms": 196.8,
+     "text": "3"
+    },
+    {
+     "ms": 216.3,
+     "text": "3 o"
+    },
+    {
+     "ms": 235.3,
+     "text": "3 o'"
+    },
+    {
+     "ms": 254.6,
+     "text": "3 o'clock"
+    },
+    {
+     "ms": 273.3,
+     "text": "3 o'clock came"
+    },
+    {
+     "ms": 291.8,
+     "text": "3 o'clock came,"
+    },
+    {
+     "ms": 310.1,
+     "text": "3 o'clock came, 4"
+    },
+    {
+     "ms": 328.5,
+     "text": "3 o'clock came, 4,"
+    },
+    {
+     "ms": 347.2,
+     "text": "3 o'clock came, 4, 5"
+    },
+    {
+     "ms": 365.8,
+     "text": "3 o'clock came, 4, 5,"
+    },
+    {
+     "ms": 383.8,
+     "text": "3 o'clock came, 4, 5, 6"
+    },
+    {
+     "ms": 402.6,
+     "text": "3 o'clock came, 4, 5, 6 and"
+    },
+    {
+     "ms": 421.7,
+     "text": "3 o'clock came, 4, 5, 6 and no"
+    },
+    {
+     "ms": 440.4,
+     "text": "3 o'clock came, 4, 5, 6 and no letter"
+    },
+    {
+     "ms": 459.0,
+     "text": "3 o'clock came, 4, 5, 6 and no letter."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 196.7,
+     "text": "three"
+    },
+    {
+     "ms": 216.5,
+     "text": "three o"
+    },
+    {
+     "ms": 235.8,
+     "text": "three o'"
+    },
+    {
+     "ms": 254.6,
+     "text": "three o'clock"
+    },
+    {
+     "ms": 273.7,
+     "text": "three o'clock came"
+    },
+    {
+     "ms": 292.5,
+     "text": "three o'clock came four"
+    },
+    {
+     "ms": 311.5,
+     "text": "three o'clock came four five"
+    },
+    {
+     "ms": 330.1,
+     "text": "three o'clock came four five six"
+    },
+    {
+     "ms": 349.1,
+     "text": "three o'clock came four five six and"
+    },
+    {
+     "ms": 370.5,
+     "text": "three o'clock came four five six and no"
+    },
+    {
+     "ms": 390.7,
+     "text": "three o'clock came four five six and no letter"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "3 o'clock came, 4, 5, 6 and no letter.",
+   "finetuned": "three o'clock came four five six and no letter",
+   "wer_base": 0.42857142857142855,
+   "wer_finetuned": 0.0,
+   "duration_s": 4.85
+  }
+ }
+}

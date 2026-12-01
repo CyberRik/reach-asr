@@ -1,0 +1,357 @@
+{
+ "id": "2277-149896-0005",
+ "reference": "MANY LITTLE WRINKLES GATHERED BETWEEN HIS EYES AS HE CONTEMPLATED THIS AND HIS BROW MOISTENED",
+ "recorded_utc": "2026-12-01T19:18:10+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "helicopter",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.8,
+    "degrade": 10.6,
+    "base_decode": 563.3,
+    "finetuned_decode": 563.3
+   },
+   "base_emissions": [
+    {
+     "ms": 208.8,
+     "text": "Many"
+    },
+    {
+     "ms": 228.6,
+     "text": "Many little"
+    },
+    {
+     "ms": 247.9,
+     "text": "Many little wrinkles"
+    },
+    {
+     "ms": 266.8,
+     "text": "Many little wrinkles gathered"
+    },
+    {
+     "ms": 285.3,
+     "text": "Many little wrinkles gathered between"
+    },
+    {
+     "ms": 303.7,
+     "text": "Many little wrinkles gathered between his"
+    },
+    {
+     "ms": 321.9,
+     "text": "Many little wrinkles gathered between his eyes"
+    },
+    {
+     "ms": 340.1,
+     "text": "Many little wrinkles gathered between his eyes as"
+    },
+    {
+     "ms": 359.5,
+     "text": "Many little wrinkles gathered between his eyes as he"
+    },
+    {
+     "ms": 378.5,
+     "text": "Many little wrinkles gathered between his eyes as he constantly"
+    },
+    {
+     "ms": 397.1,
+     "text": "Many little wrinkles gathered between his eyes as he constantly did"
+    },
+    {
+     "ms": 415.7,
+     "text": "Many little wrinkles gathered between his eyes as he constantly did this"
+    },
+    {
+     "ms": 434.1,
+     "text": "Many little wrinkles gathered between his eyes as he constantly did this and"
+    },
+    {
+     "ms": 452.9,
+     "text": "Many little wrinkles gathered between his eyes as he constantly did this and his"
+    },
+    {
+     "ms": 471.4,
+     "text": "Many little wrinkles gathered between his eyes as he constantly did this and his brown"
+    },
+    {
+     "ms": 490.2,
+     "text": "Many little wrinkles gathered between his eyes as he constantly did this and his brown eyes"
+    },
+    {
+     "ms": 508.4,
+     "text": "Many little wrinkles gathered between his eyes as he constantly did this and his brown eyes were"
+    },
+    {
+     "ms": 526.5,
+     "text": "Many little wrinkles gathered between his eyes as he constantly did this and his brown eyes were covered"
+    },
+    {
+     "ms": 544.5,
+     "text": "Many little wrinkles gathered between his eyes as he constantly did this and his brown eyes were covered."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 200.6,
+     "text": "m"
+    },
+    {
+     "ms": 221.5,
+     "text": "many"
+    },
+    {
+     "ms": 241.0,
+     "text": "many little"
+    },
+    {
+     "ms": 259.9,
+     "text": "many little wrinkles"
+    },
+    {
+     "ms": 278.7,
+     "text": "many little wrinkles gathered"
+    },
+    {
+     "ms": 297.8,
+     "text": "many little wrinkles gathered between"
+    },
+    {
+     "ms": 316.7,
+     "text": "many little wrinkles gathered between his"
+    },
+    {
+     "ms": 335.5,
+     "text": "many little wrinkles gathered between his eyes"
+    },
+    {
+     "ms": 355.2,
+     "text": "many little wrinkles gathered between his eyes as"
+    },
+    {
+     "ms": 375.6,
+     "text": "many little wrinkles gathered between his eyes as he"
+    },
+    {
+     "ms": 394.8,
+     "text": "many little wrinkles gathered between his eyes as he contempl"
+    },
+    {
+     "ms": 414.0,
+     "text": "many little wrinkles gathered between his eyes as he contemplated"
+    },
+    {
+     "ms": 432.5,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this"
+    },
+    {
+     "ms": 450.7,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this and"
+    },
+    {
+     "ms": 469.1,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this and his"
+    },
+    {
+     "ms": 487.8,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this and his brown"
+    },
+    {
+     "ms": 506.2,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this and his brown voice"
+    },
+    {
+     "ms": 524.9,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this and his brown voice was"
+    },
+    {
+     "ms": 543.1,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this and his brown voice was heard"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "Many little wrinkles gathered between his eyes as he constantly did this and his brown eyes were covered.",
+   "finetuned": "many little wrinkles gathered between his eyes as he contemplated this and his brown voice was heard",
+   "wer_base": 0.4,
+   "wer_finetuned": 0.26666666666666666,
+   "duration_s": 5.6
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "helicopter",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.8,
+    "degrade": 0.0,
+    "base_decode": 539.6,
+    "finetuned_decode": 545.7
+   },
+   "base_emissions": [
+    {
+     "ms": 201.9,
+     "text": "Many"
+    },
+    {
+     "ms": 221.6,
+     "text": "Many little"
+    },
+    {
+     "ms": 240.5,
+     "text": "Many little wrinkles"
+    },
+    {
+     "ms": 259.0,
+     "text": "Many little wrinkles gathered"
+    },
+    {
+     "ms": 277.6,
+     "text": "Many little wrinkles gathered between"
+    },
+    {
+     "ms": 296.2,
+     "text": "Many little wrinkles gathered between his"
+    },
+    {
+     "ms": 314.7,
+     "text": "Many little wrinkles gathered between his eyes"
+    },
+    {
+     "ms": 333.3,
+     "text": "Many little wrinkles gathered between his eyes as"
+    },
+    {
+     "ms": 352.0,
+     "text": "Many little wrinkles gathered between his eyes as he"
+    },
+    {
+     "ms": 370.5,
+     "text": "Many little wrinkles gathered between his eyes as he contempl"
+    },
+    {
+     "ms": 389.3,
+     "text": "Many little wrinkles gathered between his eyes as he contemplated"
+    },
+    {
+     "ms": 407.8,
+     "text": "Many little wrinkles gathered between his eyes as he contemplated this"
+    },
+    {
+     "ms": 426.5,
+     "text": "Many little wrinkles gathered between his eyes as he contemplated this and"
+    },
+    {
+     "ms": 445.2,
+     "text": "Many little wrinkles gathered between his eyes as he contemplated this and his"
+    },
+    {
+     "ms": 464.0,
+     "text": "Many little wrinkles gathered between his eyes as he contemplated this and his brown"
+    },
+    {
+     "ms": 482.6,
+     "text": "Many little wrinkles gathered between his eyes as he contemplated this and his brown moist"
+    },
+    {
+     "ms": 501.7,
+     "text": "Many little wrinkles gathered between his eyes as he contemplated this and his brown moistened"
+    },
+    {
+     "ms": 520.5,
+     "text": "Many little wrinkles gathered between his eyes as he contemplated this and his brown moistened."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 201.1,
+     "text": "m"
+    },
+    {
+     "ms": 220.8,
+     "text": "many"
+    },
+    {
+     "ms": 240.4,
+     "text": "many little"
+    },
+    {
+     "ms": 260.5,
+     "text": "many little wrinkles"
+    },
+    {
+     "ms": 279.8,
+     "text": "many little wrinkles gathered"
+    },
+    {
+     "ms": 298.9,
+     "text": "many little wrinkles gathered between"
+    },
+    {
+     "ms": 317.7,
+     "text": "many little wrinkles gathered between his"
+    },
+    {
+     "ms": 336.6,
+     "text": "many little wrinkles gathered between his eyes"
+    },
+    {
+     "ms": 355.8,
+     "text": "many little wrinkles gathered between his eyes as"
+    },
+    {
+     "ms": 374.8,
+     "text": "many little wrinkles gathered between his eyes as he"
+    },
+    {
+     "ms": 394.4,
+     "text": "many little wrinkles gathered between his eyes as he contempl"
+    },
+    {
+     "ms": 413.4,
+     "text": "many little wrinkles gathered between his eyes as he contemplated"
+    },
+    {
+     "ms": 432.1,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this"
+    },
+    {
+     "ms": 450.9,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this and"
+    },
+    {
+     "ms": 469.7,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this and his"
+    },
+    {
+     "ms": 488.8,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this and his brown"
+    },
+    {
+     "ms": 507.6,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this and his brown moist"
+    },
+    {
+     "ms": 526.6,
+     "text": "many little wrinkles gathered between his eyes as he contemplated this and his brown moistened"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "Many little wrinkles gathered between his eyes as he contemplated this and his brown moistened.",
+   "finetuned": "many little wrinkles gathered between his eyes as he contemplated this and his brown moistened",
+   "wer_base": 0.06666666666666667,
+   "wer_finetuned": 0.06666666666666667,
+   "duration_s": 5.6
+  }
+ }
+}

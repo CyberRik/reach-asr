@@ -1,0 +1,63 @@
+{
+ "id": "2277-149897-0010",
+ "reference": "HE WAS BEATEN FOR TO NIGHT AND HE MIGHT JUST AS WELL MAKE THE BEST OF IT",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "wind",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "base": "He will be in 49 and he might not be able to come out back to that place.",
+   "finetuned": "he will be beaten for tonight and he might not be well like the best of all",
+   "info": "CPU time: base 0.6 s, fine-tuned 0.5 s, for 3.6 s of audio. WER on this clip: base 88.2%, fine-tuned 47.1%.",
+   "raw": {
+    "base": "He will be in 49 and he might not be able to come out back to that place.",
+    "finetuned": "he will be beaten for tonight and he might not be well like the best of all",
+    "settings": {
+     "phone_line": true,
+     "noise": "wind",
+     "snr_db": -5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 3.625,
+    "wer_base": 0.8823529411764706,
+    "wer_finetuned": 0.47058823529411764,
+    "seconds_base": 0.56,
+    "seconds_finetuned": 0.52,
+    "info": "CPU time: base 0.6 s, fine-tuned 0.5 s, for 3.6 s of audio. WER on this clip: base 88.2%, fine-tuned 47.1%."
+   },
+   "heard": "2277-149897-0010.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "wind",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "base": "He was beaten for tonight and he might just as well make the best of it.",
+   "finetuned": "he was beaten for tonight and he might just as well make the best of it",
+   "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 3.6 s of audio. WER on this clip: base 11.8%, fine-tuned 11.8%.",
+   "raw": {
+    "base": "He was beaten for tonight and he might just as well make the best of it.",
+    "finetuned": "he was beaten for tonight and he might just as well make the best of it",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": -5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 3.625,
+    "wer_base": 0.11764705882352941,
+    "wer_finetuned": 0.11764705882352941,
+    "seconds_base": 0.52,
+    "seconds_finetuned": 0.51,
+    "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 3.6 s of audio. WER on this clip: base 11.8%, fine-tuned 11.8%."
+   }
+  }
+ }
+}

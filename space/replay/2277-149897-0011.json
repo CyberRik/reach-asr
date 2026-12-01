@@ -13,7 +13,7 @@
    },
    "base": "She would take the envelope and know that she had triumphed.",
    "finetuned": "she would take the envelope and know that she had triumphed",
-   "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
    "raw": {
     "base": "She would take the envelope and know that she had triumphed.",
     "finetuned": "she would take the envelope and know that she had triumphed",
@@ -26,9 +26,9 @@
     "duration_s": 3.3,
     "wer_base": 0.0,
     "wer_finetuned": 0.0,
-    "seconds_base": 0.45,
-    "seconds_finetuned": 0.45,
-    "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+    "seconds_base": 0.44,
+    "seconds_finetuned": 0.43,
+    "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
    },
    "heard": "2277-149897-0011.phone.wav"
   },
@@ -41,7 +41,7 @@
    },
    "base": "She would take the envelope and know that she had triumphed.",
    "finetuned": "she would take the envelope and know that she had triumphed",
-   "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
    "raw": {
     "base": "She would take the envelope and know that she had triumphed.",
     "finetuned": "she would take the envelope and know that she had triumphed",
@@ -54,9 +54,9 @@
     "duration_s": 3.3,
     "wer_base": 0.0,
     "wer_finetuned": 0.0,
-    "seconds_base": 0.46,
-    "seconds_finetuned": 0.47,
-    "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+    "seconds_base": 0.45,
+    "seconds_finetuned": 0.43,
+    "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
    }
   }
  }

@@ -1,0 +1,241 @@
+{
+ "id": "7976-110124-0021",
+ "reference": "PASS THE CHARM OUT TO ME THEN SAID THE ROBBER",
+ "recorded_utc": "2026-12-01T19:17:47+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "footsteps",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 7.9,
+    "base_decode": 366.7,
+    "finetuned_decode": 428.6
+   },
+   "base_emissions": [
+    {
+     "ms": 195.6,
+     "text": "I"
+    },
+    {
+     "ms": 215.3,
+     "text": "I have"
+    },
+    {
+     "ms": 234.6,
+     "text": "I have to"
+    },
+    {
+     "ms": 253.7,
+     "text": "I have to charge"
+    },
+    {
+     "ms": 272.5,
+     "text": "I have to charge out"
+    },
+    {
+     "ms": 291.9,
+     "text": "I have to charge out for"
+    },
+    {
+     "ms": 311.1,
+     "text": "I have to charge out for me"
+    },
+    {
+     "ms": 329.4,
+     "text": "I have to charge out for me then"
+    },
+    {
+     "ms": 347.5,
+     "text": "I have to charge out for me then."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 195.2,
+     "text": "he"
+    },
+    {
+     "ms": 215.2,
+     "text": "he has"
+    },
+    {
+     "ms": 234.7,
+     "text": "he has the"
+    },
+    {
+     "ms": 254.8,
+     "text": "he has the charm"
+    },
+    {
+     "ms": 273.8,
+     "text": "he has the charm out"
+    },
+    {
+     "ms": 292.9,
+     "text": "he has the charm out to"
+    },
+    {
+     "ms": 311.8,
+     "text": "he has the charm out to me"
+    },
+    {
+     "ms": 331.0,
+     "text": "he has the charm out to me then"
+    },
+    {
+     "ms": 349.7,
+     "text": "he has the charm out to me then for"
+    },
+    {
+     "ms": 368.8,
+     "text": "he has the charm out to me then for the"
+    },
+    {
+     "ms": 387.8,
+     "text": "he has the charm out to me then for the rob"
+    },
+    {
+     "ms": 407.1,
+     "text": "he has the charm out to me then for the robber"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "I have to charge out for me then.",
+   "finetuned": "he has the charm out to me then for the robber",
+   "wer_base": 0.8,
+   "wer_finetuned": 0.3,
+   "duration_s": 3.365
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "footsteps",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 0.0,
+    "base_decode": 443.8,
+    "finetuned_decode": 414.1
+   },
+   "base_emissions": [
+    {
+     "ms": 198.9,
+     "text": "Pass"
+    },
+    {
+     "ms": 218.9,
+     "text": "Pass the"
+    },
+    {
+     "ms": 238.0,
+     "text": "Pass the charm"
+    },
+    {
+     "ms": 257.0,
+     "text": "Pass the charm out"
+    },
+    {
+     "ms": 276.2,
+     "text": "Pass the charm out to"
+    },
+    {
+     "ms": 294.9,
+     "text": "Pass the charm out to me"
+    },
+    {
+     "ms": 313.4,
+     "text": "Pass the charm out to me then"
+    },
+    {
+     "ms": 332.2,
+     "text": "Pass the charm out to me then,\""
+    },
+    {
+     "ms": 350.5,
+     "text": "Pass the charm out to me then,\" said"
+    },
+    {
+     "ms": 369.1,
+     "text": "Pass the charm out to me then,\" said the"
+    },
+    {
+     "ms": 387.5,
+     "text": "Pass the charm out to me then,\" said the rob"
+    },
+    {
+     "ms": 406.1,
+     "text": "Pass the charm out to me then,\" said the robber"
+    },
+    {
+     "ms": 424.5,
+     "text": "Pass the charm out to me then,\" said the robber."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 198.2,
+     "text": "pass"
+    },
+    {
+     "ms": 217.8,
+     "text": "pass the"
+    },
+    {
+     "ms": 237.4,
+     "text": "pass the charm"
+    },
+    {
+     "ms": 256.5,
+     "text": "pass the charm out"
+    },
+    {
+     "ms": 275.7,
+     "text": "pass the charm out to"
+    },
+    {
+     "ms": 294.7,
+     "text": "pass the charm out to me"
+    },
+    {
+     "ms": 314.4,
+     "text": "pass the charm out to me then"
+    },
+    {
+     "ms": 333.7,
+     "text": "pass the charm out to me then said"
+    },
+    {
+     "ms": 352.8,
+     "text": "pass the charm out to me then said the"
+    },
+    {
+     "ms": 372.2,
+     "text": "pass the charm out to me then said the rob"
+    },
+    {
+     "ms": 391.5,
+     "text": "pass the charm out to me then said the robber"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "Pass the charm out to me then,\" said the robber.",
+   "finetuned": "pass the charm out to me then said the robber",
+   "wer_base": 0.0,
+   "wer_finetuned": 0.0,
+   "duration_s": 3.365
+  }
+ }
+}

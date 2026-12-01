@@ -12,9 +12,10 @@ static: the same recorded outputs and the same look as a Static Space, which is
 free and needs no hardware. To return to live, run --mode live again.
 
 live uploads this directory (minus the static build and the tooling) plus the
-reach_asr modules app.py imports. static uploads static/index.html and its
-sdk: static README.md to the root of the Space, deletes the Gradio files so
-nothing stale is left, and drops the hardware back to cpu-basic.
+reach_asr modules app.py imports. static uploads everything build_static.py
+wrote to static/ (index.html, its sdk: static README.md, audio/) to the root of
+the Space, deletes the Gradio files so nothing stale is left, and drops the
+hardware back to cpu-basic.
 """
 
 from __future__ import annotations
@@ -50,38 +51,45 @@ def live_ops() -> list[CommitOperationAdd]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["live", "static"], required=True)
+    ap.add_argument("--repo", default=REPO, help="target Space (default: %(default)s)")
     args = ap.parse_args()
+    repo = args.repo
 
     api = HfApi(token=os.environ.get("HF_TOKEN"))
-    if not api.repo_exists(REPO, repo_type="space"):
-        api.create_repo(REPO, repo_type="space", space_sdk="gradio", private=False,
-                        space_hardware=LIVE_HARDWARE, space_sleep_time=SLEEP_SEC)
+    if not api.repo_exists(repo, repo_type="space"):
+        if args.mode == "live":
+            api.create_repo(repo, repo_type="space", space_sdk="gradio", private=False,
+                            space_hardware=LIVE_HARDWARE, space_sleep_time=SLEEP_SEC)
+        else:
+            api.create_repo(repo, repo_type="space", space_sdk="static", private=False)
 
-    existing = set(api.list_repo_files(REPO, repo_type="space"))
+    existing = set(api.list_repo_files(repo, repo_type="space"))
     if args.mode == "live":
         ops = live_ops()
         keep = {op.path_in_repo for op in ops} | {".gitattributes"}
-        ops += [CommitOperationDelete(f) for f in sorted(existing - keep) if f == "index.html"]
-        api.create_commit(REPO, repo_type="space", operations=ops,
+        ops += [CommitOperationDelete(f) for f in sorted(existing - keep)
+                if f == "index.html" or f.startswith("audio/")]
+        api.create_commit(repo, repo_type="space", operations=ops,
                           commit_message="Deploy live demo from CyberRik/reach-asr space/")
-        api.request_space_hardware(REPO, LIVE_HARDWARE, sleep_time=SLEEP_SEC)
-        api.set_space_sleep_time(REPO, SLEEP_SEC)
+        api.request_space_hardware(repo, LIVE_HARDWARE, sleep_time=SLEEP_SEC)
+        api.set_space_sleep_time(repo, SLEEP_SEC)
     else:
         static = HERE / "static"
         if not (static / "index.html").exists():
             raise SystemExit("static/index.html missing: run python space/build_static.py first")
-        ops = [CommitOperationAdd(n, str(static / n)) for n in ("index.html", "README.md")]
-        ops += [CommitOperationDelete(f) for f in sorted(existing)
-                if f not in {"index.html", "README.md", ".gitattributes"}]
-        api.create_commit(REPO, repo_type="space", operations=ops,
+        files = [p for p in sorted(static.rglob("*")) if p.is_file()]
+        ops = [CommitOperationAdd(p.relative_to(static).as_posix(), str(p)) for p in files]
+        keep = {op.path_in_repo for op in ops} | {".gitattributes"}
+        ops += [CommitOperationDelete(f) for f in sorted(existing) if f not in keep]
+        api.create_commit(repo, repo_type="space", operations=ops,
                           commit_message="Switch to the static replay page (no hardware)")
         try:
-            api.request_space_hardware(REPO, "cpu-basic")
+            api.request_space_hardware(repo, "cpu-basic")
         except Exception as exc:  # a static Space needs no hardware; report and carry on
             print(f"[note] hardware request: {type(exc).__name__}: {str(exc)[:200]}")
 
-    rt = api.get_space_runtime(REPO)
-    print(f"{REPO}: stage={rt.stage} hardware={rt.hardware} requested={rt.requested_hardware} "
+    rt = api.get_space_runtime(repo)
+    print(f"{repo}: stage={rt.stage} hardware={rt.hardware} requested={rt.requested_hardware} "
           f"sleep_time={rt.sleep_time}")
 
 

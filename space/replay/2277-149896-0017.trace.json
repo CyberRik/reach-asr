@@ -1,0 +1,421 @@
+{
+ "id": "2277-149896-0017",
+ "reference": "AT ONE THIRTY HE WENT TO RECTOR'S FOR LUNCH AND WHEN HE RETURNED A MESSENGER WAS WAITING FOR HIM",
+ "recorded_utc": "2026-12-01T19:17:37+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "glass_breaking",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.6,
+    "degrade": 9.7,
+    "base_decode": 673.5,
+    "finetuned_decode": 608.6
+   },
+   "base_emissions": [
+    {
+     "ms": 196.3,
+     "text": "At"
+    },
+    {
+     "ms": 215.7,
+     "text": "At 1"
+    },
+    {
+     "ms": 235.2,
+     "text": "At 1."
+    },
+    {
+     "ms": 254.7,
+     "text": "At 1.30"
+    },
+    {
+     "ms": 273.1,
+     "text": "At 1.30,"
+    },
+    {
+     "ms": 291.0,
+     "text": "At 1.30, he"
+    },
+    {
+     "ms": 309.2,
+     "text": "At 1.30, he went"
+    },
+    {
+     "ms": 327.0,
+     "text": "At 1.30, he went to"
+    },
+    {
+     "ms": 344.9,
+     "text": "At 1.30, he went to R"
+    },
+    {
+     "ms": 363.1,
+     "text": "At 1.30, he went to Rector"
+    },
+    {
+     "ms": 380.9,
+     "text": "At 1.30, he went to Rector's"
+    },
+    {
+     "ms": 398.7,
+     "text": "At 1.30, he went to Rector's for"
+    },
+    {
+     "ms": 416.5,
+     "text": "At 1.30, he went to Rector's for lunch"
+    },
+    {
+     "ms": 434.6,
+     "text": "At 1.30, he went to Rector's for lunch,"
+    },
+    {
+     "ms": 453.0,
+     "text": "At 1.30, he went to Rector's for lunch, and"
+    },
+    {
+     "ms": 471.3,
+     "text": "At 1.30, he went to Rector's for lunch, and when"
+    },
+    {
+     "ms": 489.4,
+     "text": "At 1.30, he went to Rector's for lunch, and when he"
+    },
+    {
+     "ms": 507.8,
+     "text": "At 1.30, he went to Rector's for lunch, and when he returned"
+    },
+    {
+     "ms": 525.8,
+     "text": "At 1.30, he went to Rector's for lunch, and when he returned,"
+    },
+    {
+     "ms": 544.2,
+     "text": "At 1.30, he went to Rector's for lunch, and when he returned, a"
+    },
+    {
+     "ms": 562.2,
+     "text": "At 1.30, he went to Rector's for lunch, and when he returned, a messenger"
+    },
+    {
+     "ms": 580.4,
+     "text": "At 1.30, he went to Rector's for lunch, and when he returned, a messenger was"
+    },
+    {
+     "ms": 598.5,
+     "text": "At 1.30, he went to Rector's for lunch, and when he returned, a messenger was waiting"
+    },
+    {
+     "ms": 616.8,
+     "text": "At 1.30, he went to Rector's for lunch, and when he returned, a messenger was waiting for"
+    },
+    {
+     "ms": 634.8,
+     "text": "At 1.30, he went to Rector's for lunch, and when he returned, a messenger was waiting for him"
+    },
+    {
+     "ms": 653.3,
+     "text": "At 1.30, he went to Rector's for lunch, and when he returned, a messenger was waiting for him."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 201.8,
+     "text": "at"
+    },
+    {
+     "ms": 221.9,
+     "text": "at 1"
+    },
+    {
+     "ms": 241.7,
+     "text": "at 1."
+    },
+    {
+     "ms": 261.2,
+     "text": "at 1.30"
+    },
+    {
+     "ms": 280.8,
+     "text": "at 1.30 he"
+    },
+    {
+     "ms": 300.3,
+     "text": "at 1.30 he went"
+    },
+    {
+     "ms": 319.5,
+     "text": "at 1.30 he went to"
+    },
+    {
+     "ms": 338.3,
+     "text": "at 1.30 he went to rapt"
+    },
+    {
+     "ms": 357.4,
+     "text": "at 1.30 he went to raptors"
+    },
+    {
+     "ms": 376.2,
+     "text": "at 1.30 he went to raptors for"
+    },
+    {
+     "ms": 394.9,
+     "text": "at 1.30 he went to raptors for lunch"
+    },
+    {
+     "ms": 414.1,
+     "text": "at 1.30 he went to raptors for lunch and"
+    },
+    {
+     "ms": 433.0,
+     "text": "at 1.30 he went to raptors for lunch and when"
+    },
+    {
+     "ms": 452.8,
+     "text": "at 1.30 he went to raptors for lunch and when he"
+    },
+    {
+     "ms": 472.2,
+     "text": "at 1.30 he went to raptors for lunch and when he returned"
+    },
+    {
+     "ms": 492.0,
+     "text": "at 1.30 he went to raptors for lunch and when he returned a"
+    },
+    {
+     "ms": 512.0,
+     "text": "at 1.30 he went to raptors for lunch and when he returned a messenger"
+    },
+    {
+     "ms": 531.0,
+     "text": "at 1.30 he went to raptors for lunch and when he returned a messenger was"
+    },
+    {
+     "ms": 550.6,
+     "text": "at 1.30 he went to raptors for lunch and when he returned a messenger was waiting"
+    },
+    {
+     "ms": 570.0,
+     "text": "at 1.30 he went to raptors for lunch and when he returned a messenger was waiting for"
+    },
+    {
+     "ms": 589.0,
+     "text": "at 1.30 he went to raptors for lunch and when he returned a messenger was waiting for him"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "At 1.30, he went to Rector's for lunch, and when he returned, a messenger was waiting for him.",
+   "finetuned": "at 1.30 he went to raptors for lunch and when he returned a messenger was waiting for him",
+   "wer_base": 0.05263157894736842,
+   "wer_finetuned": 0.15789473684210525,
+   "duration_s": 4.985
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "glass_breaking",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.6,
+    "degrade": 0.0,
+    "base_decode": 628.0,
+    "finetuned_decode": 611.8
+   },
+   "base_emissions": [
+    {
+     "ms": 207.9,
+     "text": "At"
+    },
+    {
+     "ms": 227.9,
+     "text": "At 130"
+    },
+    {
+     "ms": 247.4,
+     "text": "At 130,"
+    },
+    {
+     "ms": 267.4,
+     "text": "At 130, he"
+    },
+    {
+     "ms": 286.7,
+     "text": "At 130, he went"
+    },
+    {
+     "ms": 307.1,
+     "text": "At 130, he went to"
+    },
+    {
+     "ms": 327.1,
+     "text": "At 130, he went to Re"
+    },
+    {
+     "ms": 347.1,
+     "text": "At 130, he went to Refter"
+    },
+    {
+     "ms": 366.5,
+     "text": "At 130, he went to Refters"
+    },
+    {
+     "ms": 384.6,
+     "text": "At 130, he went to Refters for"
+    },
+    {
+     "ms": 403.5,
+     "text": "At 130, he went to Refters for lunch"
+    },
+    {
+     "ms": 421.6,
+     "text": "At 130, he went to Refters for lunch and"
+    },
+    {
+     "ms": 440.3,
+     "text": "At 130, he went to Refters for lunch and when"
+    },
+    {
+     "ms": 458.6,
+     "text": "At 130, he went to Refters for lunch and when he"
+    },
+    {
+     "ms": 477.7,
+     "text": "At 130, he went to Refters for lunch and when he returned"
+    },
+    {
+     "ms": 496.9,
+     "text": "At 130, he went to Refters for lunch and when he returned a"
+    },
+    {
+     "ms": 516.2,
+     "text": "At 130, he went to Refters for lunch and when he returned a messenger"
+    },
+    {
+     "ms": 535.3,
+     "text": "At 130, he went to Refters for lunch and when he returned a messenger was"
+    },
+    {
+     "ms": 553.4,
+     "text": "At 130, he went to Refters for lunch and when he returned a messenger was waiting"
+    },
+    {
+     "ms": 572.1,
+     "text": "At 130, he went to Refters for lunch and when he returned a messenger was waiting for"
+    },
+    {
+     "ms": 590.5,
+     "text": "At 130, he went to Refters for lunch and when he returned a messenger was waiting for him"
+    },
+    {
+     "ms": 608.5,
+     "text": "At 130, he went to Refters for lunch and when he returned a messenger was waiting for him."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 200.4,
+     "text": "at"
+    },
+    {
+     "ms": 220.6,
+     "text": "at 1"
+    },
+    {
+     "ms": 240.8,
+     "text": "at 1."
+    },
+    {
+     "ms": 260.3,
+     "text": "at 1.30"
+    },
+    {
+     "ms": 279.9,
+     "text": "at 1.30 he"
+    },
+    {
+     "ms": 299.4,
+     "text": "at 1.30 he went"
+    },
+    {
+     "ms": 319.1,
+     "text": "at 1.30 he went to"
+    },
+    {
+     "ms": 338.7,
+     "text": "at 1.30 he went to rect"
+    },
+    {
+     "ms": 358.2,
+     "text": "at 1.30 he went to rectus"
+    },
+    {
+     "ms": 377.4,
+     "text": "at 1.30 he went to rectus for"
+    },
+    {
+     "ms": 397.2,
+     "text": "at 1.30 he went to rectus for lunch"
+    },
+    {
+     "ms": 416.6,
+     "text": "at 1.30 he went to rectus for lunch and"
+    },
+    {
+     "ms": 435.9,
+     "text": "at 1.30 he went to rectus for lunch and when"
+    },
+    {
+     "ms": 455.1,
+     "text": "at 1.30 he went to rectus for lunch and when he"
+    },
+    {
+     "ms": 474.8,
+     "text": "at 1.30 he went to rectus for lunch and when he returned"
+    },
+    {
+     "ms": 494.2,
+     "text": "at 1.30 he went to rectus for lunch and when he returned a"
+    },
+    {
+     "ms": 513.9,
+     "text": "at 1.30 he went to rectus for lunch and when he returned a messenger"
+    },
+    {
+     "ms": 533.5,
+     "text": "at 1.30 he went to rectus for lunch and when he returned a messenger was"
+    },
+    {
+     "ms": 553.0,
+     "text": "at 1.30 he went to rectus for lunch and when he returned a messenger was waiting"
+    },
+    {
+     "ms": 572.3,
+     "text": "at 1.30 he went to rectus for lunch and when he returned a messenger was waiting for"
+    },
+    {
+     "ms": 591.5,
+     "text": "at 1.30 he went to rectus for lunch and when he returned a messenger was waiting for him"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "At 130, he went to Refters for lunch and when he returned a messenger was waiting for him.",
+   "finetuned": "at 1.30 he went to rectus for lunch and when he returned a messenger was waiting for him",
+   "wer_base": 0.10526315789473684,
+   "wer_finetuned": 0.15789473684210525,
+   "duration_s": 4.985
+  }
+ }
+}

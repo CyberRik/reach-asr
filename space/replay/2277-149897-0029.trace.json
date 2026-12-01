@@ -1,0 +1,621 @@
+{
+ "id": "2277-149897-0029",
+ "reference": "HE DID MANAGE TO BRING HIMSELF INTO THE MOOD TO GO OUT TO CARRIE BUT WHEN HE GOT IN OGDEN PLACE HE THOUGHT HE SAW A MAN WATCHING HIM AND WENT AWAY",
+ "recorded_utc": "2026-12-01T19:17:57+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "door_wood_knock",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.8,
+    "degrade": 12.5,
+    "base_decode": 944.2,
+    "finetuned_decode": 851.1
+   },
+   "base_emissions": [
+    {
+     "ms": 250.2,
+     "text": "He"
+    },
+    {
+     "ms": 272.0,
+     "text": "He did"
+    },
+    {
+     "ms": 291.9,
+     "text": "He did manage"
+    },
+    {
+     "ms": 310.9,
+     "text": "He did manage to"
+    },
+    {
+     "ms": 330.2,
+     "text": "He did manage to bring"
+    },
+    {
+     "ms": 348.9,
+     "text": "He did manage to bring himself"
+    },
+    {
+     "ms": 367.1,
+     "text": "He did manage to bring himself into"
+    },
+    {
+     "ms": 385.2,
+     "text": "He did manage to bring himself into the"
+    },
+    {
+     "ms": 403.6,
+     "text": "He did manage to bring himself into the mood"
+    },
+    {
+     "ms": 421.8,
+     "text": "He did manage to bring himself into the mood to"
+    },
+    {
+     "ms": 440.5,
+     "text": "He did manage to bring himself into the mood to go"
+    },
+    {
+     "ms": 458.9,
+     "text": "He did manage to bring himself into the mood to go out"
+    },
+    {
+     "ms": 477.4,
+     "text": "He did manage to bring himself into the mood to go out to"
+    },
+    {
+     "ms": 496.0,
+     "text": "He did manage to bring himself into the mood to go out to carry"
+    },
+    {
+     "ms": 514.6,
+     "text": "He did manage to bring himself into the mood to go out to carry."
+    },
+    {
+     "ms": 533.1,
+     "text": "He did manage to bring himself into the mood to go out to carry. But"
+    },
+    {
+     "ms": 551.2,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when"
+    },
+    {
+     "ms": 569.7,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he"
+    },
+    {
+     "ms": 587.3,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got"
+    },
+    {
+     "ms": 605.6,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in"
+    },
+    {
+     "ms": 624.2,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the"
+    },
+    {
+     "ms": 642.0,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Og"
+    },
+    {
+     "ms": 660.4,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden"
+    },
+    {
+     "ms": 678.7,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place"
+    },
+    {
+     "ms": 697.0,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place,"
+    },
+    {
+     "ms": 715.1,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he"
+    },
+    {
+     "ms": 733.1,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought"
+    },
+    {
+     "ms": 751.6,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he"
+    },
+    {
+     "ms": 770.8,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw"
+    },
+    {
+     "ms": 790.3,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw a"
+    },
+    {
+     "ms": 809.6,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw a man"
+    },
+    {
+     "ms": 828.2,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw a man watching"
+    },
+    {
+     "ms": 847.1,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw a man watching him"
+    },
+    {
+     "ms": 865.9,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw a man watching him and"
+    },
+    {
+     "ms": 884.5,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw a man watching him and went"
+    },
+    {
+     "ms": 903.0,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw a man watching him and went away"
+    },
+    {
+     "ms": 925.1,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw a man watching him and went away."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 205.5,
+     "text": "he"
+    },
+    {
+     "ms": 226.0,
+     "text": "he did"
+    },
+    {
+     "ms": 245.7,
+     "text": "he did manage"
+    },
+    {
+     "ms": 264.9,
+     "text": "he did manage to"
+    },
+    {
+     "ms": 283.8,
+     "text": "he did manage to bring"
+    },
+    {
+     "ms": 302.4,
+     "text": "he did manage to bring himself"
+    },
+    {
+     "ms": 321.7,
+     "text": "he did manage to bring himself into"
+    },
+    {
+     "ms": 340.6,
+     "text": "he did manage to bring himself into the"
+    },
+    {
+     "ms": 359.9,
+     "text": "he did manage to bring himself into the mood"
+    },
+    {
+     "ms": 378.7,
+     "text": "he did manage to bring himself into the mood to"
+    },
+    {
+     "ms": 397.7,
+     "text": "he did manage to bring himself into the mood to go"
+    },
+    {
+     "ms": 416.6,
+     "text": "he did manage to bring himself into the mood to go out"
+    },
+    {
+     "ms": 436.0,
+     "text": "he did manage to bring himself into the mood to go out to"
+    },
+    {
+     "ms": 454.9,
+     "text": "he did manage to bring himself into the mood to go out to carry"
+    },
+    {
+     "ms": 473.7,
+     "text": "he did manage to bring himself into the mood to go out to carry but"
+    },
+    {
+     "ms": 492.6,
+     "text": "he did manage to bring himself into the mood to go out to carry but when"
+    },
+    {
+     "ms": 511.3,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he"
+    },
+    {
+     "ms": 530.5,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got"
+    },
+    {
+     "ms": 549.6,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in"
+    },
+    {
+     "ms": 569.0,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in aug"
+    },
+    {
+     "ms": 588.4,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august"
+    },
+    {
+     "ms": 607.1,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in"
+    },
+    {
+     "ms": 625.5,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place"
+    },
+    {
+     "ms": 644.7,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he"
+    },
+    {
+     "ms": 663.1,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought"
+    },
+    {
+     "ms": 681.8,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he"
+    },
+    {
+     "ms": 700.8,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he saw"
+    },
+    {
+     "ms": 719.3,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he saw a"
+    },
+    {
+     "ms": 738.1,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he saw a man"
+    },
+    {
+     "ms": 756.8,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he saw a man watching"
+    },
+    {
+     "ms": 775.8,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he saw a man watching him"
+    },
+    {
+     "ms": 794.6,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he saw a man watching him and"
+    },
+    {
+     "ms": 813.6,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he saw a man watching him and went"
+    },
+    {
+     "ms": 832.1,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he saw a man watching him and went away"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw a man watching him and went away.",
+   "finetuned": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he saw a man watching him and went away",
+   "wer_base": 0.0625,
+   "wer_finetuned": 0.09375,
+   "duration_s": 7.645
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "door_wood_knock",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.9,
+    "degrade": 0.0,
+    "base_decode": 884.4,
+    "finetuned_decode": 815.8
+   },
+   "base_emissions": [
+    {
+     "ms": 225.7,
+     "text": "He"
+    },
+    {
+     "ms": 244.9,
+     "text": "He did"
+    },
+    {
+     "ms": 263.8,
+     "text": "He did manage"
+    },
+    {
+     "ms": 282.3,
+     "text": "He did manage to"
+    },
+    {
+     "ms": 300.2,
+     "text": "He did manage to bring"
+    },
+    {
+     "ms": 318.7,
+     "text": "He did manage to bring himself"
+    },
+    {
+     "ms": 337.1,
+     "text": "He did manage to bring himself into"
+    },
+    {
+     "ms": 355.6,
+     "text": "He did manage to bring himself into the"
+    },
+    {
+     "ms": 373.6,
+     "text": "He did manage to bring himself into the mood"
+    },
+    {
+     "ms": 391.8,
+     "text": "He did manage to bring himself into the mood to"
+    },
+    {
+     "ms": 409.8,
+     "text": "He did manage to bring himself into the mood to go"
+    },
+    {
+     "ms": 428.2,
+     "text": "He did manage to bring himself into the mood to go out"
+    },
+    {
+     "ms": 446.4,
+     "text": "He did manage to bring himself into the mood to go out to"
+    },
+    {
+     "ms": 464.4,
+     "text": "He did manage to bring himself into the mood to go out to carry"
+    },
+    {
+     "ms": 482.7,
+     "text": "He did manage to bring himself into the mood to go out to carry."
+    },
+    {
+     "ms": 500.6,
+     "text": "He did manage to bring himself into the mood to go out to carry. But"
+    },
+    {
+     "ms": 518.6,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when"
+    },
+    {
+     "ms": 536.5,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he"
+    },
+    {
+     "ms": 554.6,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got"
+    },
+    {
+     "ms": 572.5,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in"
+    },
+    {
+     "ms": 590.6,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Og"
+    },
+    {
+     "ms": 608.7,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden"
+    },
+    {
+     "ms": 626.7,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place"
+    },
+    {
+     "ms": 644.6,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place,"
+    },
+    {
+     "ms": 662.9,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he"
+    },
+    {
+     "ms": 681.0,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought"
+    },
+    {
+     "ms": 699.4,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he"
+    },
+    {
+     "ms": 717.8,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw"
+    },
+    {
+     "ms": 736.2,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw a"
+    },
+    {
+     "ms": 754.4,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw a man"
+    },
+    {
+     "ms": 772.8,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw a man watching"
+    },
+    {
+     "ms": 791.4,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw a man watching him"
+    },
+    {
+     "ms": 809.8,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw a man watching him and"
+    },
+    {
+     "ms": 828.7,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw a man watching him and went"
+    },
+    {
+     "ms": 847.0,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw a man watching him and went away"
+    },
+    {
+     "ms": 865.2,
+     "text": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw a man watching him and went away."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 199.7,
+     "text": "he"
+    },
+    {
+     "ms": 220.1,
+     "text": "he did"
+    },
+    {
+     "ms": 240.3,
+     "text": "he did manage"
+    },
+    {
+     "ms": 259.3,
+     "text": "he did manage to"
+    },
+    {
+     "ms": 278.0,
+     "text": "he did manage to bring"
+    },
+    {
+     "ms": 296.6,
+     "text": "he did manage to bring himself"
+    },
+    {
+     "ms": 315.0,
+     "text": "he did manage to bring himself into"
+    },
+    {
+     "ms": 333.2,
+     "text": "he did manage to bring himself into the"
+    },
+    {
+     "ms": 351.9,
+     "text": "he did manage to bring himself into the mood"
+    },
+    {
+     "ms": 370.6,
+     "text": "he did manage to bring himself into the mood to"
+    },
+    {
+     "ms": 389.3,
+     "text": "he did manage to bring himself into the mood to go"
+    },
+    {
+     "ms": 408.0,
+     "text": "he did manage to bring himself into the mood to go out"
+    },
+    {
+     "ms": 426.7,
+     "text": "he did manage to bring himself into the mood to go out to"
+    },
+    {
+     "ms": 445.6,
+     "text": "he did manage to bring himself into the mood to go out to carry"
+    },
+    {
+     "ms": 464.3,
+     "text": "he did manage to bring himself into the mood to go out to carry but"
+    },
+    {
+     "ms": 482.5,
+     "text": "he did manage to bring himself into the mood to go out to carry but when"
+    },
+    {
+     "ms": 501.2,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he"
+    },
+    {
+     "ms": 519.4,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got"
+    },
+    {
+     "ms": 537.7,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in"
+    },
+    {
+     "ms": 556.2,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in aug"
+    },
+    {
+     "ms": 574.7,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom"
+    },
+    {
+     "ms": 593.4,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place"
+    },
+    {
+     "ms": 611.6,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he"
+    },
+    {
+     "ms": 629.6,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought"
+    },
+    {
+     "ms": 648.2,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he"
+    },
+    {
+     "ms": 666.4,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he saw"
+    },
+    {
+     "ms": 685.4,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he saw a"
+    },
+    {
+     "ms": 704.5,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he saw a man"
+    },
+    {
+     "ms": 723.4,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he saw a man watching"
+    },
+    {
+     "ms": 742.1,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he saw a man watching him"
+    },
+    {
+     "ms": 760.1,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he saw a man watching him and"
+    },
+    {
+     "ms": 778.4,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he saw a man watching him and went"
+    },
+    {
+     "ms": 796.5,
+     "text": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he saw a man watching him and went away"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw a man watching him and went away.",
+   "finetuned": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he saw a man watching him and went away",
+   "wer_base": 0.03125,
+   "wer_finetuned": 0.0625,
+   "duration_s": 7.645
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "2277-149896-0003",
+ "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+ "recorded_utc": "2026-12-01T19:17:05+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "crying_baby",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.6,
+    "degrade": 7.0,
+    "base_decode": 369.0,
+    "finetuned_decode": 359.0
+   },
+   "base_emissions": [
+    {
+     "ms": 195.4,
+     "text": "He"
+    },
+    {
+     "ms": 215.2,
+     "text": "He also"
+    },
+    {
+     "ms": 234.4,
+     "text": "He also thought"
+    },
+    {
+     "ms": 253.5,
+     "text": "He also thought of"
+    },
+    {
+     "ms": 272.3,
+     "text": "He also thought of his"
+    },
+    {
+     "ms": 291.4,
+     "text": "He also thought of his manager"
+    },
+    {
+     "ms": 310.5,
+     "text": "He also thought of his managerial"
+    },
+    {
+     "ms": 329.1,
+     "text": "He also thought of his managerial position"
+    },
+    {
+     "ms": 348.4,
+     "text": "He also thought of his managerial position."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 201.7,
+     "text": "he"
+    },
+    {
+     "ms": 222.6,
+     "text": "he also"
+    },
+    {
+     "ms": 242.5,
+     "text": "he also thought"
+    },
+    {
+     "ms": 262.2,
+     "text": "he also thought of"
+    },
+    {
+     "ms": 281.0,
+     "text": "he also thought of his"
+    },
+    {
+     "ms": 300.4,
+     "text": "he also thought of his manager"
+    },
+    {
+     "ms": 320.1,
+     "text": "he also thought of his managerial"
+    },
+    {
+     "ms": 339.6,
+     "text": "he also thought of his managerial position"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "He also thought of his managerial position.",
+   "finetuned": "he also thought of his managerial position",
+   "wer_base": 0.0,
+   "wer_finetuned": 0.0,
+   "duration_s": 2.84
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "crying_baby",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 1.0,
+    "degrade": 0.0,
+    "base_decode": 378.7,
+    "finetuned_decode": 359.3
+   },
+   "base_emissions": [
+    {
+     "ms": 206.4,
+     "text": "He"
+    },
+    {
+     "ms": 226.3,
+     "text": "He also"
+    },
+    {
+     "ms": 245.9,
+     "text": "He also thought"
+    },
+    {
+     "ms": 264.9,
+     "text": "He also thought of"
+    },
+    {
+     "ms": 283.6,
+     "text": "He also thought of his"
+    },
+    {
+     "ms": 302.9,
+     "text": "He also thought of his manager"
+    },
+    {
+     "ms": 321.7,
+     "text": "He also thought of his managerial"
+    },
+    {
+     "ms": 340.3,
+     "text": "He also thought of his managerial position"
+    },
+    {
+     "ms": 359.1,
+     "text": "He also thought of his managerial position."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 202.0,
+     "text": "he"
+    },
+    {
+     "ms": 222.0,
+     "text": "he also"
+    },
+    {
+     "ms": 241.9,
+     "text": "he also thought"
+    },
+    {
+     "ms": 261.5,
+     "text": "he also thought of"
+    },
+    {
+     "ms": 281.1,
+     "text": "he also thought of his"
+    },
+    {
+     "ms": 300.6,
+     "text": "he also thought of his manager"
+    },
+    {
+     "ms": 320.2,
+     "text": "he also thought of his managerial"
+    },
+    {
+     "ms": 339.5,
+     "text": "he also thought of his managerial position"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "He also thought of his managerial position.",
+   "finetuned": "he also thought of his managerial position",
+   "wer_base": 0.0,
+   "wer_finetuned": 0.0,
+   "duration_s": 2.84
+  }
+ }
+}

@@ -1,0 +1,649 @@
+{
+ "id": "2086-149220-0025",
+ "reference": "WHILE WE GIVE IT CREDIT ONLY FOR DEPICTING THE MEREST SURFACE IT ACTUALLY BRINGS OUT THE SECRET CHARACTER WITH A TRUTH THAT NO PAINTER WOULD EVER VENTURE UPON EVEN COULD HE DETECT IT",
+ "recorded_utc": "2026-12-01T19:19:01+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "glass_breaking",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.9,
+    "degrade": 15.0,
+    "base_decode": 889.2,
+    "finetuned_decode": 872.9
+   },
+   "base_emissions": [
+    {
+     "ms": 194.0,
+     "text": "While"
+    },
+    {
+     "ms": 214.1,
+     "text": "While we"
+    },
+    {
+     "ms": 232.9,
+     "text": "While we give"
+    },
+    {
+     "ms": 251.9,
+     "text": "While we give it"
+    },
+    {
+     "ms": 270.8,
+     "text": "While we give it credit"
+    },
+    {
+     "ms": 290.1,
+     "text": "While we give it credit only"
+    },
+    {
+     "ms": 309.5,
+     "text": "While we give it credit only for"
+    },
+    {
+     "ms": 328.6,
+     "text": "While we give it credit only for the"
+    },
+    {
+     "ms": 347.6,
+     "text": "While we give it credit only for the picking"
+    },
+    {
+     "ms": 366.5,
+     "text": "While we give it credit only for the picking of"
+    },
+    {
+     "ms": 385.0,
+     "text": "While we give it credit only for the picking of your"
+    },
+    {
+     "ms": 404.1,
+     "text": "While we give it credit only for the picking of your experience"
+    },
+    {
+     "ms": 422.7,
+     "text": "While we give it credit only for the picking of your experience,"
+    },
+    {
+     "ms": 441.4,
+     "text": "While we give it credit only for the picking of your experience, it"
+    },
+    {
+     "ms": 460.3,
+     "text": "While we give it credit only for the picking of your experience, it actually"
+    },
+    {
+     "ms": 479.2,
+     "text": "While we give it credit only for the picking of your experience, it actually brings"
+    },
+    {
+     "ms": 497.9,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out"
+    },
+    {
+     "ms": 516.6,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the"
+    },
+    {
+     "ms": 534.7,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret"
+    },
+    {
+     "ms": 553.2,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character"
+    },
+    {
+     "ms": 572.0,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with"
+    },
+    {
+     "ms": 590.4,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the"
+    },
+    {
+     "ms": 609.3,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth"
+    },
+    {
+     "ms": 628.2,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that"
+    },
+    {
+     "ms": 647.1,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no"
+    },
+    {
+     "ms": 665.9,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter"
+    },
+    {
+     "ms": 684.2,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would"
+    },
+    {
+     "ms": 703.0,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever"
+    },
+    {
+     "ms": 721.6,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture"
+    },
+    {
+     "ms": 740.3,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture upon"
+    },
+    {
+     "ms": 758.7,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture upon."
+    },
+    {
+     "ms": 777.3,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture upon. Even"
+    },
+    {
+     "ms": 795.7,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could"
+    },
+    {
+     "ms": 814.3,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he"
+    },
+    {
+     "ms": 832.7,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect"
+    },
+    {
+     "ms": 851.4,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect it"
+    },
+    {
+     "ms": 870.0,
+     "text": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect it?"
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 195.9,
+     "text": "while"
+    },
+    {
+     "ms": 215.7,
+     "text": "while we"
+    },
+    {
+     "ms": 235.7,
+     "text": "while we give"
+    },
+    {
+     "ms": 254.6,
+     "text": "while we give it"
+    },
+    {
+     "ms": 273.7,
+     "text": "while we give it credit"
+    },
+    {
+     "ms": 292.6,
+     "text": "while we give it credit only"
+    },
+    {
+     "ms": 311.5,
+     "text": "while we give it credit only for"
+    },
+    {
+     "ms": 330.9,
+     "text": "while we give it credit only for dep"
+    },
+    {
+     "ms": 349.4,
+     "text": "while we give it credit only for depicting"
+    },
+    {
+     "ms": 368.8,
+     "text": "while we give it credit only for depicting the"
+    },
+    {
+     "ms": 387.6,
+     "text": "while we give it credit only for depicting the mirror"
+    },
+    {
+     "ms": 406.4,
+     "text": "while we give it credit only for depicting the mirror to"
+    },
+    {
+     "ms": 425.0,
+     "text": "while we give it credit only for depicting the mirror to the"
+    },
+    {
+     "ms": 443.4,
+     "text": "while we give it credit only for depicting the mirror to the earth"
+    },
+    {
+     "ms": 462.2,
+     "text": "while we give it credit only for depicting the mirror to the earth it"
+    },
+    {
+     "ms": 480.6,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually"
+    },
+    {
+     "ms": 498.9,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings"
+    },
+    {
+     "ms": 517.3,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out"
+    },
+    {
+     "ms": 535.6,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the"
+    },
+    {
+     "ms": 554.4,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret"
+    },
+    {
+     "ms": 573.2,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character"
+    },
+    {
+     "ms": 591.7,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with"
+    },
+    {
+     "ms": 610.8,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the"
+    },
+    {
+     "ms": 629.3,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth"
+    },
+    {
+     "ms": 647.7,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that"
+    },
+    {
+     "ms": 666.8,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no"
+    },
+    {
+     "ms": 685.9,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter"
+    },
+    {
+     "ms": 704.5,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would"
+    },
+    {
+     "ms": 722.8,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would ever"
+    },
+    {
+     "ms": 741.2,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would ever venture"
+    },
+    {
+     "ms": 759.8,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would ever venture upon"
+    },
+    {
+     "ms": 778.9,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would ever venture upon even"
+    },
+    {
+     "ms": 797.6,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would ever venture upon even could"
+    },
+    {
+     "ms": 816.4,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would ever venture upon even could he"
+    },
+    {
+     "ms": 835.2,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would ever venture upon even could he detect"
+    },
+    {
+     "ms": 854.1,
+     "text": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would ever venture upon even could he detect it"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect it?",
+   "finetuned": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would ever venture upon even could he detect it",
+   "wer_base": 0.18181818181818182,
+   "wer_finetuned": 0.15151515151515152,
+   "duration_s": 10.255
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "glass_breaking",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.9,
+    "degrade": 0.0,
+    "base_decode": 927.1,
+    "finetuned_decode": 864.9
+   },
+   "base_emissions": [
+    {
+     "ms": 201.6,
+     "text": "While"
+    },
+    {
+     "ms": 221.3,
+     "text": "While we"
+    },
+    {
+     "ms": 240.7,
+     "text": "While we give"
+    },
+    {
+     "ms": 259.1,
+     "text": "While we give it"
+    },
+    {
+     "ms": 277.5,
+     "text": "While we give it credit"
+    },
+    {
+     "ms": 295.7,
+     "text": "While we give it credit only"
+    },
+    {
+     "ms": 315.1,
+     "text": "While we give it credit only for"
+    },
+    {
+     "ms": 334.0,
+     "text": "While we give it credit only for dep"
+    },
+    {
+     "ms": 353.0,
+     "text": "While we give it credit only for depicting"
+    },
+    {
+     "ms": 371.6,
+     "text": "While we give it credit only for depicting the"
+    },
+    {
+     "ms": 390.6,
+     "text": "While we give it credit only for depicting the mirror"
+    },
+    {
+     "ms": 409.5,
+     "text": "While we give it credit only for depicting the mirrorist"
+    },
+    {
+     "ms": 428.1,
+     "text": "While we give it credit only for depicting the mirrorist's"
+    },
+    {
+     "ms": 446.7,
+     "text": "While we give it credit only for depicting the mirrorist's surface"
+    },
+    {
+     "ms": 465.8,
+     "text": "While we give it credit only for depicting the mirrorist's surface,"
+    },
+    {
+     "ms": 484.7,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it"
+    },
+    {
+     "ms": 504.8,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually"
+    },
+    {
+     "ms": 523.5,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings"
+    },
+    {
+     "ms": 542.1,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out"
+    },
+    {
+     "ms": 560.1,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the"
+    },
+    {
+     "ms": 578.9,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret"
+    },
+    {
+     "ms": 597.3,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character"
+    },
+    {
+     "ms": 615.4,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with"
+    },
+    {
+     "ms": 633.2,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the"
+    },
+    {
+     "ms": 651.3,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth"
+    },
+    {
+     "ms": 669.4,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that"
+    },
+    {
+     "ms": 687.5,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no"
+    },
+    {
+     "ms": 705.8,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter"
+    },
+    {
+     "ms": 724.0,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would"
+    },
+    {
+     "ms": 742.1,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever"
+    },
+    {
+     "ms": 760.5,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture"
+    },
+    {
+     "ms": 778.7,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture upon"
+    },
+    {
+     "ms": 796.8,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture upon."
+    },
+    {
+     "ms": 814.9,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture upon. Even"
+    },
+    {
+     "ms": 834.4,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could"
+    },
+    {
+     "ms": 852.9,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he"
+    },
+    {
+     "ms": 871.5,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect"
+    },
+    {
+     "ms": 890.4,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect it"
+    },
+    {
+     "ms": 908.2,
+     "text": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect it?"
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 198.5,
+     "text": "while"
+    },
+    {
+     "ms": 218.5,
+     "text": "while we"
+    },
+    {
+     "ms": 237.9,
+     "text": "while we give"
+    },
+    {
+     "ms": 257.2,
+     "text": "while we give it"
+    },
+    {
+     "ms": 276.1,
+     "text": "while we give it credit"
+    },
+    {
+     "ms": 295.2,
+     "text": "while we give it credit only"
+    },
+    {
+     "ms": 313.9,
+     "text": "while we give it credit only for"
+    },
+    {
+     "ms": 332.9,
+     "text": "while we give it credit only for dep"
+    },
+    {
+     "ms": 352.3,
+     "text": "while we give it credit only for depicting"
+    },
+    {
+     "ms": 371.0,
+     "text": "while we give it credit only for depicting the"
+    },
+    {
+     "ms": 390.3,
+     "text": "while we give it credit only for depicting the mirror"
+    },
+    {
+     "ms": 409.1,
+     "text": "while we give it credit only for depicting the mirrorist"
+    },
+    {
+     "ms": 428.4,
+     "text": "while we give it credit only for depicting the mirrorist surface"
+    },
+    {
+     "ms": 447.2,
+     "text": "while we give it credit only for depicting the mirrorist surface it"
+    },
+    {
+     "ms": 465.9,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually"
+    },
+    {
+     "ms": 484.6,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings"
+    },
+    {
+     "ms": 503.6,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out"
+    },
+    {
+     "ms": 522.2,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the"
+    },
+    {
+     "ms": 541.4,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret"
+    },
+    {
+     "ms": 560.4,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character"
+    },
+    {
+     "ms": 578.6,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with"
+    },
+    {
+     "ms": 597.2,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the"
+    },
+    {
+     "ms": 615.9,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth"
+    },
+    {
+     "ms": 634.8,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that"
+    },
+    {
+     "ms": 654.4,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no"
+    },
+    {
+     "ms": 673.2,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter"
+    },
+    {
+     "ms": 692.1,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would"
+    },
+    {
+     "ms": 711.1,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would ever"
+    },
+    {
+     "ms": 730.5,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would ever venture"
+    },
+    {
+     "ms": 749.2,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would ever venture upon"
+    },
+    {
+     "ms": 768.5,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would ever venture upon even"
+    },
+    {
+     "ms": 787.7,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would ever venture upon even could"
+    },
+    {
+     "ms": 807.0,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would ever venture upon even could he"
+    },
+    {
+     "ms": 825.9,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would ever venture upon even could he detect"
+    },
+    {
+     "ms": 844.8,
+     "text": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would ever venture upon even could he detect it"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect it?",
+   "finetuned": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would ever venture upon even could he detect it",
+   "wer_base": 0.09090909090909091,
+   "wer_finetuned": 0.06060606060606061,
+   "duration_s": 10.255
+  }
+ }
+}

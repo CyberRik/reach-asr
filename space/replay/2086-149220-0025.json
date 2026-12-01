@@ -1,0 +1,63 @@
+{
+ "id": "2086-149220-0025",
+ "reference": "WHILE WE GIVE IT CREDIT ONLY FOR DEPICTING THE MEREST SURFACE IT ACTUALLY BRINGS OUT THE SECRET CHARACTER WITH A TRUTH THAT NO PAINTER WOULD EVER VENTURE UPON EVEN COULD HE DETECT IT",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "glass_breaking",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "base": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect it?",
+   "finetuned": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would ever venture upon even could he detect it",
+   "info": "CPU time: base 0.9 s, fine-tuned 0.9 s, for 10.3 s of audio. WER on this clip: base 18.2%, fine-tuned 15.2%.",
+   "raw": {
+    "base": "While we give it credit only for the picking of your experience, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect it?",
+    "finetuned": "while we give it credit only for depicting the mirror to the earth it actually brings out the secret character with the truth that no painter would ever venture upon even could he detect it",
+    "settings": {
+     "phone_line": true,
+     "noise": "glass_breaking",
+     "snr_db": 10.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 10.255,
+    "wer_base": 0.18181818181818182,
+    "wer_finetuned": 0.15151515151515152,
+    "seconds_base": 0.89,
+    "seconds_finetuned": 0.87,
+    "info": "CPU time: base 0.9 s, fine-tuned 0.9 s, for 10.3 s of audio. WER on this clip: base 18.2%, fine-tuned 15.2%."
+   },
+   "heard": "2086-149220-0025.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "glass_breaking",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "base": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect it?",
+   "finetuned": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would ever venture upon even could he detect it",
+   "info": "CPU time: base 0.9 s, fine-tuned 0.9 s, for 10.3 s of audio. WER on this clip: base 9.1%, fine-tuned 6.1%.",
+   "raw": {
+    "base": "While we give it credit only for depicting the mirrorist's surface, it actually brings out the secret character with the truth that no painter would ever venture upon. Even could he detect it?",
+    "finetuned": "while we give it credit only for depicting the mirrorist surface it actually brings out the secret character with the truth that no painter would ever venture upon even could he detect it",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 10.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 10.255,
+    "wer_base": 0.09090909090909091,
+    "wer_finetuned": 0.06060606060606061,
+    "seconds_base": 0.93,
+    "seconds_finetuned": 0.86,
+    "info": "CPU time: base 0.9 s, fine-tuned 0.9 s, for 10.3 s of audio. WER on this clip: base 9.1%, fine-tuned 6.1%."
+   }
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "2277-149897-0029",
+ "reference": "HE DID MANAGE TO BRING HIMSELF INTO THE MOOD TO GO OUT TO CARRIE BUT WHEN HE GOT IN OGDEN PLACE HE THOUGHT HE SAW A MAN WATCHING HIM AND WENT AWAY",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "door_wood_knock",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "base": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw a man watching him and went away.",
+   "finetuned": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he saw a man watching him and went away",
+   "info": "CPU time: base 0.9 s, fine-tuned 0.9 s, for 7.6 s of audio. WER on this clip: base 6.2%, fine-tuned 9.4%.",
+   "raw": {
+    "base": "He did manage to bring himself into the mood to go out to carry. But when he got in the Ogden place, he thought he saw a man watching him and went away.",
+    "finetuned": "he did manage to bring himself into the mood to go out to carry but when he got in august in place he thought he saw a man watching him and went away",
+    "settings": {
+     "phone_line": true,
+     "noise": "door_wood_knock",
+     "snr_db": 10.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 7.645,
+    "wer_base": 0.0625,
+    "wer_finetuned": 0.09375,
+    "seconds_base": 0.94,
+    "seconds_finetuned": 0.85,
+    "info": "CPU time: base 0.9 s, fine-tuned 0.9 s, for 7.6 s of audio. WER on this clip: base 6.2%, fine-tuned 9.4%."
+   },
+   "heard": "2277-149897-0029.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "door_wood_knock",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "base": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw a man watching him and went away.",
+   "finetuned": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he saw a man watching him and went away",
+   "info": "CPU time: base 0.9 s, fine-tuned 0.8 s, for 7.6 s of audio. WER on this clip: base 3.1%, fine-tuned 6.2%.",
+   "raw": {
+    "base": "He did manage to bring himself into the mood to go out to carry. But when he got in Ogden Place, he thought he saw a man watching him and went away.",
+    "finetuned": "he did manage to bring himself into the mood to go out to carry but when he got in augdom place he thought he saw a man watching him and went away",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 10.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 7.645,
+    "wer_base": 0.03125,
+    "wer_finetuned": 0.0625,
+    "seconds_base": 0.88,
+    "seconds_finetuned": 0.82,
+    "info": "CPU time: base 0.9 s, fine-tuned 0.8 s, for 7.6 s of audio. WER on this clip: base 3.1%, fine-tuned 6.2%."
+   }
+  }
+ }
+}

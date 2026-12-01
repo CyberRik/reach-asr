@@ -1,0 +1,369 @@
+{
+ "id": "7976-105575-0007",
+ "reference": "THAT NIGHT THE ENEMY SLIPPED AWAY LEAVING HUNDREDS AND HUNDREDS OF HIS DEAD AND WOUNDED ON THE FIELD",
+ "recorded_utc": "2026-12-01T19:20:06+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "door_wood_knock",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.8,
+    "degrade": 11.5,
+    "base_decode": 596.5,
+    "finetuned_decode": 529.4
+   },
+   "base_emissions": [
+    {
+     "ms": 196.2,
+     "text": "That"
+    },
+    {
+     "ms": 215.9,
+     "text": "That night"
+    },
+    {
+     "ms": 235.0,
+     "text": "That night the"
+    },
+    {
+     "ms": 253.3,
+     "text": "That night the enemy"
+    },
+    {
+     "ms": 271.1,
+     "text": "That night the enemy slipped"
+    },
+    {
+     "ms": 289.3,
+     "text": "That night the enemy slipped away"
+    },
+    {
+     "ms": 307.3,
+     "text": "That night the enemy slipped away,"
+    },
+    {
+     "ms": 325.8,
+     "text": "That night the enemy slipped away, leaving"
+    },
+    {
+     "ms": 343.8,
+     "text": "That night the enemy slipped away, leaving hundreds"
+    },
+    {
+     "ms": 361.5,
+     "text": "That night the enemy slipped away, leaving hundreds and"
+    },
+    {
+     "ms": 379.8,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds"
+    },
+    {
+     "ms": 397.8,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of"
+    },
+    {
+     "ms": 416.3,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of them"
+    },
+    {
+     "ms": 434.6,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of them in"
+    },
+    {
+     "ms": 452.7,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of them in the"
+    },
+    {
+     "ms": 470.7,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of them in the dead"
+    },
+    {
+     "ms": 488.7,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of them in the dead and"
+    },
+    {
+     "ms": 506.5,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of them in the dead and wounded"
+    },
+    {
+     "ms": 524.4,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of them in the dead and wounded on"
+    },
+    {
+     "ms": 541.9,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of them in the dead and wounded on the"
+    },
+    {
+     "ms": 559.9,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of them in the dead and wounded on the field"
+    },
+    {
+     "ms": 577.6,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of them in the dead and wounded on the field."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 198.8,
+     "text": "that"
+    },
+    {
+     "ms": 222.4,
+     "text": "that night"
+    },
+    {
+     "ms": 243.3,
+     "text": "that night the"
+    },
+    {
+     "ms": 264.2,
+     "text": "that night the enemy"
+    },
+    {
+     "ms": 283.9,
+     "text": "that night the enemy slipped"
+    },
+    {
+     "ms": 302.8,
+     "text": "that night the enemy slipped away"
+    },
+    {
+     "ms": 321.8,
+     "text": "that night the enemy slipped away leaving"
+    },
+    {
+     "ms": 340.6,
+     "text": "that night the enemy slipped away leaving hundreds"
+    },
+    {
+     "ms": 359.5,
+     "text": "that night the enemy slipped away leaving hundreds and"
+    },
+    {
+     "ms": 379.0,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds"
+    },
+    {
+     "ms": 398.2,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of"
+    },
+    {
+     "ms": 417.3,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of them"
+    },
+    {
+     "ms": 436.0,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of them instead"
+    },
+    {
+     "ms": 454.3,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of them instead wounded"
+    },
+    {
+     "ms": 472.5,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of them instead wounded on"
+    },
+    {
+     "ms": 491.6,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of them instead wounded on the"
+    },
+    {
+     "ms": 510.2,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of them instead wounded on the field"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "That night the enemy slipped away, leaving hundreds and hundreds of them in the dead and wounded on the field.",
+   "finetuned": "that night the enemy slipped away leaving hundreds and hundreds of them instead wounded on the field",
+   "wer_base": 0.16666666666666666,
+   "wer_finetuned": 0.16666666666666666,
+   "duration_s": 6.48
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "door_wood_knock",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.8,
+    "degrade": 0.0,
+    "base_decode": 609.8,
+    "finetuned_decode": 555.2
+   },
+   "base_emissions": [
+    {
+     "ms": 198.2,
+     "text": "That"
+    },
+    {
+     "ms": 219.4,
+     "text": "That night"
+    },
+    {
+     "ms": 239.8,
+     "text": "That night the"
+    },
+    {
+     "ms": 261.4,
+     "text": "That night the enemy"
+    },
+    {
+     "ms": 281.6,
+     "text": "That night the enemy slipped"
+    },
+    {
+     "ms": 302.1,
+     "text": "That night the enemy slipped away"
+    },
+    {
+     "ms": 322.0,
+     "text": "That night the enemy slipped away,"
+    },
+    {
+     "ms": 343.4,
+     "text": "That night the enemy slipped away, leaving"
+    },
+    {
+     "ms": 364.5,
+     "text": "That night the enemy slipped away, leaving hundreds"
+    },
+    {
+     "ms": 386.4,
+     "text": "That night the enemy slipped away, leaving hundreds and"
+    },
+    {
+     "ms": 407.2,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds"
+    },
+    {
+     "ms": 427.0,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of"
+    },
+    {
+     "ms": 448.0,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of his"
+    },
+    {
+     "ms": 468.3,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of his dead"
+    },
+    {
+     "ms": 487.8,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of his dead and"
+    },
+    {
+     "ms": 508.4,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of his dead and wounded"
+    },
+    {
+     "ms": 528.6,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of his dead and wounded on"
+    },
+    {
+     "ms": 549.1,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of his dead and wounded on the"
+    },
+    {
+     "ms": 569.5,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of his dead and wounded on the field"
+    },
+    {
+     "ms": 589.0,
+     "text": "That night the enemy slipped away, leaving hundreds and hundreds of his dead and wounded on the field."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 198.8,
+     "text": "that"
+    },
+    {
+     "ms": 219.0,
+     "text": "that night"
+    },
+    {
+     "ms": 241.5,
+     "text": "that night the"
+    },
+    {
+     "ms": 262.2,
+     "text": "that night the enemy"
+    },
+    {
+     "ms": 283.2,
+     "text": "that night the enemy slipped"
+    },
+    {
+     "ms": 304.2,
+     "text": "that night the enemy slipped away"
+    },
+    {
+     "ms": 324.0,
+     "text": "that night the enemy slipped away leaving"
+    },
+    {
+     "ms": 344.3,
+     "text": "that night the enemy slipped away leaving hundreds"
+    },
+    {
+     "ms": 363.8,
+     "text": "that night the enemy slipped away leaving hundreds and"
+    },
+    {
+     "ms": 383.4,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds"
+    },
+    {
+     "ms": 402.4,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of"
+    },
+    {
+     "ms": 422.5,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of his"
+    },
+    {
+     "ms": 441.3,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of his dad"
+    },
+    {
+     "ms": 460.1,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of his dad and"
+    },
+    {
+     "ms": 479.6,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of his dad and wounded"
+    },
+    {
+     "ms": 498.6,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of his dad and wounded on"
+    },
+    {
+     "ms": 517.6,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of his dad and wounded on the"
+    },
+    {
+     "ms": 535.8,
+     "text": "that night the enemy slipped away leaving hundreds and hundreds of his dad and wounded on the field"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "That night the enemy slipped away, leaving hundreds and hundreds of his dead and wounded on the field.",
+   "finetuned": "that night the enemy slipped away leaving hundreds and hundreds of his dad and wounded on the field",
+   "wer_base": 0.0,
+   "wer_finetuned": 0.05555555555555555,
+   "duration_s": 6.48
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "2035-147961-0002",
+ "reference": "SHE ASKED PETER TO WAIT A MOMENT AND WHEN SHE CAME BACK FROM THE KITCHEN SHE BROUGHT A BAG OF SANDWICHES AND DOUGHNUTS FOR US",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "coughing",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "She asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts for us.",
+   "finetuned": "she asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts for us",
+   "info": "CPU time: base 0.7 s, fine-tuned 0.7 s, for 7.0 s of audio. WER on this clip: base 12.0%, fine-tuned 12.0%.",
+   "raw": {
+    "base": "She asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts for us.",
+    "finetuned": "she asked Peter to wait a moment and when she came back from the kitchen she bought a package of sandwiches and donuts for us",
+    "settings": {
+     "phone_line": true,
+     "noise": "coughing",
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 6.995,
+    "wer_base": 0.12,
+    "wer_finetuned": 0.12,
+    "seconds_base": 0.68,
+    "seconds_finetuned": 0.67,
+    "info": "CPU time: base 0.7 s, fine-tuned 0.7 s, for 7.0 s of audio. WER on this clip: base 12.0%, fine-tuned 12.0%."
+   },
+   "heard": "2035-147961-0002.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "coughing",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a bag of sandwiches and donuts for us.",
+   "finetuned": "she asked peter to wait a moment and when she came back from the kitchen she brought a bag of sandwiches and donuts for us",
+   "info": "CPU time: base 0.7 s, fine-tuned 0.7 s, for 7.0 s of audio. WER on this clip: base 4.0%, fine-tuned 4.0%.",
+   "raw": {
+    "base": "She asked Peter to wait a moment, and when she came back from the kitchen, she brought a bag of sandwiches and donuts for us.",
+    "finetuned": "she asked peter to wait a moment and when she came back from the kitchen she brought a bag of sandwiches and donuts for us",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 6.995,
+    "wer_base": 0.04,
+    "wer_finetuned": 0.04,
+    "seconds_base": 0.74,
+    "seconds_finetuned": 0.71,
+    "info": "CPU time: base 0.7 s, fine-tuned 0.7 s, for 7.0 s of audio. WER on this clip: base 4.0%, fine-tuned 4.0%."
+   }
+  }
+ }
+}

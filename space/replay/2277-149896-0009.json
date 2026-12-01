@@ -1,0 +1,63 @@
+{
+ "id": "2277-149896-0009",
+ "reference": "WHILE THE DANGER HAD NOT LESSENED IT HAD NOT AS YET MATERIALISED AND WITH HIM NO NEWS WAS GOOD NEWS",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "clock_alarm",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "base": "While the danger had not worsened, it had not as yet materialized, and within no news was good news.",
+   "finetuned": "while the danger had not lessened it had not as yet materialized and with him no news was good news",
+   "info": "CPU time: base 0.7 s, fine-tuned 0.6 s, for 5.8 s of audio. WER on this clip: base 15.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "While the danger had not worsened, it had not as yet materialized, and within no news was good news.",
+    "finetuned": "while the danger had not lessened it had not as yet materialized and with him no news was good news",
+    "settings": {
+     "phone_line": true,
+     "noise": "clock_alarm",
+     "snr_db": 10.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 5.815,
+    "wer_base": 0.15,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.66,
+    "seconds_finetuned": 0.64,
+    "info": "CPU time: base 0.7 s, fine-tuned 0.6 s, for 5.8 s of audio. WER on this clip: base 15.0%, fine-tuned 0.0%."
+   },
+   "heard": "2277-149896-0009.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "clock_alarm",
+    "snr_db": 10,
+    "packet_loss": 0.05
+   },
+   "base": "While the danger had not lessened, it had not as yet materialized, and with him no news was good news.",
+   "finetuned": "while the danger had not lessened it had not as yet materialized and with him no news was good news",
+   "info": "CPU time: base 0.7 s, fine-tuned 0.6 s, for 5.8 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "While the danger had not lessened, it had not as yet materialized, and with him no news was good news.",
+    "finetuned": "while the danger had not lessened it had not as yet materialized and with him no news was good news",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 10.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 5.815,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.68,
+    "seconds_finetuned": 0.63,
+    "info": "CPU time: base 0.7 s, fine-tuned 0.6 s, for 5.8 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+   }
+  }
+ }
+}

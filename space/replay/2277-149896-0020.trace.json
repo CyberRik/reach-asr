@@ -1,0 +1,345 @@
+{
+ "id": "2277-149896-0020",
+ "reference": "THEN HE SAT DOWN IN HIS CHAIR AND GAZED WITHOUT SEEING CONTEMPLATING THE RESULT OF HIS WORK",
+ "recorded_utc": "2026-12-01T19:18:29+00:00",
+ "space": "Rik0411/reach-asr",
+ "hardware": "cpu-upgrade",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "footsteps",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 10.5,
+    "base_decode": 372.5,
+    "finetuned_decode": 624.7
+   },
+   "base_emissions": [
+    {
+     "ms": 201.0,
+     "text": "Then"
+    },
+    {
+     "ms": 220.5,
+     "text": "Then he"
+    },
+    {
+     "ms": 239.9,
+     "text": "Then he's"
+    },
+    {
+     "ms": 258.6,
+     "text": "Then he's got"
+    },
+    {
+     "ms": 277.6,
+     "text": "Then he's got back"
+    },
+    {
+     "ms": 296.6,
+     "text": "Then he's got back in"
+    },
+    {
+     "ms": 315.4,
+     "text": "Then he's got back in his"
+    },
+    {
+     "ms": 334.4,
+     "text": "Then he's got back in his chair"
+    },
+    {
+     "ms": 353.1,
+     "text": "Then he's got back in his chair."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 206.5,
+     "text": "then"
+    },
+    {
+     "ms": 226.5,
+     "text": "then he"
+    },
+    {
+     "ms": 246.1,
+     "text": "then he set"
+    },
+    {
+     "ms": 264.9,
+     "text": "then he set them"
+    },
+    {
+     "ms": 283.5,
+     "text": "then he set them in"
+    },
+    {
+     "ms": 302.5,
+     "text": "then he set them in his"
+    },
+    {
+     "ms": 321.1,
+     "text": "then he set them in his chair"
+    },
+    {
+     "ms": 339.8,
+     "text": "then he set them in his chair which"
+    },
+    {
+     "ms": 358.2,
+     "text": "then he set them in his chair which engaged"
+    },
+    {
+     "ms": 376.9,
+     "text": "then he set them in his chair which engaged without"
+    },
+    {
+     "ms": 395.1,
+     "text": "then he set them in his chair which engaged without any"
+    },
+    {
+     "ms": 413.8,
+     "text": "then he set them in his chair which engaged without any inter"
+    },
+    {
+     "ms": 432.6,
+     "text": "then he set them in his chair which engaged without any interruption"
+    },
+    {
+     "ms": 451.4,
+     "text": "then he set them in his chair which engaged without any interruption and"
+    },
+    {
+     "ms": 473.9,
+     "text": "then he set them in his chair which engaged without any interruption and was"
+    },
+    {
+     "ms": 493.2,
+     "text": "then he set them in his chair which engaged without any interruption and was not"
+    },
+    {
+     "ms": 511.8,
+     "text": "then he set them in his chair which engaged without any interruption and was not considering"
+    },
+    {
+     "ms": 530.4,
+     "text": "then he set them in his chair which engaged without any interruption and was not considering a"
+    },
+    {
+     "ms": 549.5,
+     "text": "then he set them in his chair which engaged without any interruption and was not considering a result"
+    },
+    {
+     "ms": 568.4,
+     "text": "then he set them in his chair which engaged without any interruption and was not considering a result of"
+    },
+    {
+     "ms": 586.8,
+     "text": "then he set them in his chair which engaged without any interruption and was not considering a result of the"
+    },
+    {
+     "ms": 605.4,
+     "text": "then he set them in his chair which engaged without any interruption and was not considering a result of the work"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "Then he's got back in his chair.",
+   "finetuned": "then he set them in his chair which engaged without any interruption and was not considering a result of the work",
+   "wer_base": 0.7647058823529411,
+   "wer_finetuned": 0.7058823529411765,
+   "duration_s": 5.285
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "footsteps",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "stages_ms": {
+    "decode_audio": 0.7,
+    "degrade": 0.0,
+    "base_decode": 588.6,
+    "finetuned_decode": 563.1
+   },
+   "base_emissions": [
+    {
+     "ms": 203.7,
+     "text": "Then"
+    },
+    {
+     "ms": 222.8,
+     "text": "Then he"
+    },
+    {
+     "ms": 241.1,
+     "text": "Then he sat"
+    },
+    {
+     "ms": 259.7,
+     "text": "Then he sat down"
+    },
+    {
+     "ms": 278.2,
+     "text": "Then he sat down in"
+    },
+    {
+     "ms": 296.1,
+     "text": "Then he sat down in his"
+    },
+    {
+     "ms": 314.5,
+     "text": "Then he sat down in his chair"
+    },
+    {
+     "ms": 333.0,
+     "text": "Then he sat down in his chair and"
+    },
+    {
+     "ms": 351.3,
+     "text": "Then he sat down in his chair and g"
+    },
+    {
+     "ms": 369.7,
+     "text": "Then he sat down in his chair and gazed"
+    },
+    {
+     "ms": 389.4,
+     "text": "Then he sat down in his chair and gazed without"
+    },
+    {
+     "ms": 409.0,
+     "text": "Then he sat down in his chair and gazed without seeing"
+    },
+    {
+     "ms": 427.2,
+     "text": "Then he sat down in his chair and gazed without seeing,"
+    },
+    {
+     "ms": 445.5,
+     "text": "Then he sat down in his chair and gazed without seeing, contempl"
+    },
+    {
+     "ms": 463.8,
+     "text": "Then he sat down in his chair and gazed without seeing, contemplating"
+    },
+    {
+     "ms": 481.6,
+     "text": "Then he sat down in his chair and gazed without seeing, contemplating the"
+    },
+    {
+     "ms": 499.3,
+     "text": "Then he sat down in his chair and gazed without seeing, contemplating the result"
+    },
+    {
+     "ms": 517.2,
+     "text": "Then he sat down in his chair and gazed without seeing, contemplating the result of"
+    },
+    {
+     "ms": 534.7,
+     "text": "Then he sat down in his chair and gazed without seeing, contemplating the result of his"
+    },
+    {
+     "ms": 552.5,
+     "text": "Then he sat down in his chair and gazed without seeing, contemplating the result of his work"
+    },
+    {
+     "ms": 570.4,
+     "text": "Then he sat down in his chair and gazed without seeing, contemplating the result of his work."
+    }
+   ],
+   "finetuned_emissions": [
+    {
+     "ms": 197.6,
+     "text": "then"
+    },
+    {
+     "ms": 217.3,
+     "text": "then he"
+    },
+    {
+     "ms": 236.3,
+     "text": "then he sat"
+    },
+    {
+     "ms": 257.1,
+     "text": "then he sat down"
+    },
+    {
+     "ms": 277.6,
+     "text": "then he sat down in"
+    },
+    {
+     "ms": 297.0,
+     "text": "then he sat down in his"
+    },
+    {
+     "ms": 315.5,
+     "text": "then he sat down in his chair"
+    },
+    {
+     "ms": 334.8,
+     "text": "then he sat down in his chair and"
+    },
+    {
+     "ms": 353.7,
+     "text": "then he sat down in his chair and g"
+    },
+    {
+     "ms": 372.8,
+     "text": "then he sat down in his chair and gazed"
+    },
+    {
+     "ms": 391.7,
+     "text": "then he sat down in his chair and gazed without"
+    },
+    {
+     "ms": 410.7,
+     "text": "then he sat down in his chair and gazed without seeing"
+    },
+    {
+     "ms": 429.5,
+     "text": "then he sat down in his chair and gazed without seeing contempl"
+    },
+    {
+     "ms": 448.4,
+     "text": "then he sat down in his chair and gazed without seeing contemplating"
+    },
+    {
+     "ms": 468.1,
+     "text": "then he sat down in his chair and gazed without seeing contemplating the"
+    },
+    {
+     "ms": 487.3,
+     "text": "then he sat down in his chair and gazed without seeing contemplating the result"
+    },
+    {
+     "ms": 505.9,
+     "text": "then he sat down in his chair and gazed without seeing contemplating the result of"
+    },
+    {
+     "ms": 525.0,
+     "text": "then he sat down in his chair and gazed without seeing contemplating the result of his"
+    },
+    {
+     "ms": 543.7,
+     "text": "then he sat down in his chair and gazed without seeing contemplating the result of his work"
+    }
+   ],
+   "cpu_threads": 8,
+   "space": "Rik0411/reach-asr",
+   "note": "emission ms are wall-clock from the start of that model's feature extraction, on the Space's CPU",
+   "base": "Then he sat down in his chair and gazed without seeing, contemplating the result of his work.",
+   "finetuned": "then he sat down in his chair and gazed without seeing contemplating the result of his work",
+   "wer_base": 0.0,
+   "wer_finetuned": 0.0,
+   "duration_s": 5.285
+  }
+ }
+}

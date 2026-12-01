@@ -26,8 +26,8 @@
     "duration_s": 2.84,
     "wer_base": 0.0,
     "wer_finetuned": 0.0,
-    "seconds_base": 0.38,
-    "seconds_finetuned": 0.38,
+    "seconds_base": 0.37,
+    "seconds_finetuned": 0.36,
     "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 2.8 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
    },
    "heard": "2277-149896-0003.phone.wav"
@@ -54,8 +54,8 @@
     "duration_s": 2.84,
     "wer_base": 0.0,
     "wer_finetuned": 0.0,
-    "seconds_base": 0.4,
-    "seconds_finetuned": 0.37,
+    "seconds_base": 0.38,
+    "seconds_finetuned": 0.36,
     "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 2.8 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
    }
   }

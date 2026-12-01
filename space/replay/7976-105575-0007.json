@@ -1,0 +1,63 @@
+{
+ "id": "7976-105575-0007",
+ "reference": "THAT NIGHT THE ENEMY SLIPPED AWAY LEAVING HUNDREDS AND HUNDREDS OF HIS DEAD AND WOUNDED ON THE FIELD",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "door_wood_knock",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "base": "That night the enemy slipped away, leaving hundreds and hundreds of them in the dead and wounded on the field.",
+   "finetuned": "that night the enemy slipped away leaving hundreds and hundreds of them instead wounded on the field",
+   "info": "CPU time: base 0.6 s, fine-tuned 0.5 s, for 6.5 s of audio. WER on this clip: base 16.7%, fine-tuned 16.7%.",
+   "raw": {
+    "base": "That night the enemy slipped away, leaving hundreds and hundreds of them in the dead and wounded on the field.",
+    "finetuned": "that night the enemy slipped away leaving hundreds and hundreds of them instead wounded on the field",
+    "settings": {
+     "phone_line": true,
+     "noise": "door_wood_knock",
+     "snr_db": -5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 6.48,
+    "wer_base": 0.16666666666666666,
+    "wer_finetuned": 0.16666666666666666,
+    "seconds_base": 0.6,
+    "seconds_finetuned": 0.53,
+    "info": "CPU time: base 0.6 s, fine-tuned 0.5 s, for 6.5 s of audio. WER on this clip: base 16.7%, fine-tuned 16.7%."
+   },
+   "heard": "7976-105575-0007.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "door_wood_knock",
+    "snr_db": -5,
+    "packet_loss": 0.05
+   },
+   "base": "That night the enemy slipped away, leaving hundreds and hundreds of his dead and wounded on the field.",
+   "finetuned": "that night the enemy slipped away leaving hundreds and hundreds of his dad and wounded on the field",
+   "info": "CPU time: base 0.6 s, fine-tuned 0.6 s, for 6.5 s of audio. WER on this clip: base 0.0%, fine-tuned 5.6%.",
+   "raw": {
+    "base": "That night the enemy slipped away, leaving hundreds and hundreds of his dead and wounded on the field.",
+    "finetuned": "that night the enemy slipped away leaving hundreds and hundreds of his dad and wounded on the field",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": -5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 6.48,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.05555555555555555,
+    "seconds_base": 0.61,
+    "seconds_finetuned": 0.56,
+    "info": "CPU time: base 0.6 s, fine-tuned 0.6 s, for 6.5 s of audio. WER on this clip: base 0.0%, fine-tuned 5.6%."
+   }
+  }
+ }
+}

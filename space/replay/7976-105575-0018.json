@@ -1,0 +1,63 @@
+{
+ "id": "7976-105575-0018",
+ "reference": "GO BACK TO THE REGIMENT HE SAID SMILING ALL WILL BE NEEDED",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "crying_baby",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "base": "Go back to the Regimen. He said smiling. All will be needed.",
+   "finetuned": "you are back to the regiment he said smiling all will be needed",
+   "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 4.3 s of audio. WER on this clip: base 8.3%, fine-tuned 16.7%.",
+   "raw": {
+    "base": "Go back to the Regimen. He said smiling. All will be needed.",
+    "finetuned": "you are back to the regiment he said smiling all will be needed",
+    "settings": {
+     "phone_line": true,
+     "noise": "crying_baby",
+     "snr_db": 5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 4.29,
+    "wer_base": 0.08333333333333333,
+    "wer_finetuned": 0.16666666666666666,
+    "seconds_base": 0.51,
+    "seconds_finetuned": 0.45,
+    "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 4.3 s of audio. WER on this clip: base 8.3%, fine-tuned 16.7%."
+   },
+   "heard": "7976-105575-0018.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "crying_baby",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "base": "Go back to the regiment he said smiling. All will be needed.",
+   "finetuned": "go back to the regiment he said smiling all will be needed",
+   "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 4.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "Go back to the regiment he said smiling. All will be needed.",
+    "finetuned": "go back to the regiment he said smiling all will be needed",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 4.29,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.45,
+    "seconds_finetuned": 0.42,
+    "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 4.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+   }
+  }
+ }
+}
