@@ -1,0 +1,63 @@
+{
+ "id": "2086-149220-0048",
+ "reference": "WHILE THUS DISMISSING HER THE MAIDEN LADY STEPT FORWARD KISSED PHOEBE AND PRESSED HER TO HER HEART WHICH BEAT AGAINST THE GIRL'S BOSOM WITH A STRONG HIGH AND TUMULTUOUS SWELL",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "car_horn",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong pie and to molt you as well.",
+   "finetuned": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with a strong tie and tumultuous swell",
+   "info": "CPU time: base 1.0 s, fine-tuned 0.9 s, for 11.3 s of audio. WER on this clip: base 32.3%, fine-tuned 12.9%.",
+   "raw": {
+    "base": "While thus dismissing her, the maiden lady stepped forward, picked Phoebe and pressed her to her heart, which beat against the girl's bosom to the strong pie and to molt you as well.",
+    "finetuned": "while thus dismissing her the maiden lady stepped forward picked Phoebe and pressed her to her heart which beat against the girl bosom with a strong tie and tumultuous swell",
+    "settings": {
+     "phone_line": true,
+     "noise": "car_horn",
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 11.31,
+    "wer_base": 0.3225806451612903,
+    "wer_finetuned": 0.12903225806451613,
+    "seconds_base": 0.98,
+    "seconds_finetuned": 0.9,
+    "info": "CPU time: base 1.0 s, fine-tuned 0.9 s, for 11.3 s of audio. WER on this clip: base 32.3%, fine-tuned 12.9%."
+   },
+   "heard": "2086-149220-0048.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "car_horn",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high and tumultuous swell.",
+   "finetuned": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with a strong high and tumultuous swell",
+   "info": "CPU time: base 1.0 s, fine-tuned 0.9 s, for 11.3 s of audio. WER on this clip: base 3.2%, fine-tuned 3.2%.",
+   "raw": {
+    "base": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high and tumultuous swell.",
+    "finetuned": "while thus dismissing her the maiden lady stepped forward kissed Phoebe and pressed her to her heart which beat against the girl's bosom with a strong high and tumultuous swell",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 11.31,
+    "wer_base": 0.03225806451612903,
+    "wer_finetuned": 0.03225806451612903,
+    "seconds_base": 1.0,
+    "seconds_finetuned": 0.9,
+    "info": "CPU time: base 1.0 s, fine-tuned 0.9 s, for 11.3 s of audio. WER on this clip: base 3.2%, fine-tuned 3.2%."
+   }
+  }
+ }
+}

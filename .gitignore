@@ -5,3 +5,6 @@ runs/
 results/
 *.wav
 .pytest_cache/
+!space/examples/*.wav
+!space/noise/*.wav
+!space/replay/*.wav

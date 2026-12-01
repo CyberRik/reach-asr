@@ -1,0 +1,63 @@
+{
+ "id": "2277-149896-0003",
+ "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "crying_baby",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "He also thought of his managerial position.",
+   "finetuned": "he also thought of his managerial position",
+   "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 2.8 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "He also thought of his managerial position.",
+    "finetuned": "he also thought of his managerial position",
+    "settings": {
+     "phone_line": true,
+     "noise": "crying_baby",
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 2.84,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.38,
+    "seconds_finetuned": 0.38,
+    "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 2.8 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+   },
+   "heard": "2277-149896-0003.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "crying_baby",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "He also thought of his managerial position.",
+   "finetuned": "he also thought of his managerial position",
+   "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 2.8 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "He also thought of his managerial position.",
+    "finetuned": "he also thought of his managerial position",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 2.84,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.4,
+    "seconds_finetuned": 0.37,
+    "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 2.8 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+   }
+  }
+ }
+}

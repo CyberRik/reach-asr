@@ -1,5 +1,10 @@
 # reach-asr
 
+**Live demo:** [huggingface.co/spaces/Rik0411/reach-asr](https://huggingface.co/spaces/Rik0411/reach-asr)
+(base vs fine-tuned on the same audio, with a simulated phone line) ·
+**Model:** [Rik0411/reach-asr-whisper-base-lora](https://huggingface.co/Rik0411/reach-asr-whisper-base-lora) ·
+Space source: [`space/`](space/)
+
 Speech recognition for telephony-band noisy audio: a LoRA fine-tune of Whisper,
 measured as WER against a zero-shot baseline on the same utterances, and served
 over HTTP to the [R.E.A.C.H.](https://github.com/CyberRik/reach-app) emergency
@@ -400,6 +405,7 @@ reach_asr/transcribe.py      inference core; merges the adapter, caches the load
 reach_asr/serve.py           FastAPI service the REACH app calls
 kaggle/run_kaggle.py         build -> train -> eval, tuned for 16 GB
 kaggle/reach_asr_kaggle.ipynb the committed run behind the reported WER, with outputs
+space/                       Hugging Face Space: live Gradio demo + static replay fallback
 tests/test_telephony.py      15 signal-property tests
 tests/test_audio_io.py        9 decode-path tests
 tests/test_serve.py           6 HTTP contract tests (no model loaded)

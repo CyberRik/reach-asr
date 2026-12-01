@@ -1,0 +1,50 @@
+[
+ {
+  "file": "2086-149220-0048.wav",
+  "id": "2086-149220-0048",
+  "reference": "WHILE THUS DISMISSING HER THE MAIDEN LADY STEPT FORWARD KISSED PHOEBE AND PRESSED HER TO HER HEART WHICH BEAT AGAINST THE GIRL'S BOSOM WITH A STRONG HIGH AND TUMULTUOUS SWELL",
+  "duration_s": 11.31,
+  "noise": "car_horn",
+  "snr_db": 0
+ },
+ {
+  "file": "2277-149897-0024.wav",
+  "id": "2277-149897-0024",
+  "reference": "IT SEEMED AS IF HIS FAMILY TROUBLES WERE JUST BEGINNING",
+  "duration_s": 2.935,
+  "noise": "helicopter",
+  "snr_db": 5
+ },
+ {
+  "file": "2277-149896-0003.wav",
+  "id": "2277-149896-0003",
+  "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+  "duration_s": 2.84,
+  "noise": "crying_baby",
+  "snr_db": 0
+ },
+ {
+  "file": "2277-149897-0011.wav",
+  "id": "2277-149897-0011",
+  "reference": "SHE WOULD TAKE THE ENVELOPE AND KNOW THAT SHE HAD TRIUMPHED",
+  "duration_s": 3.3,
+  "noise": "footsteps",
+  "snr_db": 5
+ },
+ {
+  "file": "7976-110523-0015.wav",
+  "id": "7976-110523-0015",
+  "reference": "GRETHEL SHE CRIED IN A PASSION GET SOME WATER QUICKLY BE HANSEL FAT OR LEAN THIS MORNING I WILL KILL AND COOK HIM",
+  "duration_s": 7.75,
+  "noise": "wind",
+  "snr_db": 0
+ },
+ {
+  "file": "2277-149896-0017.wav",
+  "id": "2277-149896-0017",
+  "reference": "AT ONE THIRTY HE WENT TO RECTOR'S FOR LUNCH AND WHEN HE RETURNED A MESSENGER WAS WAITING FOR HIM",
+  "duration_s": 4.985,
+  "noise": "glass_breaking",
+  "snr_db": 5
+ }
+]

@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+torchaudio==2.11.1
+transformers==4.57.6
+peft==0.22.0
+soundfile
+jiwer
+huggingface_hub

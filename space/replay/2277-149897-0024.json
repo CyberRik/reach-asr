@@ -1,0 +1,63 @@
+{
+ "id": "2277-149897-0024",
+ "reference": "IT SEEMED AS IF HIS FAMILY TROUBLES WERE JUST BEGINNING",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "helicopter",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "base": "It seems that his family troubles will just be getting.",
+   "finetuned": "if thing does that has family troubles we are just beginning",
+   "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 2.9 s of audio. WER on this clip: base 60.0%, fine-tuned 70.0%.",
+   "raw": {
+    "base": "It seems that his family troubles will just be getting.",
+    "finetuned": "if thing does that has family troubles we are just beginning",
+    "settings": {
+     "phone_line": true,
+     "noise": "helicopter",
+     "snr_db": 5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 2.935,
+    "wer_base": 0.6,
+    "wer_finetuned": 0.7,
+    "seconds_base": 0.42,
+    "seconds_finetuned": 0.44,
+    "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 2.9 s of audio. WER on this clip: base 60.0%, fine-tuned 70.0%."
+   },
+   "heard": "2277-149897-0024.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "helicopter",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "base": "It seemed as if his family troubles were just beginning.",
+   "finetuned": "it seemed as if his family troubles were just beginning",
+   "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 2.9 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "It seemed as if his family troubles were just beginning.",
+    "finetuned": "it seemed as if his family troubles were just beginning",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 2.935,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.42,
+    "seconds_finetuned": 0.42,
+    "info": "CPU time: base 0.4 s, fine-tuned 0.4 s, for 2.9 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+   }
+  }
+ }
+}

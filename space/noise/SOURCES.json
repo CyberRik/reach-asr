@@ -1,0 +1,112 @@
+[
+ {
+  "filename": "2-144137-A-43.wav",
+  "fold": 2,
+  "target": 43,
+  "category": "car_horn",
+  "esc10": false,
+  "src_file": 144137,
+  "take": "A",
+  "file": "car_horn.wav"
+ },
+ {
+  "filename": "2-117116-A-37.wav",
+  "fold": 2,
+  "target": 37,
+  "category": "clock_alarm",
+  "esc10": false,
+  "src_file": 117116,
+  "take": "A",
+  "file": "clock_alarm.wav"
+ },
+ {
+  "filename": "2-123896-A-24.wav",
+  "fold": 2,
+  "target": 24,
+  "category": "coughing",
+  "esc10": false,
+  "src_file": 123896,
+  "take": "A",
+  "file": "coughing.wav"
+ },
+ {
+  "filename": "2-18766-B-12.wav",
+  "fold": 2,
+  "target": 12,
+  "category": "crackling_fire",
+  "esc10": true,
+  "src_file": 18766,
+  "take": "B",
+  "file": "crackling_fire.wav"
+ },
+ {
+  "filename": "2-151079-A-20.wav",
+  "fold": 2,
+  "target": 20,
+  "category": "crying_baby",
+  "esc10": true,
+  "src_file": 151079,
+  "take": "A",
+  "file": "crying_baby.wav"
+ },
+ {
+  "filename": "2-118625-A-30.wav",
+  "fold": 2,
+  "target": 30,
+  "category": "door_wood_knock",
+  "esc10": false,
+  "src_file": 118625,
+  "take": "A",
+  "file": "door_wood_knock.wav"
+ },
+ {
+  "filename": "2-209474-A-25.wav",
+  "fold": 2,
+  "target": 25,
+  "category": "footsteps",
+  "esc10": false,
+  "src_file": 209474,
+  "take": "A",
+  "file": "footsteps.wav"
+ },
+ {
+  "filename": "2-173618-A-39.wav",
+  "fold": 2,
+  "target": 39,
+  "category": "glass_breaking",
+  "esc10": false,
+  "src_file": 173618,
+  "take": "A",
+  "file": "glass_breaking.wav"
+ },
+ {
+  "filename": "2-188822-B-40.wav",
+  "fold": 2,
+  "target": 40,
+  "category": "helicopter",
+  "esc10": true,
+  "src_file": 188822,
+  "take": "B",
+  "file": "helicopter.wav"
+ },
+ {
+  "filename": "2-117625-A-10.wav",
+  "fold": 2,
+  "target": 10,
+  "category": "rain",
+  "esc10": true,
+  "src_file": 117625,
+  "take": "A",
+  "file": "rain.wav"
+ },
+ {
+  "filename": "2-205966-A-16.wav",
+  "fold": 2,
+  "target": 16,
+  "category": "wind",
+  "esc10": false,
+  "src_file": 205966,
+  "take": "A",
+  "file": "wind.wav"
+ }
+]

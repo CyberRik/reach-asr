@@ -1,0 +1,89 @@
+"""Publish the Space.
+
+    python space/deploy.py --mode live      # Gradio app on cpu-upgrade, sleeps after 15 min idle
+    python space/deploy.py --mode static    # free static replay page (run build_static.py first)
+
+Needs HF_TOKEN in the environment.
+
+Gradio Spaces on the free cpu-basic tier need a PRO plan on the owner's
+account, and Rik0411 has none, so live mode runs on paid cpu-upgrade (no GPU:
+whisper-base is fast enough on CPU). Once the HF credits are gone, switch to
+static: the same recorded outputs and the same look as a Static Space, which is
+free and needs no hardware. To return to live, run --mode live again.
+
+live uploads this directory (minus the static build and the tooling) plus the
+reach_asr modules app.py imports. static uploads static/index.html and its
+sdk: static README.md to the root of the Space, deletes the Gradio files so
+nothing stale is left, and drops the hardware back to cpu-basic.
+"""
+
+from __future__ import annotations
+
+import argparse
+import os
+from pathlib import Path
+
+from huggingface_hub import CommitOperationAdd, CommitOperationDelete, HfApi
+
+REPO = "Rik0411/reach-asr"
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+MODULES = ["__init__.py", "audio_io.py", "telephony.py", "transcribe.py"]
+TOOLING = {"deploy.py", "build_static.py", "record_replay.py"}
+LIVE_HARDWARE = "cpu-upgrade"
+SLEEP_SEC = 900
+
+
+def live_ops() -> list[CommitOperationAdd]:
+    ops = [
+        CommitOperationAdd(p.relative_to(HERE).as_posix(), str(p))
+        for p in sorted(HERE.rglob("*"))
+        if p.is_file()
+        and "__pycache__" not in p.parts
+        and "static" not in p.relative_to(HERE).parts
+        and p.name not in TOOLING
+    ]
+    ops += [CommitOperationAdd(f"reach_asr/{m}", str(ROOT / "reach_asr" / m)) for m in MODULES]
+    return ops
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mode", choices=["live", "static"], required=True)
+    args = ap.parse_args()
+
+    api = HfApi(token=os.environ.get("HF_TOKEN"))
+    if not api.repo_exists(REPO, repo_type="space"):
+        api.create_repo(REPO, repo_type="space", space_sdk="gradio", private=False,
+                        space_hardware=LIVE_HARDWARE, space_sleep_time=SLEEP_SEC)
+
+    existing = set(api.list_repo_files(REPO, repo_type="space"))
+    if args.mode == "live":
+        ops = live_ops()
+        keep = {op.path_in_repo for op in ops} | {".gitattributes"}
+        ops += [CommitOperationDelete(f) for f in sorted(existing - keep) if f == "index.html"]
+        api.create_commit(REPO, repo_type="space", operations=ops,
+                          commit_message="Deploy live demo from CyberRik/reach-asr space/")
+        api.request_space_hardware(REPO, LIVE_HARDWARE, sleep_time=SLEEP_SEC)
+        api.set_space_sleep_time(REPO, SLEEP_SEC)
+    else:
+        static = HERE / "static"
+        if not (static / "index.html").exists():
+            raise SystemExit("static/index.html missing: run python space/build_static.py first")
+        ops = [CommitOperationAdd(n, str(static / n)) for n in ("index.html", "README.md")]
+        ops += [CommitOperationDelete(f) for f in sorted(existing)
+                if f not in {"index.html", "README.md", ".gitattributes"}]
+        api.create_commit(REPO, repo_type="space", operations=ops,
+                          commit_message="Switch to the static replay page (no hardware)")
+        try:
+            api.request_space_hardware(REPO, "cpu-basic")
+        except Exception as exc:  # a static Space needs no hardware; report and carry on
+            print(f"[note] hardware request: {type(exc).__name__}: {str(exc)[:200]}")
+
+    rt = api.get_space_runtime(REPO)
+    print(f"{REPO}: stage={rt.stage} hardware={rt.hardware} requested={rt.requested_hardware} "
+          f"sleep_time={rt.sleep_time}")
+
+
+if __name__ == "__main__":
+    main()

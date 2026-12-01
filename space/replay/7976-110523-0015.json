@@ -1,0 +1,63 @@
+{
+ "id": "7976-110523-0015",
+ "reference": "GRETHEL SHE CRIED IN A PASSION GET SOME WATER QUICKLY BE HANSEL FAT OR LEAN THIS MORNING I WILL KILL AND COOK HIM",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "wind",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning I will fill in quicksand.",
+   "finetuned": "wet hole she cried in a mansion get some water quickly they hampered that your lean this morning i was killing coutain",
+   "info": "CPU time: base 0.8 s, fine-tuned 0.7 s, for 7.8 s of audio. WER on this clip: base 60.9%, fine-tuned 52.2%.",
+   "raw": {
+    "base": "Redholk you pride in that action. Get some water quickly. They handpicked back the rain this morning I will fill in quicksand.",
+    "finetuned": "wet hole she cried in a mansion get some water quickly they hampered that your lean this morning i was killing coutain",
+    "settings": {
+     "phone_line": true,
+     "noise": "wind",
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 7.75,
+    "wer_base": 0.6086956521739131,
+    "wer_finetuned": 0.5217391304347826,
+    "seconds_base": 0.81,
+    "seconds_finetuned": 0.72,
+    "info": "CPU time: base 0.8 s, fine-tuned 0.7 s, for 7.8 s of audio. WER on this clip: base 60.9%, fine-tuned 52.2%."
+   },
+   "heard": "7976-110523-0015.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "wind",
+    "snr_db": 0,
+    "packet_loss": 0.05
+   },
+   "base": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this morning I will kill and cook him.",
+   "finetuned": "great hole she cried in a passion get some water quickly be handsel fat or lean this morning i will kill and cook him",
+   "info": "CPU time: base 0.8 s, fine-tuned 0.7 s, for 7.8 s of audio. WER on this clip: base 8.7%, fine-tuned 13.0%.",
+   "raw": {
+    "base": "Gretel, she cried in a passion. Get some water quickly. Be handsel, fat or lean, this morning I will kill and cook him.",
+    "finetuned": "great hole she cried in a passion get some water quickly be handsel fat or lean this morning i will kill and cook him",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 0.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 7.75,
+    "wer_base": 0.08695652173913043,
+    "wer_finetuned": 0.13043478260869565,
+    "seconds_base": 0.81,
+    "seconds_finetuned": 0.69,
+    "info": "CPU time: base 0.8 s, fine-tuned 0.7 s, for 7.8 s of audio. WER on this clip: base 8.7%, fine-tuned 13.0%."
+   }
+  }
+ }
+}

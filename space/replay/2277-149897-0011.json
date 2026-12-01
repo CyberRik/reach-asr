@@ -1,0 +1,63 @@
+{
+ "id": "2277-149897-0011",
+ "reference": "SHE WOULD TAKE THE ENVELOPE AND KNOW THAT SHE HAD TRIUMPHED",
+ "recorded": "2026-12-01",
+ "source": "https://huggingface.co/spaces/Rik0411/reach-asr",
+ "runs": {
+  "phone": {
+   "settings": {
+    "phone_line": true,
+    "noise": "footsteps",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "base": "She would take the envelope and know that she had triumphed.",
+   "finetuned": "she would take the envelope and know that she had triumphed",
+   "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "She would take the envelope and know that she had triumphed.",
+    "finetuned": "she would take the envelope and know that she had triumphed",
+    "settings": {
+     "phone_line": true,
+     "noise": "footsteps",
+     "snr_db": 5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 3.3,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.45,
+    "seconds_finetuned": 0.45,
+    "info": "CPU time: base 0.5 s, fine-tuned 0.4 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+   },
+   "heard": "2277-149897-0011.phone.wav"
+  },
+  "clean": {
+   "settings": {
+    "phone_line": false,
+    "noise": "footsteps",
+    "snr_db": 5,
+    "packet_loss": 0.05
+   },
+   "base": "She would take the envelope and know that she had triumphed.",
+   "finetuned": "she would take the envelope and know that she had triumphed",
+   "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%.",
+   "raw": {
+    "base": "She would take the envelope and know that she had triumphed.",
+    "finetuned": "she would take the envelope and know that she had triumphed",
+    "settings": {
+     "phone_line": false,
+     "noise": null,
+     "snr_db": 5.0,
+     "packet_loss": 0.05
+    },
+    "duration_s": 3.3,
+    "wer_base": 0.0,
+    "wer_finetuned": 0.0,
+    "seconds_base": 0.46,
+    "seconds_finetuned": 0.47,
+    "info": "CPU time: base 0.5 s, fine-tuned 0.5 s, for 3.3 s of audio. WER on this clip: base 0.0%, fine-tuned 0.0%."
+   }
+  }
+ }
+}
